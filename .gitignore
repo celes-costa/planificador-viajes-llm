@@ -1,0 +1,8 @@
+.env
+.streamlit/secrets.toml
+__pycache__/
+*.pyc
+data/cache/
+.pytest_cache/
+finetuning/resultados/lora-planificador-viajes/adapter_model.safetensors
+finetuning/resultados/lora-planificador-viajes/tokenizer.json
