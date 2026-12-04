@@ -443,3 +443,19 @@ def test_coste_mostrado_no_se_fia_del_total_declarado():
     assert "5 € <small>según la fuente" in ui.activity_card(1, a, prices, False, None)
     it = S(coste_total_estimado_eur=26.0, all_activities=lambda: [a, b], dias=[])
     assert ui.activities_cost(it) == 0
+
+
+def test_tarjeta_de_actividad_en_todos_los_casos_de_precio():
+    """Regresión: la tarjeta fallaba con actividades sin precio en la fuente (se calculaba el precio de la fuente siempre)."""
+    from types import SimpleNamespace as S
+
+    from src import ui
+
+    prices = {"P": 9.0, "F": 0.0, "S": 5.0, "U": None}
+    casos = {"paid": ("P", 9), "free": ("F", 0), "source": ("S", 0), "unknown": ("U", 0), "sin_fuente": ("X", 0)}
+    for esperado, (fuente, coste) in casos.items():
+        a = S(franja="tarde", nombre=esperado, descripcion="x", intereses=[], fuentes=[fuente], coste_estimado_eur=coste)
+        html = ui.activity_card(1, a, prices, False, None, "Valencia")
+        assert "class=\"card" in html
+        if esperado in ("unknown", "sin_fuente"):
+            assert "Precio a consultar" in html
