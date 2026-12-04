@@ -453,16 +453,22 @@ def activity_card(n: int, a, prices: dict | None, selected: bool, loc: dict | No
     srcs = "".join(f'<span class="src" title="Fragmento de la base de conocimiento">{escape(f)}</span>' for f in a.fuentes) \
         or '<span class="src">sin fuente</span>'
     kind = _cost_label(a, prices)
-    free_title = ("Espacio público sin entrada; las compras o consumiciones van aparte" if _free_text(a) == "Acceso libre"
-                  else "La fuente indica que es gratuito")
-    cost = {"free": f'<div class="cost free" title="{free_title}">{_free_text(a)}</div>',
-            "unknown": (f'<div class="cost unknown" title="Precio orientativo de la guía; no se suma al coste conocido.">'
-                        f'{mi("payments")} {escape(note)}</div>') if (note := _price_note(a)) else
-                       (f'<div class="cost unknown" title="La guía no publica el precio: consúltalo en el lugar. No se suma al coste conocido.">'
-                        f'{mi("info")} Precio a consultar</div>'),
-            "source": (f'<div class="cost" title="El plan no lo ha sumado al coste, pero la fuente publica este precio">'
-                       f'{_source_price(a, prices):.0f} € <small>según la fuente</small></div>'),
-            }.get(kind, f'<div class="cost">{a.coste_estimado_eur:.0f} €</div>')
+    # Solo se construye la etiqueta del tipo que corresponde (el precio de la fuente no existe en los demás casos)
+    if kind == "free":
+        free_title = ("Espacio público sin entrada; las compras o consumiciones van aparte" if _free_text(a) == "Acceso libre"
+                      else "La fuente indica que es gratuito")
+        cost = f'<div class="cost free" title="{free_title}">{_free_text(a)}</div>'
+    elif kind == "unknown":
+        note = _price_note(a)
+        cost = (f'<div class="cost unknown" title="Precio orientativo de la guía; no se suma al coste conocido.">'
+                f'{mi("payments")} {escape(note)}</div>') if note else (
+                f'<div class="cost unknown" title="La guía no publica el precio: consúltalo en el lugar. No se suma al coste conocido.">'
+                f'{mi("info")} Precio a consultar</div>')
+    elif kind == "source":
+        cost = (f'<div class="cost" title="El plan no lo ha sumado al coste, pero la fuente publica este precio">'
+                f'{_source_price(a, prices):.0f} € <small>según la fuente</small></div>')
+    else:
+        cost = f'<div class="cost">{a.coste_estimado_eur:.0f} €</div>'
     if loc is None:  # sin coordenadas fiables: se ofrece buscarlo por nombre en lugar de situarlo a ciegas
         query = f"{a.nombre}, {place}" if place else a.nombre
         locate = (f'<div class="locate"><a class="go" href="{escape(search_url(query))}" target="_blank" rel="noopener noreferrer" '
