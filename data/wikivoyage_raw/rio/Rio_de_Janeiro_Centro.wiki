@@ -1,0 +1,645 @@
+{{pagebanner|Downtown Rio de Janeiro Wikivoyage banner.jpg|unesco_whs=yes|pgname=Downtown Rio de Janeiro}}
+Rio's '''Centro''' (Downtown) is a district in the city of [[Rio de Janeiro]]. ''Centro'' has most of the city's notable churches and museums, including the Modern Art Museum, as well as many of its most famous bars.
+
+==Understand==
+'''Lapa''' is one of the most thrilling places to be in Rio after dark, with streets and bars full of people, all in historical buildings (most of them from the early 1800s). In Lapa you can hear typical Brazilian music such as samba, forró, and choro. It's the place to try typical Brazilian food and drinks like the world-famous '''caipirinha'''. The nearby '''Santa Teresa''' neighborhood, located on the hills to the southwest, is a beautiful historical district and home to many of the city's artists.
+
+==Get in==
+Line 1 of the subway provides access from both the [[Rio de Janeiro/Zona Sul|Zona Sul]] and the '''Tijuca''' area of the [[Rio de Janeiro/Zona Norte|Zona Norte]]. The station at Central do Brasil is the transfer point for Line 2 which services most of the [[Rio de Janeiro/Zona Norte|Zona Norte]].
+* {{go
+| name=Port Praca | alt= | url=http://www.grupoccr.com.br/barcas/ | email= | address=Praça XV | lat=-22.9025 | long=-43.1720 | directions= | phone= | fax= | hours= | price= | content=Ferries from different destinations.
+}}
+
+==Get around==
+{{Mapframe|-22.910|-43.181|zoom=14}}
+{{Mapshape}}
+{{Mapshapes|Q1133623}} <!-- Metro -->
+{{Mapshapes|Q10388586}} <!-- Tram -->
+
+You can walk to Santa Teresa from surrounding districts such as Catete, though it's a stiff uphill climb, and some of the streets aren't entirely safe.
+
+===By light rail===
+The VLT light rail system serves many places in the area, including Santos Dumont airport and Praca XV port.
+
+===By metrô===
+Line {{rint|riodejaneiro|1}} of the subway has stops in most of the important neighborhoods of the Centro:
+* '''Cinelândia''' - for Praça XV, the National Library, City Hall, Municipal Theatre, Museum of Modern Art and Odeon movie theatre. To Lapa (Bohemian district).
+* '''Carioca''' - for Santa Teresa tram station, downtown offices
+* '''Uruguaiana''' - for a popular market
+* '''Saara / Presidente Vargas''' - for downtown offices and street commerce
+* '''Central''' - for Central do Brasil rail station, Itamaraty Palace, and for Line {{rint|riodejaneiro|2}}
+* '''Praça Onze''' - for the Sambadromo
+* '''Estácio''' - used to be for subway Line 2, but it's no longer used for transfers during weekdays (it's still used at weekends), so, be sure not to come all the way to this station instead of switching trains at Central.
+
+=== By bicycle ===
+A number of bike rental services are available.
+
+== See ==
+* {{see
+| name=Banco do Brasil Cultural Centre | alt=Centro Cultural do Banco do Brasil - CCBB | url=http://culturabancodobrasil.com.br | email=ccbbrio@bb.com.br
+| address=Rua 1º Março 66 - Centro | lat=-22.9011 | long=-43.1763 | directions=
+| phone=+55 21 3808-2000 | tollfree=
+| hours= | price=
+| wikipedia=Centro Cultural Banco do Brasil | image=Rio-CCBB.jpg | wikidata=Q2946151
+| content=A cultural centre with gallery, movie theatre, video room, library and stages; usually hosts the main exhibitions in town. An interesting building completed in 1906 with old-fashioned elevators/lifts.
+}}
+* {{see | name=Casa França Brasil | alt= | url=http://www.casafrancabrasil.rj.gov.br | email= | address=Rua Visconde de Itaboraí - Centro | lat=-22.9005 | long=-43.1759 | directions=next to CCBB | phone=+55 21 2299-213 | tollfree= | hours= | price= | image=Casa franca brasil rio.jpg | wikidata=Q9698083 | content=French cultural centre built in 1820, with gallery and video hall.
+}} {{Dead link|date=November 2026 |bot=InternetArchiveBot }}
+* {{see
+| name=City Hall | alt=Camara Municipal do Rio de Janeiro | url=http://www.camara.rj.gov.br/ | email=
+| address=Praça Floriano - Centro | lat=-22.91015 | long=-43.17658 | directions=
+| phone=+55 21 3814-2121 | tollfree=
+| hours= | price=
+| wikipedia=Municipal Chamber of Rio de Janeiro | wikidata=Q6936214
+| content=Hosts the city council.
+}}
+* {{see
+| name=Lapa Viaduct | alt=Arcos da Lapa, Carioca Aqueduct | url= | email=
+| address=Lapa | lat=-22.91344 | long=-43.18007 | directions=
+| phone= | tollfree=
+| hours= | price=
+| wikipedia=Carioca Aqueduct | image=Arcos da Lapa.jpg | wikidata=Q1579892
+| content=Colonial structure built in 1750 that brought water from springs to downtown.
+}}
+* {{see
+| name=Municipal Theatre | alt=Teatro Municipal | url=http://www.theatromunicipal.rj.gov.br | email=
+| address=Av. Rio Branco - Centro | lat=-22.90906 | long=-43.17657 | directions=Metrô Cinelândia
+| phone= | tollfree=
+| hours= | price=
+| wikipedia=Theatro Municipal (Rio de Janeiro) | image=Teatro Municipal Rio de Janeiro.jpg | wikidata=Q1968538
+| content=City Theatre, inspired by the Paris Opéra House.
+}}
+* {{see
+| name=National Library | alt=Biblioteca Nacional | url=https://www.bn.gov.br/ | email=visiguia@bn.br
+| address=Av Rio Branco 219 | lat=-22.9099 | long=-43.1754 | directions=at junction with Passeio, Metrô Cinelândia
+| phone=+55 21 3095-3879 | tollfree=
+| hours= | price=R$2 for tour
+| wikipedia=National Library of Brazil | image=Biblioteca nacional rio janeiro.jpg | wikidata=Q948882
+| content=The National Library offers guided tours on weekdays, showing visitors its rare collection, various bookstacks and the catalogue system. Registration with identification is required, and tours run for about an hour. They leave at 13:00 for English tours, and 11:00, 13:00 and 15:00 for Portuguese tours.
+}}
+* {{see
+| name=Passeio Público | alt= | url= | email=
+| address=Rua Texeira de Freitas at Rua Mestre Valentim | lat=-22.9132 | long=-43.1765 | directions=South of Metrô Cinelândia
+| phone= | tollfree=
+| hours= | price=
+| wikipedia=Passeio Público (Rio de Janeiro) | image=Passeio Público - Fonte dos Amores – Chafariz do Menino.jpg | wikidata=Q7142572
+| content=Commissioned in 1779, this was to become the first public park in the Americas. Check out the original Rococo-style gate and the ironwork fountains.
+}}
+* {{see
+| name=Petrobras Headquarters | alt= | url= | email=
+| address=Avenida República do Chile 1202 | lat=-22.9097 | long=-43.1793 | directions=across from the Metropolitan Cathedral
+| phone=+55 21 3224-7836 | tollfree=
+| hours= | price=
+| wikipedia=Petrobras Headquarters | image=Sede Petrobras.jpg | wikidata=Q7178882
+| content=The headquarters for the federal gas (petrol) company is an interesting piece of brutalist architecture which somehow resembles a Rubik's Cube with some blocks missing.
+}}
+* {{see
+| name=Praça da República | url= | email= | address=Av. Pres. Vargas
+| lat=-22.9075 | long=-43.1891 | directions= | phone= | hours= | price=
+| content=Large park; good for a rest. Look for monkeys and capybaras that roam about.
+}}
+* {{see
+| name=Sambódromo | alt= | url= | email=
+| address=Rua Marquês de Sapucaí - Praça Onze | lat=-22.91085 | long=-43.19704 | directions=Metro Praça Onze
+| phone=+55 21 2502-7122 | tollfree=
+| hours= | price=
+| wikipedia=Sambadrome Marquês de Sapucaí | wikidata=Q281521
+| content=Site of the famous Carnaval parades, the Sambódromo is a long street flanked by grandstands and VIP boxes. From the start of the year until Carnaval week, technical rehearsals (Ensaios T&eacute;cnicos) free to the public are held on Saturday and Sunday evenings, with 2-3 teams performing per session.
+}}
+* {{see
+| name=Selarón Steps | alt=Escadaria Selarón | url= | email=
+| address=Santa Teresa | lat=-22.91552 | long=-43.17952 | directions=Between Rua Joaquim Silva in Lapa and Rua Pinto Martins in Santa Teresa.
+| phone= | tollfree=
+| hours= | price=
+| wikipedia=Escadaria Selarón | image=Escalera Seleron.jpeg | wikidata=Q2200939
+| content=A stairway covered by colorful tiles and the ever-evolving art work of Chilean artist Jorge Selarón.
+}}
+* {{see
+| name=Teatro João Caetano | alt= | url=http://www.cultura.rj.gov.br/espaco/teatro-joao-caetano | email=
+| address=R. Alexandre Herculano, (Praça Tiradentes) | lat=-22.9061 | long=-43.18225 | directions=Between M1, 2: Uruguaiana and Carioca
+| phone=+55 21 2332-9166, +55 21 2332 9166, +55 21 2332-9258 | tollfree=
+| hours= | price=Cashdesk 14:00-18:00
+| wikipedia=Teatro João Caetano | image=Joao Caetano.JPG | wikidata=Q6367742
+| content=
+}}
+* {{see
+| name=Estátua equestre de D. Pedro I | alt= | url= | email=
+| address=praça Tiradentes | lat=-22.90691 | long=-43.18285 | directions=South of M1, 2: Uruguaiana
+| phone= | tollfree=
+| hours= | price=
+| image=Monumento a pedro i do brasil.jpg | wikidata=Q18476242
+| content=
+}}
+* {{see | name=Stock Exchange | alt=Bolsa de Rio de Janeiro | url=http://bmfbovespa.com.br | email= | address=Praça Quinze de Novembro, 20 | lat=-22.9023 | long=-43.17412 | directions=Near to Praca Port | phone=+55 21 2514-1069 | tollfree= | hours= | price= | wikipedia=Rio de Janeiro Stock Exchange | image=Bolsa de rio de janeiro.jpg | wikidata=Q1978239 | content=
+}} {{Dead link|date=October 2026 |bot=InternetArchiveBot }}
+* {{see | image=Jose Bonifacio (Rio de Janeiro, RJ, Brasil) .JPG
+| name=José Bonifácio Monument | alt= | url= | email= | address= | lat= | long=
+| directions= | phone= | hours= | price= | content= }}
+* {{see
+| name=Floriano Peixoto Monument | alt=Monumento a Floriano Peixoto | url= | email=
+| address=Cinelândia | lat= -25.4294 | long= -49.2720 | directions=
+| phone= | tollfree=
+| hours= | price=
+| image=Monumento a Floriano Peixoto, Cinelândia, cidade do Rio de Janeiro, Brasil.JPG | wikidata=Q61794612
+| content=
+}}
+* {{see | image=Praca Monroe .JPG
+| name=Fountain of Praça Monroe | alt=Praça Monroe | url= | email= | address=Cinelândia
+| lat= | long= | directions= | content= }}
+* {{see | image=Ricardo Haleck - 056.jpg
+| name=Glória Inlet | alt=Enseada da Glória | url= | address= | lat=-22.9197 | long=-43.1694
+| directions= | hours= | content=A beautiful spot for a stroll along the bank of Guanabara Bay.
+}}
+* {{see | image=Monumento Comemorativo da Abertura dos Portos - Comércio.jpg
+| name=Memorial Monument of Opening Ports - Trade| alt=Monumento Comemorativo da Abertura dos Portos | url= | email= | address= Rua do Russel/Praça Luiz de Camões, Glória| lat=-22.9220 | long=-43.1735 | directions=M: Glória 400 m away| phone= | hours= | price= | content=
+}}
+* {{see | image=
+| name=Saint Joachim Palace | alt=Palacio São Joaqim | url= | email= | address= | lat=-22.9209 | long=-43.1772 | directions=R. Benjamin Constant and Rue Glória Corner. - M: Glória right there | phone= | hours= | price= | content=
+}}
+[[File:Cais do Valongo e da Imperatriz.jpg|thumb|Valongo Wharf]]
+* {{see
+| name=Valongo Wharf Archaeological Site | alt= | url= | email=
+| address= | lat=-22.897111 | long=-43.187394 | directions=
+| phone= | tollfree= | fax=
+| hours= | price=
+| wikipedia=Valongo Wharf | image=Cais do Valongo e da Imperatriz.jpg | wikidata=Q20048515
+| lastedit=2017-07-15
+| content=The place where, during the first decades of the 19th century, ships carrying a total of almost a million African slaves landed. When slave trade was banned, freed slaves lived there for some time, eventually the whole area was entirely rebuilt and its dark history was forgotten until 2011, when African amulets and other items of worship were found during construction works. Nowadays the former wharf is an archaeological site and since 2017 a [[world heritage site]].
+}}
+* {{see
+| name=Campo de Santana | alt= | url= | email=
+| address= | lat=-22.906667 | long=-43.188611 | directions=located in the Praça da República
+| phone= | tollfree=
+| hours= | price=
+| wikipedia=Campo de Santana (park) | wikidata=Q10353440
+| content=It is near the site where Brazil was declared a Republic in 1889. It's also the site of the monument for Republican leader Benjamin Constant.
+}}
+=== Churches ===
+* {{see
+| name=Gloria Church | alt=Igreja Nossa Senhora da Glória do Outeiro | url=http://www.outeirodagloria.org.br | email=
+| address=Glória | lat=-22.921510 | long=-43.175425 | directions=Metrô Glória
+| phone= | tollfree=
+| hours= | price=
+| image=Outeiro da Glória 1.jpg | wikidata=Q10300392
+| content=Small but interesting church built in 1739. It is more correctly known as the Outeira da Gloria, outeira in Portuguese meaning “knoll” or small hill. The church was well sited to be seen by arriving sailors sailing into Guanabara Bay. The layout consists of two intertwined octagonal prisms. There are some interesting wooden engravings and tiles from Portugal. Best accessed by one of the world’s shortest funiculars from Rua do Russel. The ride is free. Nice views.
+}}
+[[Image:Candelaria4.jpg|thumb|right|250px|Inside Candelária cathedral.]]
+* {{see
+| name=Benedictine Monastery of Rio de Janeiro | alt=Mosteiro de São Bento | url=https://www.mosteirodesaobentorio.org.br/ | email=
+| address=Rua Dom Gerardo 68 - Centro | lat=-22.897 | long=-43.17799 | directions=
+| phone=+55 21 2206-8100 | tollfree=
+| hours= | price=
+| wikipedia=São Bento Monastery | wikidata=Q2820360
+| content=Colonial architecture. Founded in 1590.
+}}
+* {{see
+| name=Candelária Church | alt=Igreja da Nossa Senhora da Candelária | url= | email=
+| address=Praça Pio X - Centro | lat=-22.9010 | long=-43.1779 | directions=next to CCBB
+| phone=+55 21 2233-2324 | tollfree=
+| hours= | price=
+| wikipedia=Candelária Church | image=Candelaria4.jpg | wikidata=Q82312
+| content=Neoclassic cathedral.
+}}
+* {{see
+| name=Metropolitan Cathedral of Saint Sebastian | alt=Catedral Metropolitana São Sebastião | url=http://www.catedral.com.br/ | email=
+| address=Av. Chile 245 - Lapa | lat=-22.91078 | long=-43.18064 | directions=
+| phone=+55 21 2240-2669 | tollfree=
+| hours= | price=
+| wikipedia=Rio de Janeiro Cathedral | image=Catedral de São Sebastião do Rio de Janeiro02.jpg | wikidata=Q2411716
+| content=A rather bizarre, modern cathedral shaped like a volcano, with a very impressively vacuous interior.
+}}
+* {{see
+| name=Our Lady of Mount Carmel Church | alt=Igreja Nossa Senhora do Carmo da Lapa do Desterro | url= | email=
+| address=Rua do Ouvidor | lat=-22.914592 | long=-43.177707 | directions=Entry from ruas do Mercado e 1º de Março
+| phone= | tollfree=
+| hours= | price=
+| wikipedia=Q96586968 | wikidata=Q96586968
+| content=
+}}
+* {{see | image=Igreja de São Paulo em Santa Teresa, Rio de Janeiro, Brasil.jpg
+| name=Saint Paul Church | alt=Igreja de São Paulo | url= | email=
+| address=R. Fonseca Guimarães, 8-12 - Santa Teresa | lat=-22.92106 | long=-43.18697
+| directions= | phone= | hours= | price= | content=
+}}
+* {{see | name=Church of São Francisco de Paula | alt=Igreja de São Francisco de Paula, Old Cathedral of Rio de Janeiro | url=http://www.saofranciscopaula.com.br | email= | address=Largo de São Francisco de Paula, 9-11, Centro | lat=-22.905493 | long=-43.180594 | directions=Between Metro: Carioca and Uruguaiana | phone=+55 21 2509-0069 | tollfree= | hours= | price= | wikidata=Q10300739 | content=
+}} {{Dead link|date=November 2026 |bot=InternetArchiveBot }}
+* {{see
+| name=Church of Our Lady of Lapa | alt=Igreja de Nossa Senhora da Lapa dos Mercadores | url= | email=
+| address=Rua do Ouvidor, Centro | lat=-22.90224 | long=-43.17521 | directions=NW one block of Largo do Paço
+| phone= | tollfree=
+| hours= | price=
+| image=Igreja de Nossa Senhora da Lapa dos Mercadores Cúpula.jpg | wikidata=Q10300403
+| content=
+}}
+* {{see
+| name=Church of Our Lady of Lampadosa | alt=Igreja de Nossa Senhora da Lampadosa | url= | email=
+| address=Av. Passos, 2-20 - Centro | lat=-22.90592 | long=-43.18243 | directions=
+| phone= | tollfree=
+| hours= | price=
+| image=Igreja de Nossa Senhora da Lampadosa.jpg | wikidata=Q10300401
+| content=
+}}
+* {{see | image=Capela do Menino Deus.jpg
+| name=Chapel of the Divine Child | alt=Capela do Menino Deus | url= | email=
+| address=Rua Riachuelo, 75 - Centro | lat=-22.914300| long=-43.182700 | directions=
+| phone=+55 21 2242-0460 | hours= | price= | content=
+}}
+* {{see
+| name=Church of St. Goncalo and St. George | alt=São Gonçalo Garcia e São Jorge | url= | email=
+| address=Rua Alfandega and Praça da República corner, Centro | lat=-22.90507 | long=-43.187556 | directions=
+| phone=+55 21 2221-9661 | tollfree=
+| hours= | price=
+| wikidata=Q96776921
+| content=
+}}
+* {{see | image=Igreja sao francisco prainha.jpg
+| name=St. Francis Church | alt=Igreja São Francisco do Prainha | url= | email=
+| address=Largo São Francisco da Prainha, Saúde | lat=-22.8978 | long=-43.18365
+| directions=North 800 m of Uruguaiana | phone= | hours= | price= | content=
+}}
+* {{see | image=Convento de Santo Antônio - Igreja de São Francisco 04.jpg
+| name=Church of St. Francis of Penance
+| alt=Convento de Santo Antônio Igreja da Venerável Ordem Terceira de São Francisco da Penitência
+| url= | email= | address=Largo da Carioca | lat=-22.90634 | long=-43.17851
+| directions=M: Carioca is right there | phone= | hours= | content=Church of the Venerable Third Order of St. Francis of Penance is a part of the Convent of Saint Antony
+}}
+* {{see
+| name=Church of Saint Lucia | alt=Igreja de Santa Lúcia | url= | email=
+| address=Centro, R. Santa Luzia, 490 | lat=-22.90955 | long=-43.17261 | directions=from M: Cinelândia 400 m east, near Av. Pres. Antônio Carlos corner
+| phone=+55 21 2220-4367 | tollfree=
+| hours= | price=
+| image=Saint Luzia Church, Rio de Janeiro.jpg | wikidata=Q10300629
+| content=
+}}
+* {{see
+| name=Churches of Convent Carmo | alt=Convento Igreja de Nossa Senhora do Carmo da Antiga Sé e Igreja da Ordem Terceira do Carmo | url= | email=
+| address=Largo do Paco | lat=-22.903333 | long=-43.175556 | directions=NE of M: Carioca
+| phone= | tollfree=
+| hours= | price=
+| wikidata=Q2942273
+| content=These churches were built in the 18th century as part of a Carmelite Convent. After the future Portuguese King John VI of Portugal arrived in Rio in 1808 the churches became the city’s former main cathedral and the royal chapel. It was the site of coronations, and royal weddings and funerals. it features baroque and rococo architecture, with an ornate gilded interior and intricate wood carvings, mainly by one of Rio's best Rococo wood carvers of the period, Inácio Ferreira Pinto.
+}}
+* {{see
+| name=São Francisco da Penitência Church | alt=Igreja de São Francisco da Penitência | url= | email=
+| address=Rua da Carioca, 5 - Centro | lat=-22.9070 | long=-43.1793 | directions=M: Carioca
+| phone=+55 21 2262-0197 | tollfree=
+| hours= | price=
+| image=Rio-Igreja-Penitencia4-5.jpg | wikidata=Q10300289
+| content=Colonial church built in 1773.
+}}
+* {{see
+| name=Monastery of Saint Theresa | alt=Convento de Santa Teresa, Carmelitas | url= | email=
+| address=Ladeira de Santa Teresa | lat=-22.915529 | long=-43.180453 | directions=near Morro de Santa Teresa. SW 500 m from Cinelândia
+| phone= | tollfree=
+| hours= | price=
+| wikidata=Q18482673
+| content=Baroque
+}}
+* {{see | image=Igreja Nossa Senhora da Salette.jpg
+| name=Church Our Lady of La Salette | alt=Igreja Nossa Senhora da Salette | url= | email=
+| address=Rua do Catumbi | lat=-22.9167 | long=-43.1954
+| directions=Tram terminal Largo de Neves 300 m east | phone= | hours= | price= | content=Founded in 1914. It has neo Gothic arches. One of the most beautiful church in Rio de Janeiro.
+}}
+
+=== Museums ===
+{{infobox|The National Museum has burned down|The former Imperial Palace (Paço de São Cristóvão) housed the Brazilian National Museum, one of the largest of its kind in the Americas, until 2 September 2018 when it was destroyed in a fire together with many exhibits — an immense loss for the natural and cultural heritage of South America. Some artifacts were saved, but as of September 2018, it's unclear if, when and where they will be put on display again.}}
+
+[[Image:Museu da Chácara do Céu 01.jpg|thumb|right|250px|Museum of the Estate of Ceu]]
+* {{see
+| name=Museum of the Estate of Ceu | alt=Museu da Chácara do Céu | url=http://www.museuscastromaya.com.br/chacara.htm | email=
+| address=Rua Murtinho Nobre 96 - Santa Teresa | lat=-22.91781 | long=-43.18295 | directions=Metrô Carioca
+| phone=+55 21 2224-8981 | tollfree=
+| hours=Daily except Tue 12:00-17:00; closed for major holidays | price=
+| image=Museu da Chácara do Céu 01.jpg | wikidata=Q10333663
+| content=An art and antique museum with a good collection of works by modern masters. During Carnaval 2006 some of its most famous works of art were stolen while a procession passed by outside.
+}}
+* {{see
+| name=Image and Sound Museum | alt=Museu da Imagem e do Som | url=http://www.mis-sp.org.br/ | email=
+| address=Av. Europa 158 | lat=-22.9137 | long=-43.1722 | directions=
+| phone=+55 11 3062-9197 | tollfree=
+| hours= | price=
+| wikipedia=Museu da Imagem e do Som do Rio de Janeiro | wikidata=Q10286368
+| content=For researchers about the Brazilian film, radio, and broadcasting industries.
+}}
+* {{see
+| name=Museum of Modern Art | alt=Museu de Arte Moderno | url=http://www.mamrio.org.br/ | email=mam@mamrio.org.br
+| address=Avenida Infante Dom Henrique 85 - Glória | lat=-22.9137 | long=-43.1722 | directions=
+| phone=+55 21 2240-4944 | tollfree=
+| hours= | price=
+| wikipedia=Museum of Modern Art, Rio de Janeiro | image=MAM - Museu de Arte Moderna do Rio de Janeiro 02.jpg | wikidata=Q1431995
+| content=After MASP in São Paulo, the second most important contemporary art museum in Brazil, (downtown, next to Santos Dumont airport). Modernist architecture on the edge of the Bay.
+}}
+* {{see
+| name=National History Museum | alt=Museu Histórico Nacional | url=http://mhn.museus.gov.br/ | email=mhn.comunicacao@museus.gov.br
+| address=Praça Marechal Âncora - Centro | lat=-22.9060 | long=-43.1693 | directions=Metrô Cinelândia
+| phone=+55 21 2220-2328 | tollfree=
+| hours= | price=
+| wikipedia=National Historical Museum (Brazil) | image=MHN Pátio Gustavo Barroso..jpg | wikidata=Q510993
+| content=A museum of Brazilian history stretching from colonial to imperial times; big collection of paintings, but poor in artifacts.
+}}
+* {{see
+| name=Naval and Oceanographic Museum | alt=Museu Naval e Oceanográfico | url=https://www.marinha.mil.br/dphdm/ | email=secom@dphdm.mar.mil.br
+| address=Rua Dom Manuel 15 - Centro | lat=-22.9038 | long=-43.1730 | directions=near the ferry terminal
+| phone=+55 21 533-7626 | tollfree=
+| hours= | price=
+| image=Museu Naval 2.JPG | wikidata=Q10333597
+| content=Installed in a building constructed in 1868, this museum preserves articles from the seafaring history of the city.
+}}
+* {{see | name=National Museum of Fine Arts | alt=Museu Nacional de Belas Artes | url=http://www.mnba.gov.br/ | email= | address=Praça Floriano, Avenida Rio Branco | lat=-22.9086 | long=-43.1758 | directions=Metrô Cinelândia, opposite the Municipal Theatre | phone= | tollfree= | hours=Tue-Fri 10:00-18:00, Sat Sun and holidays 12:00-17:00 | price=R$5, free on Sundays | wikipedia=Museu Nacional de Belas Artes | image=MNBA visto da CMRJ 01.jpg | wikidata=Q1954370 | content=Another building modelled on one in Paris, this time the Louvre. Includes large paintings from Academicist and Neoclassical Brazilian artists, as well as many copies of European sculptures
+}} {{Dead link|date=October 2026 |bot=InternetArchiveBot }}
+* {{see
+| name=Rio Art Museum | alt=Museu de Arte do Rio | url=http://www.museudeartedorio.org.br/en | email=info@museudeartedorio.org.br
+| address=Praça Mauá, 5, Centro | lat=-22.8966 | long=-43.1819 | directions=in the old port area
+| phone=+55 21 3031 2741 | tollfree=
+| hours=10:00-17:00 | price=R$8 (free on Tuesday)
+| image=Museu de Arte do Rio 1.jpg | wikidata=Q10333798
+| content=A museum opened in 2013 as part of the regeneration of the old port area. Made up of a new building with good views from the roof, next to a converted building that had been part of Rio’s former bus station. Rotating exhibitions changing annually.
+}}
+* {{see
+| name=Tram Museum | alt=Museu do Bonde | url= | email=
+| address=Rua Carlos Brandt 14 - Santa Teresa |lat=-22.9195 | long=-43.1864| directions=close to Largo do Guimarães; take the tram from downtown and ask the driver where to get off
+| phone=+55 21 2220-1003 | tollfree= | fax=
+| hours=Tue-Sun 11:00-18:00 | price=
+| content=This small tram museum has photos of and artifacts from the glory days when trams were all over Rio, including some models of old tramcars and lots of electrical equipment.
+}}
+* {{see
+| name=Museum of Tomorrow | alt=Museu do Amanhã | url=https://museudoamanha.org.br/en | email=contato@museudoamanha.org.br
+| address=Praça Mauá, 1 | lat=-22.8953 | long=-43.1799 | directions=VLT line 1, Dos Museus station; no car parking
+| phone=+55 21 3812-1812 | tollfree=
+| hours=10:00-18:00, closed Mondays | price=R$30 adults, R$15 youth under 21, free for seniors 60+ or children under 6
+| wikipedia=Museum of Tomorrow | image=Museu do Amanha 05 2016 Rio 2085.jpg
+| lastedit=2023-05-31
+| content=Forward-looking science museum in a compact but stunning Santiago Calatrava-designed building.
+}}
+* {{see | name=Military Museum Conde de Linhares | alt=Military Museum | url=https://www.mhexfc.eb.mil.br/pt-br/mmcondedelinhares.html | email= | address=Av. Pedro II, 383 - São Cristóvão | lat=-22.904691 | long=-43.219188 | directions= | phone=+55 212 589 9581 | tollfree= | hours=Thu-Tue 10:00 - 17:00, closed Wed | price=Free | lastedit=2025-03-03 | content=Learn about the history of Brazil's military as you stroll through galleries with exhibits about historic conflicts and leaders. Large collection of military hardware including tanks, field artillery, and rocket launchers.
+}} {{Dead link|date=November 2026 |bot=InternetArchiveBot }}
+
+=== Palaces ===
+* {{see
+| name=Gustavo Capanema Palace | alt=Palácio Gustavo Capanema | url= | email=
+| address=Rua da Imprensa 16 | lat=-22.9089 | long=-43.1736 | directions=
+| phone= | tollfree=
+| hours= | price=
+| wikipedia=Gustavo Capanema Palace | wikidata=Q2598551
+| content=Former ministry of culture, designed by French architect Le Corbusier; though small, it is regarded as an important pioneering work in modern architecture.
+}}
+[[Image:Ilha Fiscal1.jpg|thumb|right|250px|Ilha Fiscal]]
+* {{see
+| name=Ilha Fiscal Palace | alt= | url= | email=
+| address=Av. Alfredo Agache - Centro | lat=-22.8970 | long=-43.1663 | directions=Buy tickets at the Navy Museum. You will have to take a schooner from Guanabara Bay to reach the island.
+| phone=+55 21 2271-7000 | tollfree= | fax=
+| image=IlhaFiscal1.jpg
+| hours=Sat and Sun only, 13:00, 14:30, and 16:00 | price=
+| content=The former Customs House for Rio has some fascinating decorations and is well worth the visit.
+}}
+* {{see
+| name=Itamaraty Palace | alt=Palácio do Itamaraty | url=http://www.funag.gov.br/chdd/ | email=
+| address=Av. Marechal Floriano, 196 | lat=-22.90275 | long=-43.18749 | directions=M1: Presidente Vargas
+| phone= | tollfree=
+| hours= | price=
+| wikidata=Q10344051
+| content=Former presidential palace (1889-1893) and foreign office; now hosts a museum of South American diplomacy, a library and the UN information offices in Brazil.
+}}
+* {{see
+| name=Paço Imperial | alt= | url=http://www.pacoimperial.com.br | email=
+| address=Praça XV de Novembro 48 - Centro | lat=-22.903508 | long=-43.174233 | directions=
+| phone=+55 21 2215-2622 | tollfree= | fax=
+| hours= | price=
+| wikipedia=Paço Imperial | image=PacoImperial1.jpg | wikidata=Q3361206
+| content=Old Imperial Palace built in 1743 (though impressively modest). Colonial architecture.
+}}
+* {{see
+| name=Tiradentes Palace | alt=Palácio de Tiradentes | url= | email=
+| address=Rua Primeiro de Março | lat=-22.90393 | long=-43.17398 | directions=at junction with Assembléia
+| phone=+55 21 2588-1411 | tollfree=
+| hours=Mon-Sat 10:00-17:00; Sun 12:00-17:00 | price=Free
+| wikidata=Q2048490
+| content=The seat of the Legislative Assembly, visitors are welcome to wander in the corridors along the perimeter of the first floor, which tell the history of the Legislative Assembly and the building (mostly in Portuguese). Access to the second floor can be arranged through a guided tour with volunteers at the reception.
+}}
+
+== Do ==
+* {{do | name=Artists' Open House | alt=Arte de Portas Abertas | url=http://www.arteportasabertas.com/en/info.html | email= | address= | lat=-22.918951 | long=-43.190395 | directions=West of M1:Praça Onze | phone= | tollfree= | fax= | hours= | price= | content=Held over a few days in May and November of each year, when Santa Teresa's artists open their studios to the public. There are free shuttle buses from most parts of the city for this event.
+}} {{Dead link|date=November 2026 |bot=InternetArchiveBot }}
+* {{do
+| name=Mocidade Independente Samba School | url=http://www.mocidadeindependente.com.br/ | email=
+| address=Rua Júlio do Carmo, 251 - Cidade Nova | lat= | long= | directions=
+| phone=+55 21 2516-3215 | tollfree= | fax= | hours= | price= | content=
+}}
+* {{do | image=Cidade do Samba (460133830).jpg | name=Samba City | alt=Cidade do Samba | url=http://cidadedosambarj.globo.com/ | email= | address=Rua Rivadávia Correia 60 - Gamboa | lat=-22.89630 | long=-43.19764 | directions= | phone=+55 21 2223-1231 | tollfree= | fax= | hours=Tue-Sat 10:00-17:00 | price=R$5 | wikidata=Q5119509 | content=This arts and entertainment complex celebrates Carnaval year-round. Thursday nights at 20:00, there is a special Carnaval samba presentation called Forces of Nature (''Forças da Natureza''), which includes a dinner buffet, for R$190 per person, with students and senior citizens getting half-price.
+}} {{Dead link|date=October 2026 |bot=InternetArchiveBot }}
+* {{do
+| name=Santa Teresa Historic Tramway | alt= | url= | email=
+| address=Bonde de Santa Teresa | lat=-22.9215 | long=-43.1852 | directions=
+| phone= | tollfree=
+| hours= | price=R$20
+| wikipedia=Santa Teresa Tram | image=SantaTeresaTram.jpg | wikidata=Q1864964
+| lastedit=2019-03-27
+| content=What was Brazil's only remaining metropolitan tramway, in continuous operation since 1859, ran from Largo da Carioca, across the Arcos da Lapa, and into Santa Teresa terminating at the Largo de Curvelo. The tramway was closed in 2014 after accidents, but as of October 2015 is running again. If you follow the road further up from the last stop, and take the second road to the left, after another 300 m you will reach a rest area with a nice viewpoint, from where you can see much of Rio.
+}}
+* {{do | image=EscolaMusica-UFRJ-1.jpg
+| name=UFRJ School of Music | alt=Escola de Música da Universidade Federal do Rio de Janeiro | url=
+| email= | address=Rua de Passeio 98 - Lapa |lat=-22.91361 | long=-43.17797| directions=
+| phone=+55 21 2240-1391 | fax= | hours=Daily 09:00-21:00 | price=Free
+| content=A good place to catch free classical music concerts. Stop by during the day for a schedule or check the newspaper for events, as the surrounding neighborhood can be a bit shady at night.
+}}
+
+== Buy ==
+* {{buy
+| name=Saara | alt=Feirão Do Saara | url= | email=
+| address=surrounding Rua Buenos Aires between Praça da República and Rua dos Andrades ~Rua da Alfândega, 187 | lat=-22.90381 | long=-43.18475 | directions=M1, 2: Presidente Vargas or Uruguaiana
+| phone= | tollfree= | fax=
+| hours= | price=
+| content=Nothing to do with the desert, this bazaar is named after an association of small shop owners that was established there on the early 1900s, most of them from the [[Middle East]] and Jews from [[Europe|Eastern Europe]]. There are also lots of Chinese businesses. Today, it has a wide variety of shops, selling almost anything. From trousers to gum, from licorice to Carnaval costumes, you can find virtually everything on the always crowded - yet peaceful - pedestrian-only parallel streets. A very popular tour during weekdays, but be on time. After 6 o'clock the shops close and the once filled streets become empty.
+}}
+* {{buy
+| name=Music shops | alt= | url= | email= | address=Rua Carioca | lat=-22.90675 | long=-43.18077
+| directions= | phone= | hours= | content=While a handcrafted guitar will easily go for thousands of reais, you may want to pick up an inexpensive ''cavaquinho'' or ''cuica''. One block north on Rua 7 de Setembro there are some CD and record shops, though their offerings are meager.
+}}
+
+== Eat ==
+=== Budget ===
+* {{eat
+| name=Bistrô do Paço | url=http://www.bistro.com.br | email=
+| address=Praça XV 48 - Centro | lat=-22.9030 | long=-43.1729
+| directions=in the courtyard of the Paço Imperial | phone=+55 21 2262-3613 | fax=
+| hours=Mon-Fri 11:30-19:30, Sat Sun 12:00-19:00 | price=R$12-18 | content=Quick and quiet spot for a light lunch.
+}}
+
+=== Mid-range ===
+* {{eat
+| name=Al-Kuwait | alt= | url=http://alkuwait.com.br/ | email=
+| address=Av. Treze de Maio, 23 - Centro | lat= | long= | directions=
+| phone=+55 21 2240-1114 | tollfree=
+| hours= | price=
+| content=A good place to try the Brazilian take on Middle Eastern food.
+}}
+* {{eat | image=Confeitaria Colombo, Rio.JPG
+| name=Cafe Colombo | alt=Confeitaria Colombo | url=http://www.confeitariacolombo.com.br
+| email=contato@confeitariacolombo.com.br | address=Rua Gonçalves Dias 32 - Centro
+| lat=-22.90519 | long=-43.17869 | directions= | phone=+55 21 2232-2300 | fax= | hours= | price=
+| content=Dates back to 1894 and has a dazzling tea room and arguably the best sweets and other delicacies in town.
+}}
+* {{eat
+| name=Casa Cavé | url=http://www.confeitariacave.com.br | email=
+| address=Rua Uruguaiana 11 - Centro | lat= | long= | directions=
+| phone=+55 21 2222-2358 | tollfree= | fax= | hours= | price= | content=
+}}
+* {{eat | image=Pizzaria Guanabara - Lapa.jpg | name=Pizzaria Guanabara | alt= | url=http://www.pizzariaguanabara.com.br/ {{dead link|August 2020|December 2020}} | email=pizzariasguanabara@gmail.com | address=17, Avenida Mem de Sá | lat=-22.91358 | long=-43.17987 | directions=Wwst of Praca Passeio Publico | phone=+55 21 2224-9358 | hours= | price= | content=Delivery service. - Other units: Avenida Ataulfo de Paiva, 1228 - Leblon. (+55 21 2294-0797), - Avenida Armando Lombardi, 75, Loja A - Barra da Tijuca, (+55 21 3153-4040).
+}} {{Dead link|date=October 2026 |bot=InternetArchiveBot }}
+* {{eat | name=Olla Gourmet | alt= | url=http://ollagastronomia.com.br/contato.htm | email= | address=Rua Alcindo Guanabara | lat=-22.91069 | long=-43.17699 | directions=NW of M1, 2: Cinelândia | phone=+55 21 2240-8823 | tollfree= | hours= | price= | image=Municipal Café.JPG | content=Buffet and cafe of salads, different meats, and desserts.
+}} {{Dead link|date=November 2026 |bot=InternetArchiveBot }}
+* {{eat
+| name=Restaurante Nova Capela | alt= | url=https://www.facebook.com/novacapelalapa/ | email=
+| address=Av. Men de Sá, 96 - Lapa | lat= | long= | directions=
+| phone=+55 21 2252-6228 | tollfree=
+| hours= | price=
+| content=Try the house specialty of mutton with rice and broccoli (''carneiro com arroz com brócolis'').
+}}
+* {{eat
+| name=Pilão de Pedra Restaurant | alt=Restaurante Pilão de Pedra | url=https://www.instagram.com/pilaodepedramalfloriano/ | email=
+| address=Av. Mal. Floriano, 104 | lat=-22.90408 | long=-43.1807 | directions=north of Av. Vargas
+| phone=+55 21 2233-0358 | tollfree=
+| hours= | price=
+| image=Restaurante Pilão de Pedra.jpg
+| content=Another weigh & pay buffet that includes sushi.
+}}
+* {{eat
+| name=Restaurant Sobrenatural | alt=Restaurante Sobrenatural | url=https://www.facebook.com/RestauranteSobrenaturalSantaTeresa/ | email=
+| address=432, Rua Almirante Alexandrino, Santa Teresa | lat=-22.9215 | long=-43.1855 | directions=1.5 km west of M1, 2: Glória; or take tram to stop Largo des Guimares further 100-m walk
+| phone=+55 21 2224-1003 | tollfree=
+| hours=Mon–Sat and holidays | price=
+| image=Restaurante Sobrenatural.jpg
+| content=Has some of the freshest fish in Rio. Go on Monday, Wednesday or Friday, when they have live samba and chorinho music by renowned artists. Try their ''moqueca'' dishes. Air Conditioning.
+}}
+* {{eat
+| name=Ponto de Encontro Ximeninho | alt= | url=https://osximenes.com.br/ | email=
+| address=Praça João Pessoa, 7 | lat= | long= | directions=
+| phone=+55 21 2232-3775 | tollfree=
+| hours= | price=
+| lastedit=2021-01-11
+| content=Come here for some comfort Brazilian food, little fritters and feijoada and a Brahma to wash it down.
+}}
+
+=== Splurge ===
+* {{eat
+| name=Aprazível | url=http://www.aprazivel.com.br | email=
+| address=Rua Aprazível 62 - Santa Teresa | lat= | long= | directions=
+| phone=+55 21 2305-9174 | fax= | hours=Thu-Sat 12:00-01:00, Sun 13:00-18:00 | price=R$35-50
+| content=This [[Minas Gerais|''restaurante mineiro'']], inside an antique villa, has nice veranda and garden seating with great views of Guanabara Bay. Reservations recommended.
+}}
+* {{eat | name=Espirito Santa | url=http://www.espiritosanta.com.br | email= | address=Rua Almirante Alexandrino 264 - Santa Teresa | lat= | long= | directions= | phone=+55 21 2508-7095 | fax= | hours=Mon-Wed 11:30-18:00, Thu-Sat 11:30-00:00, Sun 11:30-19:00 | price=R$25-35 | content=Another fine restaurant in an old villa built in the 1930s, this eatery serves exotic dishes from the [[North (Brazil)|Amazon]] region, including fish such as piranha, and unusual fruits like ''cupuaçu'', ''taperabá'', and ''jambu''. They also have a good selection of regional ''cachaças''.
+}} {{Dead link|date=November 2026 |bot=InternetArchiveBot }}
+
+== Drink ==
+*{{drink
+| name=Armazém São Thiago (Bar do Gomez) | alt= | url=http://www.armazemsaothiago.com.br/ {{dead link|June 2020|December 2020}} | email=armazemsaothiago@gmail.com
+| address=Rua Áurea, 26 - Santa Teresa | lat=-22.92137 | long=-43.18953 | directions=5-min walk from Largo do Guimarães, corner or R. Áurea and R. Monte Alegre
+| phone=+55 21 2232-0822 | tollfree=
+| hours=Mon-Sat 12.00-01.00, Sun 12.00-22.00 | price=
+| image=Armazém São Thiago.jpg
+| content=A beautifully restored former grocery store, with a high ceiling, nice wooden furnishings, and beer that's always ice-cold. Located a bit past where most tourists get off the tram, and frequented by an eclectic local crowd which spills out on to the sidewalk even in the afternoon.
+}}
+* {{drink
+| name=Bar Simplesmente | url= | email= | address=Rua Pascoal Carlos Magno, 115 - Santa Teresa
+| lat= | long= | directions=just past Largo do Guimar&atilde;es | phone=+55 21 2508-6007 | fax=
+| hours= | price= | content=Lively and popular with the young crowd. And not simply a bar; the food is inexpensive but good.
+}}
+* {{drink
+| name=Beco do Rato | url=http://www.becodorato.com.br | email=
+| address=Rua Joaquim Silva, 11 - Lapa | lat= | long= | directions=
+| phone= | tollfree= | fax= | hours=Tue Thu Fri evenings | price=
+| content= This is in fact not a club but a street party. This place was a quite small and hidden beer and beverage deposit store. After a change in the administration it changed into a bar, offering good quality live music, and turned into one of the nicest street parties in Rio. Laid-back atmosphere typical of Rio, samba and beer. Is surrounded by historical buildings in this old forgotten spot of Lapa. On Tuesdays they have a "roda de samba" involving samba players sitting around a big table and people around singing and dancing. Nice day to go: get there early around 21:30. On Thursdays nights, chorinho is played (old style instrumental samba). Nice to see the old school players doing their best there, a bit of Buena Vista. On Fridays is the busiest day, with samba till 03:00.
+}}
+* {{drink
+| name=Goya Beira | url= | email= | address=Largo das Neves 13 - Santa Teresa
+| lat= | long= | directions= | phone=+55 21 2232-5751 | fax= | hours=Sun-Thu 17:30, Fri Sat 17:30-02:00
+| price= | content=Pleasant little place for a drink or two, with a view of Praça Neves with the tram line. If you get hungry, try the pizza.
+}}
+* {{drink
+| name=Carioca da Gema | alt= | url=https://www.barcariocadagema.com.br/ | email=
+| address=Av. Mem de Sá 79 - Lapa | lat= | long= | directions=
+| phone=+55 21 98556-0834 | tollfree=
+| hours=Mon-Sat | price=
+| content=Located in a nice old house from the 1900s, this place always has good samba groups playing. One of the best days is on Monday nights when on stage you can see one of the most powerful voices of samba, the singer Richah, with his group playing old Carnaval songs.
+}}
+* {{drink
+| name=Circo Voador | url= | email= | address=Arcos da Lapa - Lapa | lat= | long= | directions=
+| phone=+55 21 2533-5873 | fax= | hours= | price=
+| content=Live music venue with plenty of live Carioca music.
+}}
+* {{drink | name=Clube Dos Democraticos | url=http://www.clubedosdemocraticos.com.br/ | email= | address=Rua do Riachelo 91/93 - Lapa | lat= | long= | directions= | phone=+55 21 2252-4611 | tollfree= | fax= | hours= | price= | content=Clube dos Democráticos was founded in 1867 and is one of the first carnaval groups of Rio. Nowadays the great ballroom of the beginning of the 20th century houses one of the best places to dance Brazilian rhythms, especially samba, in Rio. Best days are Wednesday and Thursday. Wednesday is the day of Forró (a Brazilian rhythm from Northeast really popular throughout the country) and on Thursday the traditional samba. Both days are awesome, if you're looking to experience a genuine Brazilian atmosphere where people dance all night long, even if you don't know any step of the ballroom samba, you'd be mostly invited to dance and taught by the locals. Inexpensive big beer bottles and caipirinhas.
+}} {{Dead link|date=November 2026 |bot=InternetArchiveBot }}
+* {{drink
+| name=Rio Scenarium | alt= | url=http://www.rioscenarium.com.br | email=
+| address=Rua do Lavradio 20 - Lapa | lat= | long= | directions=
+| phone= | tollfree=
+| hours=Tue-Sat | price=
+| content=One of the most beautiful and best-known samba clubs in Rio de Janeiro. Was once elected by the British newspaper The Guardian as being one of the top 10 bars in the world. Nice decor, filled with antiques, paintings, medieval armors, old bicycles, etc., in an amazing 19th-century warehouse. Three floors: on the first floor the main stage, second floor is an annex where sometimes another band plays or there is a DJ playing mostly Brazilectro (mix of electronic music with Brazilian songs). Fridays and Saturdays are the busiest nights and sometimes specially in the summer there are pretty long lines, so get there early, around 22:00, to avoid them. Bring a valid ID/passport (copy is also accepted) to get in. By the entrance you get a consumption card (don't lose it!) and you pay your consumption and entrance fees at the cashier before leaving the building. Dress up.
+}}
+* {{drink
+| name=Teatro Rival | url= | email=
+| address=Rua Álvaro Alvim 33 - Lapa | lat= | long= | directions=Metrô Cinelândia
+| phone=+55 21 2524-1666 | tollfree= | fax= | hours= | price= | content=
+}}
+* {{drink | name=Sacadura 154 | alt= | url=http://sacadura154.com.br/ | email= | address=Rua Sacadura Cabral 154 - Saúde | lat= | long= | directions= | phone=+55 21 2263-0667 | tollfree= | hours= | price= | content=Dance club.
+}} {{Dead link|date=November 2026 |bot=InternetArchiveBot }}
+
+== Sleep ==
+=== Budget ===
+* {{sleep
+| name=Hotel Aymore  | alt= | url= | email= | address=Rua Carlos Sampaio, 106
+| lat=-22.91165 | long=-43.18797 | directions=Three blocks south from Praça da República
+| phone= | hours= | price=Double/triple USD50/70 | content=}}
+* {{sleep
+| name=Pousada Favelinha | url=http://www.favelinha.com/ | email=
+| address=Rua Almirante Alexandrino 2023 - between Laranjeiras and Santa Teresa | lat=-22.9370
+| long=-43.2039 | directions=on the entrance road to the Vila Pereira da Silva favela
+| phone=+55 21 98854-3401 | fax= | hours= | price= | checkin= | checkout=
+| content=Might be your choice if staying in a favela is your cup of tea.
+}}
+
+=== Mid-range ===
+* {{sleep
+| name=Casa MangoMango | alt= | url=https://www.facebook.com/pages/Casa-Mango-Mango/206371212787244 | email=
+| address=Rua Joaquim Murtinho 587 | lat=-22.91588 | long=-43.18391 | directions=
+| phone=+55 21 2508-6440 | tollfree=
+| checkin=15:00-21:00 | checkout=11:00 | price=From US$80, R$330-750 (US$130-280) per night in Carneval season
+| content=A bed & breakfast that offers nice prices for couples and groups. Great view, too!.
+}}
+* {{sleep
+| name=ibis Rio de Janeiro Centro | alt= | url=https://all.accor.com/hotel/5534/index.en.shtml | email=
+| address=Rua Silva Jardim 32 - Centro | lat=-22.90774 | long=-43.18184 | directions=at Praça Tiradentes
+| phone=+55 21 3511-2500 | tollfree=
+| checkin= | checkout= | price=Double from R$189
+| content=Three-star hotel. Rooms: 250.
+}}
+*{{sleep
+| name=Hotel Inglês | alt= | url=https://www.facebook.com/pages/Hotel-Ingl%C3%AAs/197548000287599 | email=
+| address=Rua Silveira Martins, 20 - Flamengo | lat=-22.92543 | long=-43.17371 | directions=At the end of block towards the beach from Metro Catete
+| phone=+55 21 2558-3052 | tollfree=
+| checkin= | checkout= | price=
+| content=Nice location next to the park, but a bit overpriced compared to similar accommodation in the area.
+}}
+
+=== Splurge ===
+* {{sleep
+| name=Casa Beleza | alt= | url=https://www.casabeleza.com/ | email=
+| address=R. Laurinda Santos Lobo, 311 | lat= | long= | directions=
+| phone=+55 21 2224-7403 | tollfree=
+| checkin= | checkout= | price=Doubles from US$90, loft suite R$330, orange room R$280, blue room R$240 (2014)
+| content=Charming guest house in an exotic mansion with swimming pool and tropical gardens. The house was the former residence of the Governor of the State of Rio.
+}}
+* {{sleep
+| name=Ibis Santos Dumont | url= | email= | address=Avenida Marechal Câmara 280 - Centro
+| lat= | long= | directions= | phone=+55 21 3506-4500 | fax= | hours=
+| price=Dbl from R$230 | checkin= | checkout= | content=
+}}
+
+==Connect==
+
+==Stay safe==
+Avoid entering or leaving Santa Teresa on foot after nightfall. During the day it's a nice hike up the streets, but the neighborhood is surrounded by three different favelas, and muggings after dark are not unheard of even for the locals. Take taxis and stay in groups. Avoid dark, empty places in general.
+
+{{IsPartOf|Rio de Janeiro}}
+{{usabledistrict}}
+{{geo|-22.92|-43.22|zoom=14}}

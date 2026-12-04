@@ -1,0 +1,793 @@
+{{pagebanner|Rio de Janeiro Zona Sul banner 1.jpg|pgname=Zona Sul of Rio de Janeiro}}
+The '''South Zone''' of [[Rio de Janeiro (city)|Rio de Janeiro]] is  where most tourists usually stay. Lots of hotels, from the fancy 5-stars like Copacabana Palace to hostels, are to be found in the neighborhoods of '''Copacabana''', '''Ipanema''' and '''Leblon''', which also have three famous beaches, the latter two just being separated by the canal that drains the Lagoa into the sea.
+
+A little closer to downtown, the '''Gloria''', '''Catete''',  '''Botafogo''', and '''Flamengo''' neighborhoods are pleasant and full of ''Carioca'' character.
+
+==Get in==
+Most parts of the Zona Sul are easily accessible by bus or metro from Centro or Zona Norte. Line 1 of the subway runs from the [[Rio de Janeiro/Zona Norte|Zona Norte]] and [[Rio de Janeiro/Centro|Centro]] through most of the main neighborhoods of Zona Sul, as far as Praça General Osório at the east end of Ipanema.
+
+[http://www.realautoonibus.com.br/Site/NossasLinhas-Premium-00,,REAL81296020160125120732-25.html Real Auto Onibus]{{Dead link|date=January 2023 |bot=InternetArchiveBot }} offers direct bus connections from both airports to many locations in Zona Sul.
+
+==Get around==
+{{Mapframe|-22.96375|-43.21744|width=800|height=500|zoom=13}}
+{{Mapshape}}
+{{Mapshapes|Q1133623}}
+
+===By metrô===
+Line 1 services the Zona Sul as far west as Ipanema. The stops are:
+* '''Praça General Osório''' (in Ipanema) - for Ipanema Beach and Arpoador
+* '''Cantagalo''' (in Copacabana) - for Arpoador and the Rodrigo de Freitas Lagoon ("Lagoa")
+* '''Siqueira Campos''' (in Copacabana) - for Copacabana beach, and coaches to Ipanema, Leblon, and Gávea
+* '''Cardeal Arcoverde''' (in Copacabana) - for Copacabana and Leme beaches and Rio Sul mall
+* '''Botafogo''' - for Botafogo beach, Botafogo Praia Shopping mall, and indie/art movie theaters; connection (''integração'') bus to Urca/Sugar Loaf and Jardim Botânico.
+* '''Flamengo''' - for Flamengo beach, Guanabara Palace
+* '''Largo do Machado''' (in Laranjeiras) - connection (''integração'') for a bus to the Christ the Redeemer statue on Corcovado
+* '''Catete''' - for the Museum of the Republic
+* '''Glória''' - for Nossa Senhora da Glória church
+
+===By bicycle===
+There are a number of bike rental services, names and ownership have however changed a few times.
+
+==See==
+[[Image:Do alto.jpg|325px|thumb|Sugar Loaf aerial shot]]
+* {{see
+| name=Sugar Loaf Mountain | alt=Pão de Açucar | url=http://www.bondinho.com.br | email=
+| address=Av. Pasteur 520, Urca | lat=-22.9496 | long=-43.1566 | directions=
+| phone=+55 21 2546-8433 | tollfree=
+| hours=08:00-21:00 | price=R$99 (online), R$110 (box office)
+| wikipedia=Sugarloaf Mountain | image=PãoDeAçúcar 2.jpg | wikidata=Q210722
+| lastedit=2019-08-04
+| content=One of the defining landmarks of the city. The cable cars take you up from {{marker|type=go|name=Praia Vermelha station|lat=-22.9557 | long=-43.1670|image=Bondinho subindo o Morro da Urca.jpg}} for a breathtaking view of much of Zona Sul and the center, and also the city of [[Niteroi]], just across Guanabara Bay. You have to queue again at Urca Hill (Morro da Urca) station for the second part of the ride. You can also walk up a trail to this point (start on Trilha do Morro da Urca along the shore, then climb the stairs on your left) and take the cable cars to Pão de Açucar and back to Praia Vermelha for R$92, or just back to Morro da Urca for R$59, or just down to Praia Vermelha for R$39 (full prices). This ticket office closes at 19:30, the downward trip is free after that. At Morro da Urca you can take a sightseeing helicopter trip, if you can afford it. The area is pretty secure, thanks to the various military institutions nearby. The buses number 511, 512, 591 and 592 and the subway buses from Botafogo bring you to the base station. Do not make the mistake of thinking you have seen enough once you have seen the view from Cristo Redentor. Try Sugarloaf at sunset for a truly mind-blowing experience. It is also possible to hike/climb up via the [[Rio de Janeiro/Zona Sul#Hike/Climb sugarloaf mountain|Escalada do Costão]].
+}}
+[[File:Christ on Corcovado mountain.JPG|325px|thumb|Zona Sul seen from Corcovado]]
+* {{see
+| name=Christ the Redeemer Statue (Corcovado peak) | alt= | url=https://parquenacionaldatijuca.rio/como-visitar-o-corcovado/ | email=
+| address= | lat=-22.952272 | long=-43.210583 | directions=
+| phone=+55 61 2028-8757 | tollfree=
+| hours=08:00-19:00 | price=R$58 adults, R$32 children/students/seniors (included in price of some transportation)
+| image=Christ on Corcovado mountain.JPG | wikidata=Q506938
+| lastedit=2025-09-30
+| content=The {{m|710}} granite peak of Corcovado, capped by the famous 38-m statue of Jesus known as Christ the Redeemer (''Cristo Redentor''), has been the vantage point for countless picture postcards and travel posters through the ages. Its peak provides a sweeping panorama, from the interior of Guanabara Bay to the north, to ''Lagoa Rodrigo de Freitas'' (Rodrigo de Freitas' Lagoon) to the south. Access to the mountain as a whole is free, but most of the good views are within the paid area of the Christ statue. You can't enter the statue itself except for a small chapel at the bottom of it. 
+}}
+::There are different options to go up to the top:
+:#'''By tram'''. On a ride from {{marker|type=go|name=Cosme Velho station|lat=-22.94061|long=-43.19851|image=CorcovadoStation1.JPG}} through ''Floresta da Tijuca'' (Tijuca Forest), an island of subtropical rainforest in the middle of one of the most populous cities of South America. Trains can get very busy. Consider a lunchtime or afternoon trip when there are less coach parties. You can buy tram tickets the day before at the kiosk at the Rio Sul shopping centre (additional fees may apply) or via the official website. Same day tickets are sold at the ticket booth at Cosme Velho station, availability permitting. [https://www.tremdocorcovado.rio/ Official Website]. Departures every 20 min from 08:00 to 18:00, 7 days a week. Round trip including entry to statue area R$128 adult, R$102 children and students, R$67 seniors.
+:#'''By van'''. An alternative to the train is van service, which can pick you up at several different sites in the city. The [https://www.paineirascorcovado.com.br/ official vans with green national park markings] can take you all the way to the statue (and should include entry in the price), but there seems to also be another van company that runs only up to the Paineiras Visitor Center.
+:#'''By taxi or Uber'''. The closest you can get by taxi is the {{marker|type=go|name=Paineiras Visitor Center|lat=-22.94770|long=-43.21762|URL=https://www.paineirascorcovado.com.br/}}. From here you will have to either by a ticket for a short train or van ride, or walk via a hiking trail through the jungle (see below). Note that it can be difficult to get an Uber back down, especially at the end of the day, and cell signal can be spotty. A regular taxi may expect extra if you will not be using his taxi to go back down. There are many official taxi drivers who loiter around the entrance to the Cosme Velho tram station who will exaggerate the wait time and cost to convince you to go up with them. The visitor center is accessible by public road, but there's officially no public parking, so arriving in your own car may be a no-go.
+:#'''Hiking'''. If you skip the train and vans, you'll at least have to hike from the Paineiras Visitor Center to the statue area, where you can pay for just the basic entry ticket (follow trail signs to "Corcovado"). The trail starts from the righthand side of the visitor center, and is about 1-2km long with major uphill sections (give yourself 30-60 minutes each way unless you're a fast hiker). Most of it is a dirt trail through the jungle - experienced hikers will find it well-maintained and fairly easy, but non-hikers may feel a little intimidated. Much longer hikes can also take you there from other parts of the city. Most of the paths are well-marked (and on OpenStreetMaps), but you can get maps and guides as well. Robberies along hiking trails are not unheard of, but as of Sept. 2025 at least the trail from the visitor center to the statue is considered very safe from crime. Ask for recent advice if possible.
+
+* {{see
+| name=Arpoador | alt= | url= | email=
+| address= | lat=-22.990556 | long=-43.191667 | directions=
+| phone= | tollfree= | fax=
+| hours= | price=
+| wikipedia=Arpoador | image=Arpoador by Diego Baravelli-08345.jpg | wikidata=Q775787
+| content=The rocks at the Copacabana end of Ipanema beach. From here you can see a panorama including Corcovado and Sugar Loaf. It is supposed to be the best place to watch the sunset from in Rio. Reputedly a bit dangerous so go there at weekends when there are lots of people and a few police around.
+}}
+* {{see
+| name=Guanabara Palace | alt=Palácio Guanabara | url= | email=
+| address=Rua Pinheiro Machado - Laranjeiras | lat=-22.9376 | long=-43.1840 | directions=
+| phone= | tollfree= | fax=
+| hours= | price=
+| wikipedia=pt:Palácio Guanabara | image=Palácio Guanabara.jpg | wikidata=Q3813706
+| content=Former palace of the Imperial Princess, now the governor's office. Eclectic architecture. Not open to the public.
+}}
+* {{see
+| name=Largo do Boticário | alt= | url= | email=
+| address=Rua Cosme Velho | lat=-22.93954 | long=-43.20132 | directions=just up the hill from the Corcovado train station
+| phone= | tollfree=
+| hours= | price=
+| wikidata=Q10316367
+| content=A delightful square of well-preserved colonial style houses that date back to 1831.
+}}
+* {{see
+| name=Laranjeiras Palace | alt=Palacio das Laranjeiras, literally Palace of the Orange Trees | url= | email=
+| address=Parque Eduardo Guinle | lat=-22.9316 | long=-43.1834 | directions=From M1, 2: Largo do Machado go west about 500 m
+| phone= | tollfree= | fax=
+| hours= | price=
+| wikipedia=Palácio Laranjeiras | image=| wikidata=Q10343955
+| content=This is the official residence of the Governor of the State of the Rio de Janeiro
+}}
+* {{see
+| name=Monumento a Estácio de Sá | alt=Espaço Cultural do Monumento Estácio de Sá | url= | email=
+| address=Av. Infante Dom Henrique - Gloria | lat=-22.93989 | long=-43.16973 | directions=Near to Parque Brigadeiro Eduardo Gomes
+| phone= | tollfree= | fax=
+| hours= | price=
+| image=Monumento a Estacio de Sá.jpg
+| content=Erected in 1973. Homage to Estácio de Sá, the founder of Rio de Janeiro
+}}
+=== Churches ===
+* {{see
+| name=Basilica of the Immaculate Conception on the Botafogo Beach | alt=Basílica Imaculada Conceição na Praia de Botafogo | url= | email=
+| address=Praia de Botafogo, 266 | lat=-22.94319 | long=-43.18184 | directions=Between M: Botafogo and Flamengo
+| phone=+55 21 2551-7948 | tollfree= | fax=
+| hours= | price=
+| image=Basílica Imaculada Conceição.jpg
+| content=
+}}
+* {{see | image=
+| name=Our Lady of the Rosary Parish Church | alt= Igreja / Paróquia Nossa Senhora do Rosario | url= | email= | address=164, R. Gen. Ribeiro da Costa, Leme | lat=-22.9619 | long=-43.1698 | directions=M1: Cardeal Arcoverde one km west| phone= | hours= | price= | content=
+}}
+* {{see | name=Church of Our Lady | alt=Igreja Matriz de Nossa Senhora da Glória | url=https://www.nsdagloria.com.br/ | email= | address=~19, Rua Gago Coutinho, Rua das Laranjeiras, s/n°, Largo do Machado | lat=-22.9312 | long=-43.1798 | directions=M1, 2: Largo do Machado right there | phone= | tollfree= | hours=Schedule of Masses: Mon-Fri 07:00, 08:00, 09:00, 17:00, 18:00; Sat 07:00, 08:00, 09:00, 15:00, 17:00; Sun 07:30, 09:30, 10:30, 12:00, 17:00, 18:30, 20:00; Mondays 10:00-15:00, the church closes for cleaning | price= | image=Bloco da Ansiedade 26-02-2011 (3).JPG | content=
+}} {{Dead link|date=November 2026 |bot=InternetArchiveBot }}
+
+=== Museums ===
+* {{see
+| name=Casa das Canoas | alt= | url=http://www.casadascanoas.com.br/ | email=
+| address=Estrada das Canoas 1246 - São Conrado | lat=-22.993581 | long=-43.275300 | directions=
+| phone=+55 21 3322-3581 | tollfree= | fax=
+| hours=Tue-Fri afternoons | price=Adults R$10
+| wikipedia=pt:Casa das Canoas | image=Casa das canoas.jpg | wikidata=Q6816788
+| content=The former residence of architect Oscar Niemeyer. Call in advance.
+}}
+* {{see
+| name=Museum of Folklore Edison Carrero | alt=Museu de Folklore Edison Carrero | url=http://www.cnfcp.gov.br/ | email=
+| address=Rua do Catete 179 | lat=-22.92662 | long=-43.17501 | directions=M: Catete. Park of the Museum of the Republic
+| phone=+55 2122850441 | tollfree= | fax=
+| hours= | price=
+| lastedit=2019-07-21
+| content=Part of the National Centre for Folklore and Popular Culture (CNFCP). The museum was created in 1968 and today has around 13,000 objects by various authors, techniques and origins, kept in technical archives, available for consultation by institution-related post-graduate specialists, by appointment.
+}}
+* {{see
+| name=Indian Museum | alt=Museu do Índio | url=http://www.museudoindio.org.br/ | email=
+| address=Rua das Palmeiras 55 - Botafogo | lat=-22.951944 | long=-43.191111 | directions=
+| phone=+55 21 3214-8700 | tollfree= | fax=
+| hours=Tue-Fri 10:00-17:30, Sat Sun 13:00-17:00 | price=
+| wikipedia=Museu do Índio | image=MDOI.jpg | wikidata=Q6940631
+| content=Focusing on the history of Native Brazilians, with many artifacts including a home of the Umé culture. The gift shop has authentic handicrafts.
+}}
+* {{see
+| name=Carmen Miranda Museum | alt=Museu Carmen Miranda | url=http://www.cultura.rj.gov.br/espaco/museu-carmen-miranda | email=
+| address=Av. Rui Barbosa | lat=-22.9416 | long=-43.1722 | directions=in Flamengo Park
+| phone=+55 21 2299-5586 | tollfree= | fax=
+| hours= | price=
+| wikipedia=Carmen Miranda Museum | image=Museu Carmen Miranda - RJ.jpg | wikidata=Q10333423
+| content=Here you'll find an amusing collection of photographs, posters, musical recordings, and, of course, gigantic fruity hats worn by the singing star. The building looks like an abandoned space capsule in the middle of the park.
+}}
+* {{see | name=Army History Museum of Copacabana Fort | alt=Museu Histórico do Exército e Forte de Copacabana | url=http://www.mhexfc.eb.mil.br/pt-br/ | email=vanessa@decex.ensino.eb.br | address=Praça Coronel Eugênio Franco, 1 - Posto 6 - Copacabana | lat=-22.986763 | long=-43.187674 | directions=M1: Ipanema/General Osório, further five blocks east | phone=+55 21 2287-5357 | tollfree= | hours=Exhibition Halls: Tue-Sun 10:00-18:00. Observatories, Souvenir Vitacura, Colombo Confectionery and 18 do Forte Coffee Shop: Tue-Sun 10:00-20:00 | price=Adults R$6, over 60 years old R$3, students with student ID R$3 | wikipedia=Fort Copacabana | image=Forte de Copacabana panorama.jpg | wikidata=Q5470982 | content=
+}} {{Dead link|date=November 2026 |bot=InternetArchiveBot }}
+* {{see
+| name=Museum of the Republic | alt=Museu da República | url=http://museudarepublica.museus.gov.br/ | email=
+| address=Rua do Catete, 153 - Catete | lat=-22.925875 | long=-43.176197 | directions=Metrô Catete
+| phone=+55 21 285-6350 | tollfree= | fax=
+| hours= | price=
+| wikipedia=Catete Palace | image=Palácio do Catete - Museu da República.jpg | wikidata=Q1142766
+| content=The former presidential palace (1893-1960) hosts a museum of recent history and nice gardens, with an adjacent art gallery and small theatre that occasionally shows free movies. One of main features is the room where president Getúlio Vargas shot himself in 1954.
+}}
+* {{see
+| name=Museu Villa-Lobos | alt= | url=https://www.facebook.com/villalobosmuseum/ | email=mvillalobos@museuvillalobos.org.br
+| address=Rua Sorocaba, 200 - Botafogo | lat=-22.952 | long=-43.1905 | directions=Six blocks of west from M: Botafogo
+| phone=+55 21 2226-9020 | tollfree=
+| hours=Mon-Fri 10:00-17:30 | price=Free
+| wikidata=Q56641205
+| content=Heitor Villa-Lobos wrote about 1000 pieces and is considered one of the world's greatest composers. This small collection includes a number of personal items, musical instruments, pictures and hand-written work by Villa-Lobos.
+}}
+* {{see | name=Oi Futuro | alt=formerly Centro Cultural Telemar | url=http://www.oifuturo.org.br | email= | address=Rua Dois de Dezembro, 63 - Flamengo | lat=-22.930043 | long=-43.176518 | directions= | phone=+55 21 3131-3060 | tollfree= | hours= | price= | image=Caminhosoifuturo.jpg | wikidata=Q10333938 | content=This former telephone museum hosts a fine gallery with temporary exhibitions of digital art or art with interactive medias; it is sponsored by the local phone company.
+}} {{Dead link|date=October 2026 |bot=InternetArchiveBot }}
+* {{see
+| name=Instituto Moreira Salles (IMS) | alt= | url=http://www.ims.com.br | email=
+| address=Rua Marques de São Vicente 476, Gavea | lat=-22.981862 | long=-43.239039 | directions=
+| phone=+55 21 3284-7400 | tollfree= | fax=
+| hours= | price=Free
+| wikipedia=Instituto Moreira Salles | image=Instituto Moreira Salles na Gávea.jpg | wikidata=Q6041378
+| content=Cultural Centre - at these days hosting a photo exhibition of the construction of Brasilia. Guided tours: Tu-F at 17:00.
+}}
+
+===Parks===
+* {{see
+| name=Botanical Garden | alt=Jardim Botânico | url=http://www.jbrj.gov.br/ | email=
+| address=Jardim Botânico | lat=-22.97026 | long=-43.22433 | directions=
+| phone=+55 21 3874 1808 | tollfree= | fax=
+| hours=Daily 08:00-17:00 | price=R$4
+| wikipedia=Jardim Botânico, Rio de Janeiro | image=Aleia Barbosa Rodrigues, no Jardim Botânico do Rio de Janeiro - Brasil.jpg | wikidata=Q2383714
+| content=Planted in the 1800s, it is both a park and a scientific laboratory. It contains a huge collection of plants from all over the world, not only tropical ones. If you take the bus note that Jardim Botanico is also the name of a neighborhood and the road on which it is found so make sure you go all the way to the entrance. The gardens are well kept and very lush. Not far from the cafe, you are likely to hear swooshing sounds. Look up and you can see small monkeys swinging from tree to tree.
+}}
+[[Image:ParqueLage-CCBY.jpg|thumb|Mansion within Parque Enrique Lage]]
+* {{see
+| name=Parque Enrique Lage | alt=Parque Lage | url= | email=
+| address=Rua Jardim Botânico, 414 | lat=-22.9606 | long=-43.212 | directions=
+| phone=+55 21 3257 1800 | tollfree= | fax=
+| hours= | price=
+| wikipedia=Parque Lage | image=ParqueLage-CCBY.jpg | wikidata=Q7139641
+| lastedit=2017-06-19
+| content=Public park with walking trails through subtropical forest. A cafe offers drinks and meals. A trail goes up to Corcovado mountain from here. The land was the residence of industrialist Enrique Lage and his wife, singer Gabriella Besanzoni. During the 1920s Lage had the mansion remodeled by Italian architect Mario Vodrel, with interior paintings by Salvador Payols Sabaté. The mansion was notably featured in the 2003 music video for Snoop Dogg's single "Beautiful."
+}}
+* {{see
+| name=Flamengo Park | alt=Parque do Flamengo | url=http://www.parquedoflamengo.com.br/ | email=
+| address=along the bay between Flamengo and Glória | lat=-22.9328 | long=-43.1726 | directions=
+| phone= | tollfree= | fax=
+| hours= | price=
+| wikipedia=Flamengo Park | image=Rio-Aterro-Flamengo-Gloria.jpg | wikidata=Q5457206
+| content=1.2 million m² with broad walkways, Flamengo Beach, various monuments, and over 10,000 trees. To its north is the Museum of Modern Art (see [[Rio de Janeiro/Centro|Centro]]).
+}}
+* {{see
+| name=Parque Guinle | alt= | url= | email=
+| address= | lat= | long= | directions=
+| phone= | tollfree=
+| hours= | price=
+| wikipedia= | wikidata=Q22068970
+| lastedit=
+| content=
+}}
+
+==Do==
+* {{do
+| name=Hike/Climb Sugarloaf Mountain | alt=Escalada do Costão / Trilha do Pão de Açúcar | url=https://www.openstreetmap.org/way/456132512 | email=
+| address= | lat=-22.95116 | long=-43.15257 | directions=
+| phone= | tollfree=
+| hours= | price=
+| wikidata=Q63410218
+| lastedit=2019-03-27
+| content=If you are keen on hiking and climbing up the full way, check out this trail. Equipment is needed as there is a vertical section with potentially serious consequences in case of a fall. If you do not have your own rock climbing equipment, go with a guide. On the way down you can use the gondola for free to get to Morro da Urca. From there, you can follow an easy trail to get back to the ground.
+}}
+* {{do
+| name=Cláudio Coutinho Trail | alt=Pista Cláudio Coutinho | url= | email=
+| address=Urca | lat=-22.95302 | long=-43.15840 | directions=from the entrance to the Pão de Açucar cable car
+| phone= | tollfree=
+| hours=Daily 06:00-18:00 | price=Free
+| wikipedia=Pista Cláudio Coutinho | image=Pista claudio coutinho 1.jpg | wikidata=Q7198446
+| lastedit=2017-07-15
+| content=This pleasant walk follows the southern coast of Urca Hill (''Morro da Urca''), and side trails lead to various points on the hill, offering lush vegetation, monkeys, and nice views of the bay.
+}}
+*{{do
+| name=Planetarium Espaço Museu do Universo | url=http://www.rio.rj.gov.br/planetario/ | email=
+| address=Rua Vice-Governador Rubens Berardo, 100 – Gávea | lat=-22.9779 | long=-43.2304
+| directions=Buses 125, 157, 170, 410, 432 or 435 | phone=+55 21 2529-2146 | tollfree= | fax=
+| hours=Mon-Fri 09:00-17:00, Sat Sun and public holidays 14:30-17:00 | price=
+| content=There are shows, mainly for kids, in the planetarium on weekends. These are targeted at different age groups so it is essential to check the age the show you plan to attend is for or you may get stuck with one that is totally unsuitable. From Wednesday to Friday the space is also open without shows and there are around 60 hands-on scientific experiments to entertain kids.
+}}
+* {{do
+| name=Rodrigo de Freitas Lagoon | alt=Lagoa Rodrigo de Freitas | url= | email=
+| address= | lat=-22.971117 | long=-43.211718 | directions=
+| phone= | tollfree=
+| hours= | price=
+| wikipedia=Rodrigo de Freitas Lagoon | image=Lagoa Rodrigo de Freitas.jpg | wikidata=Q429897
+| content=A large lagoon in the middle of South Zone, with great views to Corcovado and Ipanema and Leblon beaches. You can run, walk, skate or cycle the 7.5 km around this freshwater lake and then retire to your luxurious Ipanema penthouse apartment, or just imagine it! Some have been known to swim in it although pollution levels are very high. Around Lagoa you can rent cycles, swan-shaped pedalos and, on the western side near where the helicopters take off, electric cars for younger kids.
+}}
+:* {{do
+| name=Pedalboats | alt=pedalinhos | url= | email=
+| address=on Lake Rodrigo de Freitas - Ipanema | lat= | long= | directions=near Cantagalo Park
+| phone= | tollfree= | fax=
+| hours= | price=R$10/half hour
+| content=Pedal the lake in these swan-shaped boats for 2-5 people.
+}}
+:* {{do
+| name=Quadracycle | url= | email=
+| address= | lat= | long= | directions=at the north end of the lake
+| phone= | tollfree= | fax= | hours= | price=R$10/hour
+| content=Take a ride around the lake on one of these unique contraptions, like a bicycle for two side-by-side riders under a little canopy.
+}}
+*{{do
+| name=Hanggliding and Paragliding | alt= | url= | email=
+| address=São Conrado | lat=-22.9881 | long=-43.2790 | directions=
+| phone= | tollfree= | fax=
+| hours= | price=R$250
+| image=Hang gliding Brasil.jpg
+| content=From the ramp atop Pedra Bonita, qualified instructors offer tandem flight courses in hang gliding, paragliding, and ultralight. Wind conditions are typically safe and offer splendid views of the surrounding beaches and mountains. Helicopter rides also available. Various clubs offer the experience: [http://www.betorotor.com/] and [skycenter@skycenter.com.br].
+}}
+* {{do
+| name=Panoramic helicopter rides | alt= | url=https://www.helisight.com.br/en/ | email=
+| address= | lat=-22.9512 | long=-43.1655 | directions=
+| phone= | tollfree= | fax=
+| hours= | price=
+| image=Heliponto- pão de açúcar.jpg
+| content=These are noisy and drive Rio's residents mad as the helicopters circle the statue of Christ, but if you can live with that and can afford it, a helicopter trip is likely to be the most memorable experience of your visit to Rio. There are 2 operators in the city:<br />Helisight: You can catch a copter at the first stage of the cable car ride up the Sugar Loaf or, alternatively, on the west edge of Lagoa. The basic trip takes in Sugar Loaf, Corcovado and Zona Sul (R$230 per person, minimum three people); longer, and more expensive, trips will take you to places such as the Maracana football stadium (R$350 per person). Prices quoted are web site prices. They may be negotiable on the day but no chance if a cruise ship is in town.<br />Panoramic Flight RJ in Barra da Tijuca
+}}
+* {{Do
+|name=Helicopter Rider|alt=Riocopter|url=https://riocopter.com.br
+|address=Av. Gen. Moisés Castelo Branco Filho, 700 - Golf Olímpico - Barra da Tijuca
+|phone=+55 21 98171-4002
+|content=A helicopter ride over the beautiful beaches and over Sugarloaf Mountain and Christ the Redeemer.
+}}
+[[File:Pedra da Gávea by 01.jpg|325px|thumb|View from Pedra da Gávea]]
+* {{do
+| name=Pedra da Gávea | alt= | url= | email=
+| address= | lat=-22.997140 | long=-43.284318 | directions=A taxi is the most convenient option to reach the {{marker|type=go|name=trailhead|lat=-23.002122|long=-43.295904}}. Alternatively take bus 557 towards Rio das Pedras and get off at {{marker|type=go|name=Avenida Vítor Konder bus stop|lat=-23.008130|long=-43.296790}}. From there it is just another 800-m walk to the trailhead. Alternatively take metro line L4 to Jardim Oceânico and walk 2.4 km to the trailhead
+| phone= | tollfree= | fax=
+| hours= | price=
+| wikipedia=Pedra da Gávea | image=Pedra da Gávea by 01.jpg | wikidata=Q2066357
+| lastedit=2017-05-10
+| content=Hike up this monolith of 844 m and enjoy one of the most spectacular city views in the world. It can be done either by booking a tour or on your own. The round trip takes roughly 4-5 hours and is strenuous and challenging with a stretch of light rock climbing ("Carrasqueira"). Bring enough water and food and wear proper shoes. Attention: There are stories online of people, who got robbed on the hike up.
+}}
+* {{do
+| name=Hike up the Morro Dois Irmãos | alt= | url= | email=
+| address= | lat=-22.99071 | long=-43.23984 | directions=Anyone wanting to complete this hike would travel to Vidigal. At the base, near the plaza (Praça do Vidigal), visitors may choose to ride to the Vila Olímpica soccer field (the entrance for the hike) by Kombi van or on the moto-taxis.
+| phone= | tollfree=
+| hours= | price=
+| image=Morro dois irmaos hike view 2.jpg
+| lastedit=2019-05-01
+| content=There are two viewpoints in this hike before reaching the final destination of the peak. From the first, you will be able to see Rocinha, which is the largest favela in Latin America, and a clear view of Pedra da Gávea. From the second, you are able to see Serra da Carioca, Gávea, Corcovado (where Christ the Redeemer stands tall), and Pedra Bonita. Once reaching the highest peak of the Morro Dois Irmãos you are able to see all of South Zone (Zona Sul) ranging from Botafogo to Leblon, including a beautiful view of Rodrigo de Freitas Lagoon (Lagoa Rodrigo de Freitas).
+}}
+
+=== Beaches ===
+[[Image:Ipanema.jpg|250px|right|thumb|Ipanema Beach]]
+Perhaps the best thing to do in Rio is ''nothing'', while sitting on its glorious beaches. Of the two most famous, '''Copacabana''' and '''Ipanema''', the former gets a bit more crowded (perhaps that will change now the Metro has been extended to Ipanema). Both have spectacular mountains to the side -- Sugar Loaf to the east of Copacabana, and ''Dois Irm&atilde;os'' ("The Two Brothers") to the west of Ipanema. Though famous, the water at South Zone beaches may not always be clean enough for swimming. Water quality goes down after heavy rain that washes pollution out to the sea-- it is advisable to ask your lifeguard.
+
+Leblon and Ipanema are usually OK; Copacabana sometimes has problems, especially after very rainy days. The seas at Leblon and Ipanema are also somewhat rougher than at Copacabana. Even when they appear calm this can be deceptive. A common problem is when swimmers venture out beyond the breakers and then cannot get back. There are lifeguards at all of the ``postos´´ and surfers can be relied on to help out swimmers in trouble. There is also a rescue helicopter that pulls people out of the water in a net. But you don´t really want to suffer the embarrassment of this happening to you so even if you are a strong swimmer, take care!
+
+Along Copacabana and Ipanema-Leblon there are ''postos'' (lifeguard watchtowers with toilets and changing facilities). Posto 6 is unaccountably missing, although it is generally considered to be opposite Rua Francisco Sá when Cariocas arrange to meet on the beach. Although beaches are often considered a plural, democratic space, there are still some informal (and not too strict) "social area" divisions.
+
+Beginning at Glória and winding outward toward the south and southwest, the beaches are:
+
+==== On Guanabara Bay ====
+[[File:Praia Vermelha panorama.jpg|thumb|Vermelha Beach]]
+Beaches on the bay are generally less popular, as they are relatively narrow and with smaller waves. Sometimes inappropriate for bathing.
+* {{do | image=Flamengo strand.jpg
+| name=Flamengo Beach | alt=Praia do Flamengo | url= | address=Av. Infante Dom Henrique |lat=-22.9322 | long=-43.1717 | directions= | content=
+}}
+* {{do
+| name=Botafogo Beach | alt=Praia de Botafogo | url= | email=
+| address= | lat=-22.9454 | long=-43.1807 | directions=
+| phone= | tollfree= | fax=
+| hours= | price=
+| wikipedia=pt:Praia de Botafogo | image=Awilda de Jaume Plensa (7958688704).jpg | wikidata=Q10352741
+| content=
+}}
+* {{do
+| name=Urca Beach | alt=Praia do Urca | url= | email=
+| address= | lat=-22.94799 | long=-43.16332 | directions=
+| phone= | tollfree=
+| hours= | price=
+| image=Praia beach rio.jpg
+| content=Popular with the residents of Urca.
+}}
+* {{do
+| name=Vermelha Beach | alt=Praia Vermelha | url= | email=
+| address= | lat=-22.95585 | long=-43.16457 | directions=
+| phone= | tollfree= | fax=
+| hours= | price=
+| wikipedia=Praia Vermelha (Rio de Janeiro) | image=PlayaVermelha.JPG | wikidata=Q203325
+| content=The "red beach". Very safe due to military base, which is nearby.
+}}
+
+==== Oceanic ====
+* {{do | image=Praia do Leme.jpg
+| name=Leme Beach | alt=Praia do Leme | url= | address= | lat=-22.9659 | long=-43.1725
+| directions=East of Copacabana | content=Somewhat less crowded than the Copacabana Beach
+}}
+* {{do
+| name=Copacabana Beach | alt=Praia do Copacabana | url= | email=
+| address= | lat=-22.9722 | long=-43.1834 | directions=
+| phone= | tollfree= | fax=
+| hours= | price=
+| wikipedia=Copacabana Beach | image=1 rio copacabana beach 2010.JPG | wikidata=Q21956705
+| content=Among the most famous beaches in the world, Copacabana attracts many tourists, both foreign and national. In summer, there are occasional free evening concerts of big name acts which draw huge crowds.
+}}
+* {{do | image=Rio New Year Fireworks.jpg
+| name=Arpoador Beach | alt=Praia do Arpoador | url= | address= | lat=-22.9872 | long=-43.2031
+| directions=Between Copacabana and Ipanema. | content=
+}}
+* {{do
+| name=Ipanema Beach | alt=Praia do Ipanema | url= | email=
+| address= | lat=-22.9871 | long=-43.2029 | directions=
+| phone= | tollfree= | fax=
+| hours= | price=
+| wikipedia=Ipanema#Beach | image=Ipaneman beach Rio de Janeirossa.jpg
+| content=The main beach for the middle-class, and specifically the ''Posto 9'' section (watchtower #9) is preferred by left-wingers, intellectuals, artists, journalists and similar beach-goers. You can easily walk into a politician or someone famous here. The area close to the Farme de Amoedo street in Ipanema is known to attract the gay crowd of the city, who show off openly their sexuality.
+}}
+* {{do | image=Praia do Leblon.JPG
+| name=Leblon Beach| alt=Praia do Leblon | url= | address= | lat=-22.98778 | long=-43.22321
+| directions=West of Ipanema and similar, but less crowded. | content=
+}}
+* {{do
+| name=São Conrado Beach | alt=Praia do São Conrado | url= | email=
+| address= | lat=-23.0003 | long=-43.2675 | directions=
+| phone= | tollfree=
+| hours= | price=
+| wikipedia=pt:Praia de São Conrado | image=Sunbathing, Rio de Janeiro.jpg | wikidata=Q10352894
+|lastedit=2024-02-03| content=On the other side of the ''Dois Irm&atilde;os'' mountain west of Leblon, this beach is popular with middle class people and favela dwellers alike. Good surfing and hang-gliding opportunities. Sometimes inappropriate for bathing. The south zone can be seen through a helicopter ride where you can marvel at the magnificent view of the most beautiful beaches in the capital of Rio de Janeiro, as well as flying over monuments such as Sugarloaf Mountain and Christ the Redeemer.
+}}
+
+=== Samba schools ===
+[[Image:Praia do Leblon.JPG|250px|right|thumb|Leblon Beach]]
+* {{do
+| name=Acadêmicos da Rocinha | alt= | url=https://www.facebook.com/passistasdarocinhaoficial/about | email=
+| address=Rua Bertha Lutz, 80 - São Conrado | lat= | long= | directions=
+| phone=+55 21 3205-3318 | tollfree=
+| hours= | price=
+| content=
+}}
+
+== Learn ==
+* {{listing
+| name=Cook in Rio | url=http://www.cookinrio.com | email=info@cookinrio.com
+| address=Rua Visconde de Piraja 281 shop 213, Ipanema | lat=-22.98465025983586 | long=-43.203733461570295 | directions=
+| phone=+55 21 98894-9857 | tollfree= | fax= | hours= | price=USD 85
+|lastedit=2023-07-10| content=Learn some of the most traditional and delicious Brazilian meals and drinks, like cassava sticks, fish ''moqueca'',  banana farofa, ''caipirinhas'' and ''brigadeiro''. Ideal for cloudy or rainy weather.
+}}
+
+== Buy ==
+* {{buy
+| name=Hippie Fair | url= | email= | address=Praça Osário - Ipanema | lat= | long= | directions=
+| phone= | tollfree= | fax= | hours=Every Sun | price=
+| content=Here you will find everything from soapstone ''Redentor'' statues to swizzle sticks carved with Amazonian birds. There are several vendors selling the same thing so you can have fun bargaining.
+}}
+* {{buy
+| name=Hype Babalonia | url= | email= | address=Rua Jardim Botânico 971, Gávea | lat=-22.9715
+| long=-43.2240 | directions=at the Jockey Club race trackn | phone= | fax=| hours=Sat Sun 14:00-22:00 | price= | content=This market has some more upscale merchandise and you will find fewer tourists. It is a place where middle class Cariocas do some bargain shopping.
+}}
+* {{buy
+| name=Shopping Cidade Copacabana | alt= | url= | email= | address=R. Siqueira Campos, 138 |lat=-22.9664 | long=-43.1878| directions=M1: Siqueira Campos| phone= | hours= | price= | content=
+}}
+* {{buy
+| name=Pé de Bói | url=http://www.pedeboi.com.br/ | email=
+| address=Rua Ipiranga 55 - Laranjeiras | lat=-22.9342 | long=-43.1823
+| directions=Rua Esteves Júnior cnr. Between M1, 2: Flamengo and Largo do Machado
+| phone=+55 21 2285-4395 | fax= | hours=Mon-Fri 09:00-19:00, Sat 09:00-13:00 | price=
+| content=One of the best places to get authentic local handicrafts. A lovely store with many great gift ideas. There are two floors, the first full of items for sale, such as pieces made from wood, ceramic and fibre, fit to decorate any living room space. The second floor is where they sometimes have art exhibits, usually related to Brazilian history, culture or customs from various regions that are distinctly scattered throughout the country.
+}}
+
+=== Books ===
+* {{buy
+| name=Livraria Argumento | alt= | url=https://www.livrariaargumento.com/ | email=
+| address=Rua Dias Ferreira 417 - Leblon | lat= -22.9829 | long= -43.2264 | directions=
+| phone=+55 21 2239-5294 | tollfree=
+| hours=Mon-Fri 09:00-12:30, Sat Sun 10:00-12:30 | price=
+| content=Good selection of English books. Popular with local intellectuals and artists.
+}}
+* {{buy
+| name=Livraria da Travessa | url=http://www.travessa.com.br/ | email=
+| address=Rua Visconde de Pirajá 572 - Ipanema | lat= | long= | directions=
+| phone=+55 21 3205-9002 | tollfree= | fax= | hours=Daily 12:00-00:00 | price=
+| content=Nice bookshop which allows you to choose a book to peruse while you sip coffee in the café. Small section of foreign-language books.
+}}
+
+=== Shopping malls ===
+[[Image:ShoppingDaGavea.jpg|250px|right|thumb|Shopping da Gávea]]
+* {{buy
+| name=Botafogo Praia Shopping | url=http://www.botafogopraiashopping.com.br | email=
+| address=Praia de Botafogo 400 - Botafogo | lat=-22.9474 | long=-43.1830
+| directions=From M1,2: Botafogo two blocks north | phone=+55 21 3171-9559
+| fax= | hours= | price= | content=Has a food court with a panoramic view.
+}}
+* {{buy
+| name=Casa & Gourmet Shopping | alt= | url=http://www.casaegourmet.com.br/ | email=
+| address=Rua General Severiano, 97 Botafogo | lat=-22.95399 | long=-43.17792 | directions=
+| phone=+55 21 2542-5693 | tollfree=
+| hours=Mon-Sat 10:00-22:00; Sun 15:00-21:00; holidays 15:00-21:00 | price=
+| content=This little mall has good restaurants and shops specialized in things for home from furniture to glasses.
+}}
+* {{buy
+| name=Shopping Cassino Atlântico | url=http://www.shoppingcassinoatlantico.com.br | email=
+| address=Av. Atlântica 4240 - Copacabana | lat=-22.98633 | long=-43.18960| directions=Take a bus 360, 382, 455, 484, 557 to stop BRS 3 - Joaquim Nabuco | phone=+55 21 2523-8709 | fax= | hours= | price= | content=
+}}
+* {{buy
+| name=Shopping Leblon | url=http://www.shoppingleblon.com.br | email=
+| address=Av. Afrânio de Melo Franco, 290, Leblon | lat=-22.9826 | long=-43.2167 | directions=
+| phone= | tollfree= | fax= | hours= | price= | content=A new and sophisticated mall with 200 stores, 4 cinema screens and a food court that looks out on the ''Lagoa''.
+}}
+* {{buy | name=São Conrado Fashion Mall | url=http://www.scfashionmall.com.br/ | email= | address=Estrada da Gávea, 899 - São Conrado | lat=-22.9963 | long=-43.2592 | directions=Next to Gavea Golf & Country Club | phone=+55 21 2111-4444 | fax= | hours= | price= | content=High-end mall with 140 stores including brand names like Diesel, Fendi, and Emporio Armani.
+}} {{Dead link|date=October 2026 |bot=InternetArchiveBot }}
+* {{buy
+| name=Shopping Rio Sul | alt=Torre Rio Sul | url=http://www.riosul.com.br/ | email=
+| address=Rua Lauro Sodré, 446 - Botafogo | lat=-22.957272 | long=-43.176944 | directions=just north of the tunnel from Botafogo to Copacabana
+| phone=+55 21 3527-7257, +55 21 2122-8070 | tollfree= | fax=
+| hours= | price=
+| wikipedia=pt:Shopping Rio Sul | image=Interior do Rio Sul Shopping.jpg | wikidata=Q10371190
+| content=The largest mall in the Zona Sul, with 7 floors and 400 stores.
+}}
+* {{buy
+| name=Shopping da Gávea | alt= | url=http://www.shoppingdagavea.com.br/ | email=
+| address=Rua Marquês de São Vicente 52 - Gávea | lat=-22.97529 | long=-43.22848 | directions=Rua das Acacias corner.
+| phone=+55 21 2294-1096 | tollfree= | fax=
+| hours=Stores Mon-Sat 10:00-22:00, Sun 13:00-21:00, holidays 14:00-21:00; food and leisure: Mon-Sat 10:00-23:00, Sun and holidays 12:00-23:00 | price=
+| wikipedia=pt:Shopping da Gávea | image=ShoppingDaGavea.jpg | wikidata=Q10371205
+| content=200 stores and a movie theater. Services: free Wi-Fi, Family bathrooms; 'Torres' loading ChargeBox, recharge your mobile for free within 30 minutes; carts available for children, motorized wheel chairs; available for withdrawals and payments: Banco do Brasil, Itaú, Caixa e Banco 24 hr; English Support Services for tourist information about the city of Rio de Janeiro; valet parking.
+}}
+
+==Eat==
+===Budget===
+* {{eat
+| name=Cervantes | alt= | url=http://restaurantecervantes.com.br/ | email=
+| address=Av Prado Junior 335B - Copacabana | lat=-22.96244 | long=-43.17582 | directions=M1: Cardeal Arcoverde
+| phone=+55 21 2275-6147 | tollfree=
+| hours=closes only with the sun raising | price=
+| content=The menu is composed by big sandwiches, with whatever you want: ham, salami, cheese, tenderloin and so on, with one home special ingredient: a big pineapple slice. It's a tropical taste to the end of your night. Famous for making their classic filet mignon and pineapple sandwich in the blink of an eye. Look out for the legendary "Penguin Waiter", who've been working there forever. You won't have a problem to find out who he is.
+}}
+* {{eat
+| name=Galeria Condor | alt= | url=https://www.facebook.com/galeriacondorrio/ | email=
+| address=Largo do Machado, 29 - Catete | lat=-22.9303 | long=-43.1781 | directions=
+| phone= | tollfree=
+| hours= | price=
+| content=This two-story shopping arcade has a number of inexpensive '''Middle Eastern''' restaurants on the ground floor.
+}}
+
+===Mid-range===
+* {{eat | name=Le Bistrôt Du Cuisinier | url=http://www.lebistrotducuisinier.com.br | email= | address=Avenida Henrique Dumont 71 - Ipanema | lat= | long= | directions= | phone=+55 21 2540-4830 | tollfree= | fax= | hours= | price= | content=Some fine Parisian cuts here, roast duck, whatever you like. 
+}} {{Dead link|date=November 2026 |bot=InternetArchiveBot }}
+* {{eat
+| name=Berbig&atilde;o | url= | email=
+| address=Rua Catete, 150 - Catete | lat= | long= | directions=next to Metro Catete
+| phone=+55 21 2205-7245 | tollfree= | fax= | hours= | price=
+| content=Seafood restaurant with good selection.
+}}
+* {{eat
+| name=Cantina Donanna | url= | email=
+| address=Rua Domingos Ferreira 63-B - Copacabana | lat= | long= | directions=
+| phone= | tollfree= | fax= | hours= | price=R$10-20
+| content=Italian cuisine.
+}}
+* {{eat | name=Casa da Feijoada | url=http://www.cozinhatipica.com.br/ | email= | address=Rua Prudente Morais 10 - Ipanema | lat= | long= | directions= | phone=+55 21 2247-2776 | tollfree= | fax= | hours= | price= | content=Serves nothing but traditional, authentic Brazilian feijoada.
+}} {{Dead link|date=November 2026 |bot=InternetArchiveBot }}
+* {{eat
+| name=Filé de Ouro | url= | email=
+| address=Rua Jardim Botânico 731 - Jardim Botânico | lat= | long= | directions=
+| phone=+55 21 2259-2396 | tollfree= | fax= | hours= | price=
+| content=A good alternative to ''churrascarias'', this steakhouse is simple and cozy. During the weekends there are usually big lines, but the steak is delicious. Try ''Filé à Oswaldo Aranha'', with toasted garlic.
+}}
+* {{eat
+| name=Gula Gula | alt= | url= | email=
+| address=Rua Anibal de Mendonça 132 - Ipanema | lat= | long= | directions=
+| phone=+55 21 2259-3084 | tollfree=
+| hours= | price=R$20-35
+| content=A trendy restaurant with excellent salads, main dishes and desserts.
+}}
+* {{eat
+| name=Carretão | alt= | url=http://www.clubecarretao.com.br/produto/56/carretao+siqueira+campos+churrascaria:+rodizio+de+carnesguarnicoes+buffet+de+saladas+comida+japonesa+queijos+finos.html | email=
+| address=Rua Siqueiro Campos 23 - Copacabana | lat= | long= | directions=
+| phone=+55 21 2236-3435 | tollfree=
+| hours= | price=R$53
+| content=Good-value ''rodizio'' – all-you-can-eat salad and barbecue.
+}}
+* {{eat
+| name=Nam Thai | url= | email=
+| address=Rua Rainha Guilhermina 95 B - Leblon | lat= | long= | directions=
+| phone=+55 21 2259-2962 | tollfree= | fax= | hours= | price=R$50-100
+| content=Fairly authentic and very popular Thai restaurant. Reservations essential at weekends.
+}}
+* {{eat
+| name=New Natural | url= | email=
+| address=Rua Barão do Torre 173 - Ipanema | lat= | long= | directions=
+| phone= | tollfree= | fax= | hours= | price=
+| content=A good per-kilo restaurant. It is attached to a whole foods shop and has a good buffet selection, including sushi.
+}}
+* {{eat
+| name=Via Sete | alt= | url=http://www.viasete.com.br | email=
+| address=Garcia D'Ávila | lat= | long= | directions=
+| phone= | tollfree=
+| hours= | price=
+| wikidata=
+| lastedit=2024-10-14
+| content=This grill restaurant offers a great bang for the buck: from their veranda you get to people-watch pretty Brazilians. There you can enjoy tasty wraps and sandwiches.
+}}
+
+=== Splurge ===
+* {{eat
+| name=Manekineko Leblon | url= | email=
+| address=Rua Dias Ferreira, 410 - Leblon | lat=-22.983283 | long=-43.226190 | directions=
+| phone=+55 21 2540-7641 | tollfree= | fax= | hours= | price= | content=Sushi.
+}}
+* {{eat
+| name=Marius Carnes | url=http://www.marius.com.br/ | email=
+| address=Avenida Atlântica 290 - Leme | lat= | long= | directions=
+| phone=+55 21 2104-9000 | tollfree= | fax= | hours= | price=
+| content=One of the best ''churrascaria'' in town.
+}}
+* {{eat
+| name=Viva Gastronomia | url=https://vivagastronomia.com.br/ | email=
+| address=Av. Nossa Senhora de Copacabana, 796 - Copacabana | lat=-22.972804 | long=-43.188527
+| directions= | phone=+55 21 2549-3046 | fax= | hours= | price=
+| content=Very good all-you-can-eat ''rodizio''.
+}}
+* {{eat
+| name=Sushi Leblon | url=http://www.sushileblon.com | email=
+| address=Rua Dias Ferreira, 256 - Leblon | lat=-22.984247 | long=-43.227213 | directions=
+| phone=+55 21 2512-7830 | tollfree= | fax= | hours= | price= | content=
+}}
+* {{eat
+| name=Zazá Bistrô Tropical | url=http://www.zazabistro.com.br | email=
+| address=Rua Joana Angélica, 40 - Ipanema | lat=-22.985571 | long=-43.204883 | directions=
+| phone=+55 21 2247-9101 | tollfree= | fax= | hours= | price=
+| content=A trendy, sexy and exotic place with great South Asian dishes. Good to go as a couple.
+}}
+
+== Drink ==
+=== Bars ===
+* {{drink
+| name=Academia da Cachaça | url=http://www.academiadacachaca.com.br/english/menu/index.htm | email=
+| address=Rua Conde de Bernadotte 26 - Leblon | lat= | long= | directions=
+| phone= | tollfree= | fax= | hours= | price=
+| content= With over 500 varieties, this is the place to start your studies of Brazil's national drink.
+}}
+* {{drink
+| name=Bip Bip | url= | email= | address=Rua Almirante Gonçalves 50D - Copacabana | lat= | long=
+| directions= | phone=+55 21 2267-9696 | tollfree= | fax= | hours=19:00-01:00 | price=
+| content=This unpretentious and thoroughly un-touristy hole-in-the-wall ''botequim'' has been a favorite hang-out of top local musicians for decades and hosts regular live choro, samba, and bossanova performances.
+}}
+* {{drink
+| name=Empório | url= | email= | address=Rua Maria Quitéria 37 - Ipanema | lat= | long=
+| directions= | phone= | tollfree= | fax= | hours= | price=
+| content=Popular with the younger crowd, that hangs out there to listen to DJs playing rock. Most of the crowd hangs out there because they are underage and can't get in the underground nightclubs. Gets packed with foreigners during summer.
+}}
+* {{drink
+| name=Garota de Ipanema | url= | email=
+| address=Rua Vinicius de Moraes and Rua Prudente de Morais - Ipanema | lat= | long= | directions=
+| phone= | tollfree= | fax= | hours= | price=
+| content=There's no better place in Rio, Brazil, or even the world to watch bathing beauties stroll by than this cafe-bar, named after the song which according to legend was written here in 1962.
+}}
+*{{drink
+| name=Mamma Jamma Pizzeria Rústica | alt= | url=https://mammajamma.com.br/ | email=
+| address=Rua Saturno de Brito, 50 | lat= | long= | directions=Jardim Botanico
+| phone=+55 21 3875-1223 | tollfree=
+| hours=18:00-02:00 | price=
+| content=Pizza and draft beer is the name of the game here, though good quality. And save room for dulce de leche.
+}}
+
+===Clubs===
+
+* {{drink
+| name=Casa da Matriz | alt= | url=https://www.facebook.com/casadamatriz/ | email=
+| address=Rua Henrique Novaes 107 - Botafogo | lat=-22.9549 | long= -43.1915 | directions=
+| phone=+55 21 99999-8633 | tollfree=
+| hours= | price=
+| content=Nightclub.
+}}
+* {{drink
+| name=Fosfobox | url= | email=
+| address=Rua Siqueira Campos 143 - Copacabana | lat=-22.964102 | long=-43.190726 | directions=in Shopping Cidade Copacabana | phone=+55 21 2548-7498 | tollfree= | fax= | hours= | price=
+| content="Fosfo" as it's nicknamed by the goers has a strong Saturday rock-oriented party. Young, trendy crowd with djs playing mostly indie rock, discopunk and electro-rock. After 04:00 it has a more electronic after-party. Different parties happen on Fridays, but it's usually electronic, with favorite genres being electro, house and minimal. Other nights are usually more electronic also, but has had Rock parties also on Thursdays. On Tuesdays there's a dub/reggaeton party.
+}}
+
+=== Samba clubs ===
+* {{drink | name=Cariocando | url=https://www.barcariocando.com.br/ | email= | address=Rua Silveira Martins, 139 - Catete | lat= | long= | directions=100m from Metro Catete, away from the beach | phone=+55 21 2557-3646 | tollfree= | fax= | hours= | price=R$12-15 cover | content=A fairly new establishment, offering a bit of Lapa in the Zona Sul. Live music (samba, choro, MPB) Tu-Su. They seem to have a knack for booking the lesser-known offspring and siblings of more famous musicians.
+}} {{Dead link|date=November 2026 |bot=InternetArchiveBot }}
+
+=== Concert venues ===
+* {{drink
+| name=Bar do Tom | url= | email= | address=Rua Adalberto Ferreira 32 - Leblon | lat= | long=
+| directions= | phone=+55 21 2274-4022 | tollfree= | fax= | hours= | price=
+| content=Hosts lesser names, mainly performing Brazilian music.
+}}
+* {{drink
+| name=Sala Cecilia Meireles | alt= | url=http://salaceciliameireles.rj.gov.br/ | email=
+| address=Largo da Lapa 47 - Lapa | lat= | long= | directions=
+| phone=+55 21 2224-3913 | tollfree= | fax=
+| hours= | price=
+| content=The city's main venue for classical performances.
+}}
+
+== Sleep ==
+=== Budget ===
+* {{sleep | name=Ace Hostel | alt= | url=http://ace-suites.negocio.site/ | email= | address=Rua São Clemente 23 - Botafogo | lat=-22.9494 | long=-43.1829 | directions= | phone=+55 21 2527-7452 | tollfree= | fax= | checkin= | checkout= | price=From R$25 | content=Basic accommodations in large dormitories. Fabulous breakfast buffet. Excellent value. Right at the beach of Botafogo.
+}} {{Dead link|date=November 2026 |bot=InternetArchiveBot }}
+* {{sleep
+| name=Arpoador Inn | alt= | url=http://hotelarpoador.com/en/ | email=
+| address=Rua Francisco Otaviano 177 - Ipanema | lat=-22.98790 | long=-43.19404 | directions=
+| phone=+55 21 2523-0060 | tollfree= | fax=
+| checkin= | checkout= | price=Singles/doubles from R$190/212
+| content=Clean place, older interior, only a sidewalk apart from the beach.
+}}
+*{{sleep
+| name=Beija Flor | url= | email= | address=Rua Ferreira Viana, 20 - Flamengo | lat=-22.92751
+| long=-43.17418 | directions=A block southeast of Metro Catete
+| phone=+55 21 2285-2492 | tollfree= | fax= | hours= | price= | checkin= | checkout=
+| content=Typical budget hotel in Catete district. The rooms have no exterior windows and just open into the hallway, so take a look before deciding.
+}}
+* {{sleep
+| name=CabanaCopa Hostel | url=http://www.cabanacopa.com.br | email=
+| address=Travessa Guimarães Natal 12 - Copacabana | lat=-22.96281 | long=-43.18093
+| directions=Three blocks from the beach | phone=+55 21 3988-9912 | fax= | hours= | price=
+| checkin= | checkout=
+| content=A, unique hostel in the safest part of Copacabana. A large colonial house, fully renovated with spacious ensuite dorms, excellent social areas, great breakfast and friendly, helpful staff.
+}}
+* {{sleep | name=Che Lagarto Hostel Copacabana | alt= | url=http://www.chelagarto.com/index.php/en/component/chelagarto/hostels/24-hostel-copacabana.html | email=copacabana@chelagarto.com | address=Rua Barata Ribeiro, 111 | lat=-22.96409 | long=-43.17843 | directions=two blocks away from the beach | phone=+55 21 3209-0348 | fax= | checkin= | checkout= | price=From US$16 | content=One of the most popular backpackers spots in Copacabana with engrossing New Year's and Carnaval events and a bar next door featuring live music. Big, airy rooms and great common areas, staffed by very knowledgeable, cool young people.
+}} {{Dead link|date=November 2026 |bot=InternetArchiveBot }}
+* {{sleep | name=Che Lagarto Hostel Ipanema | alt= | url=http://www.chelagarto.com/index.php/en/component/chelagarto/hostels/4-hostel-ipanema.html | email=ipanema@chelagarto.com | address=Paul Redfern, 48 | lat=-22.9846 | long=-43.2141 | directions= | phone=+55 21 2512-8076 | tollfree= | fax= | checkin= | checkout= | price=From US$19 | content=Has both private and shared rooms. It is located one block away from the beach. You have access to Wi-Fi, a public kitchen and the bar. The breakfast is included.
+}} {{Dead link|date=November 2026 |bot=InternetArchiveBot }}
+* {{sleep
+| name=Rio Copa Hostel | url=http://www.riocopahostel.com
+| email=copacabana@elmistihostels.com | address=Frederico Pamplona 20 - Copacabana | lat= | long=
+| directions=Next to Hospital São Lucas | phone=+55 21 99137-7782 | fax= | hours=
+| price=Dorms from US$13 | checkin= | checkout=
+| content=Free pickup from the airport, breakfast.
+}}
+*{{sleep
+| name=Ferreira Viana | url= | email= | address=Rua Ferreira Viana, 58 - Flamengo |lat=-22.92687
+| long=-43.17587 | directions=One block south of Metro Catete | phone=+55 21 2205-7396
+| fax= | hours= | price= | checkin= | checkout=
+| content=As long as you don't mind climbing three flights of stairs (no elevator), this is as good a value as any among the budget hotels in the area, with friendly service.
+}}
+* {{sleep | name=Jucati | url=http://www.edificiojucati.com.br/ | email= | address=Rua Tenente Marones de Gusmão 85 | lat=-22.9663 | long=-43.1905 | directions= | phone=+55 21 2547-5422 | tollfree= | fax= | hours= | price=R$120 | checkin= | checkout= | content=Well equipped apartments with free internet Wi-Fi available.
+}} {{Dead link|date=November 2026 |bot=InternetArchiveBot }}
+* {{sleep
+| name=Riazor | alt=formerly Monte Blanco | url=http://hotelriazor.com.br/?lang=en | email=
+| address=Rua do Catete 160 - Catete | lat=-22.92623 | long=-43.17683 | directions=just steps away from Metro Catete
+| phone=+55 21 2225-0121 | tollfree= | fax=
+| checkin= | checkout= | price=
+| content=Excellent location and cheap, but the rooms could be nicer.
+}}
+* {{sleep
+| name=Copa Roots Hostel | url=https://m.facebook.com/coparootshostel/ | email=reserva@riobackpackers.com
+| address=Travessa Santa Leocádia 38 - Copacabana |lat=-22.9742 | long=-43.1933
+| directions= | phone=+55 21 97916-7427 | fax= | hours= | price= | checkin= | checkout= | content=
+}}
+* {{sleep
+| name=Terasse Hostel | url= | email=
+| address=Rua Farme de Amoedo 35 - Ipanema
+| lat=-22.98546 | long=-43.20098| directions=one block from the beach | phone=+55 21 2247-6130
+| fax= | hours= | price=R$40 in dormitory, R$140 for a couple. | checkin= | checkout= | content=
+}}
+* {{sleep
+| name=Walk On The Beach Hostel | url=https://m.facebook.com/walkonthebeachhostel/
+| email=contact@walk-on-the-beach.com
+| address=Rua Dias da Rocha 85 - Copacabana |lat=-22.97172 | long=-43.19067 | directions=
+| phone=+55 21 2545-7500 | fax= | hours= | price= | checkin= | checkout= | content=
+}}
+
+=== Mid-range ===
+* {{sleep
+| name=Astoria Copacabana Hotel | url= | email=
+| address=Rua Republica do Peru, 345 - Copacabana | lat=-22.9664 | long=-43.1833  | directions=Two blocks south of Metro Cardeal Arcoverde | phone=+55 21 2545-9090 | fax= | hours= | price=Single US$100/110 | checkin= | checkout= | content=Good mid-range hotel. Not to be confused with the more upscale Astoria Palace (below), operated by the same owners.
+}}
+* {{sleep
+| name=Rio Design Hotel | url=http://www.riodesignhotel.com | email=reservas@hotelportinari.com.br
+| address=Rua Francisco Sá 17 - Copacabana | lat=-22.98311 | long=-43.19071 | directions=
+| phone=+55 21 3222-8800 | fax= | hours= | price=From US$160 (2014) | checkin= | checkout=
+| content=This calls itself a Design Hotel. Each floor has a different style of suites that is really what distinguishes this locality. Top floor restaurant for breakfast and a good view of local favelas.
+}}
+* {{sleep
+| name=Rio Guesthouse | url=http://www.rioguesthouse.com | email=marta.rioguesthouse@gmail.com
+| address=Rua Francisco Sá 5 - Copacabana |lat=-22.98294 | long=-43.19024 | directions=
+| phone=+55 21 2521-8568 | fax= | hours= | price= | checkin= | checkout= | content=A boutique guest house on the beachfront, in a 1200-m² penthouse. Beautifully decorated, very comfortable.
+}}
+* {{sleep | name=Hotel Vermont | url=http://www.hotelvermont.com.br/en/ | email= | address=Rua Visconde de Piraja 254 - Ipanema | lat=-22.9842 | long=-43.2023 | directions= | phone=+55 21 3202-5500 | fax= | hours= | price=Single from US$160 (2014) | checkin= | checkout= | content=Affiliated with the nearby San Marco Hotel and Hotel Carlton in Leblon. Very friendly and helpful service.
+}} {{Dead link|date=November 2026 |bot=InternetArchiveBot }}
+* {{sleep | name=Rio INN Art | url=http://www.rioinnart.com.br | email=copasuitesanita@chelagarto.com | address=Rua Anita Garibaldi, 87 | lat=-22.96788 | long=-43.18915 | directions= | phone=+55 21 2256-2776 | fax= | hours= | price=From US$38 | checkin= | checkout= | content=The Suites has two types of rooms: Private and Private Low Cost. It is 4 blocks away from the beach.
+}} {{Dead link|date=November 2026 |bot=InternetArchiveBot }}
+* {{sleep | name=Che Lagarto Suites Copacabana Santa Clara | url=http://www.chelagarto.com/index.php/en/component/chelagarto/hostels/3-suites-copacabana-santa-clara.html | email=copasuites@chelagarto.com | address=Rua Santa Clara, 304 | lat=-22.96640 | long=-43.19199 | directions= | phone=+55 21 3495-3133 | tollfree= | fax= | hours= | price=From US$95 | checkin= | checkout= | content=The Suites has two types of rooms: Private and Private Low Cost. Breakfast, public kitchen and Wi-Fi included.
+}} {{Dead link|date=November 2026 |bot=InternetArchiveBot }}
+
+=== Splurge ===
+* {{sleep
+| name=Astoria Palace Hotel | alt= | url=http://www.astoriapalace.com.br/ | email=
+| address=Atlantica Avenue, 1866 - Copacabana | lat=-22.96835 | long=-43.18022 | directions=
+| phone=+55 21 2545-9550 | tollfree= | fax=
+| checkin= | checkout= | price=From US$180 (2014)
+| wikipedia=Astoria Palace Hotel | image=Hotel Astoria Palace 2.jpg | wikidata=Q4811113
+| content=Fantastic rooftop pool with a great view of the beach.
+}}
+* {{sleep
+| name=Belmond Copacabana Palace | url=http://www.copacabanapalace.com.br
+| email=reservas@copacabanapalace.com.br | address=Avenida Atlântica, 1702 - Copacabana
+| lat=-22.966979 | long=-43.178998 | directions= | phone=+55 21 2548-7070 | fax=+55 21 2235-7330
+| hours= | price= | checkin= | checkout= | content=An iconic hotel dating to 1923, with a history of hosting the famous and wealthy. Arguably the best hotel in Rio.
+}}
+* {{sleep
+| name=Copacabana Praia Hotel | url=http://www.copacabanapraiahotel.com.br/ | email=
+| address=Rua Francisco Otaviano nº 30 - Copacabana | lat= | long= | directions=
+| phone=+55 21 2172-1001 | fax=+55 21 2287-3344 | hours= | price=Single/double from US$140/150 (2014)
+| checkin=15:00 | checkout=12:00
+| content=Four-star hotel. Services: pool, restaurant, sauna, Wi-Fi, IDD telephone, safety deposit box, air conditioning, room service, outdoor pool, minibar, laundry, LCD TV, bar.
+}}
+* {{sleep
+| name=Hotel Fasano Rio de Janeiro | url=http://www.fasano.com.br/ | email=rio@fasano.com.br
+| address=Avenida Vieira Souto, 80 - Ipanema | lat=-22.987060 | long=-43.196213 | directions=
+| phone=+55 21 3202-4000 | tollfree= | fax= | hours= | price= | checkin= | checkout= | content=
+}}
+* {{sleep
+| name=JW Marriott Hotel Rio de Janeiro | alt= | url=https://www.marriott.com/RIOMC | email=
+| address=Avenida Atlântica 2600, Copacabana | lat=-22.972339 | long=-43.185720 | directions=
+| phone=+55 21 2545-6500 | tollfree= | fax=+55 21 2545-6555
+| checkin= | checkout= | price=Over US$350
+| image=JW Marriott Hotel Rio de Janeiro 2.jpg | wikidata=Q10304634
+| content=
+}}
+* {{sleep | name=Othon Palace Rio | alt= | url=http://www.othon.com.br/hotel-copacabana/rio-othon-palace/ | email= | address=Avenida Atlântica, 3264 - Copacabana | lat=-22.977444 | long=-43.189235 | directions= | phone=+55 21 2106-1500 | tollfree= | fax= | checkin= | checkout= | price=Over USD250 | wikipedia=Rio Othon Palace | image=Rio Othon Palace - exterior.jpg | wikidata=Q7335297 | lastedit=2017-07-15 | content=
+}} {{Dead link|date=November 2026 |bot=InternetArchiveBot }}
+* {{sleep
+| name=Sheraton Rio Hotel & Resort | url=http://www.sheraton-rio.com | email=
+| address=Avenida Niemeyer, 121 - Leblon | lat=-22.992331 | long=-43.233236 | directions=at the west end of Leblon | phone=+55 21 2274-1122 | tollfree= | fax=
+| hours= | price=US$330-530 (2014) | checkin= | checkout= | content=The only hotel in the Zona Sul with direct beach access.
+}}
+* {{sleep
+| name=Hotel Sofitel | alt= | url=https://all.accor.com/hotel/1988/index.en.shtml | email=sofitelrio@accorhotels.com.br
+| address=Avenida Atlântica, 4240 - Copacabana | lat=-22.986241 | long=-43.189397 | directions=
+| phone=+55 21 2525-1232 | tollfree= | fax=+55 21 2525-1200
+| checkin= | checkout= | price=Over US$330
+| content=
+}}
+
+==Connect==
+
+{{IsPartOf|Rio de Janeiro}}
+{{geo|-22.97|-43.223|zoom=14}}
+{{usabledistrict}}

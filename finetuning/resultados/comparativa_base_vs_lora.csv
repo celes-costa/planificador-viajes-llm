@@ -1,0 +1,3 @@
+modelo,json_sintactico,esquema_ok,dias_ok,presupuesto_ok,fuentes_ok,restricciones_ok,sin_errores,puntuacion_filtros
+base,100.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+LoRA,91.7,91.7,75.0,91.7,91.7,91.7,75.0,0.852

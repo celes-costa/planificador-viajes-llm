@@ -1,0 +1,548 @@
+{
+ "KIO-WV-01": {
+  "lat": 35.014167,
+  "lon": 135.7475,
+  "fuente": "Wikivoyage",
+  "referencia": "Nijō Castle",
+  "articulo": "Kyoto_Central"
+ },
+ "KIO-WV-02": {
+  "lat": 35.010807,
+  "lon": 135.760009,
+  "fuente": "Wikivoyage",
+  "referencia": "Kyoto International Manga Museum",
+  "articulo": "Kyoto_Central"
+ },
+ "KIO-WV-03": {
+  "lat": 34.987222,
+  "lon": 135.7425,
+  "fuente": "Wikivoyage",
+  "referencia": "Kyoto Railway Museum",
+  "articulo": "Kyoto_Central"
+ },
+ "KIO-WV-04": {
+  "lat": 35.0089233,
+  "lon": 135.7687696,
+  "fuente": "OpenStreetMap",
+  "referencia": "寿しのむさし 三条本店, 三条名店街, 石橋町, 中京区, 京都市, 京都府, 604-8005, 日本",
+  "consulta": "Musashi Sushi, Kyoto"
+ },
+ "KIO-WV-05": {
+  "lat": 35.0168446,
+  "lon": 135.6716,
+  "fuente": "Wikivoyage",
+  "referencia": "Bamboo Forest",
+  "articulo": "Kyoto_Arashiyama"
+ },
+ "KIO-WV-06": {
+  "lat": 35.015833,
+  "lon": 135.673693,
+  "fuente": "Wikivoyage",
+  "referencia": "Tenryū-ji",
+  "articulo": "Kyoto_Arashiyama"
+ },
+ "KIO-WV-07": {
+  "lat": 35.011061,
+  "lon": 135.676626,
+  "fuente": "Wikivoyage",
+  "referencia": "Iwatayama Monkey Park",
+  "articulo": "Kyoto_Arashiyama"
+ },
+ "KIO-WV-08": {
+  "lat": 35.01718,
+  "lon": 135.58697,
+  "fuente": "Wikivoyage",
+  "referencia": "Hozu River Cruise",
+  "articulo": "Kyoto_Arashiyama"
+ },
+ "KIO-WV-09": {
+  "lat": 34.994831,
+  "lon": 135.785003,
+  "fuente": "Wikivoyage",
+  "referencia": "Kiyomizu Temple",
+  "articulo": "Kyoto_Higashiyama"
+ },
+ "KIO-WV-10": {
+  "lat": 35.0171655,
+  "lon": 135.7960676,
+  "fuente": "OpenStreetMap",
+  "referencia": "哲学の道, 若王子町, 永観堂町飛地, 左京区, 京都市, 京都府, 606-8444, 日本",
+  "consulta": "哲学の道"
+ },
+ "KIO-WV-11": {
+  "lat": 34.998281,
+  "lon": 135.780819,
+  "fuente": "Wikivoyage",
+  "referencia": "Camellia, Tea Ceremony",
+  "articulo": "Kyoto_Higashiyama"
+ },
+ "KIO-WV-12": {
+  "lat": 35.0040004,
+  "lon": 135.7731854,
+  "fuente": "Wikivoyage",
+  "referencia": "Issen Yoshoku",
+  "articulo": "Kyoto_Higashiyama"
+ },
+ "KIO-WV-13": {
+  "lat": 35.0395,
+  "lon": 135.7285,
+  "fuente": "Wikivoyage",
+  "referencia": "Kinkaku-ji Temple",
+  "articulo": "Kyoto_North"
+ },
+ "KIO-WV-14": {
+  "lat": 34.967222,
+  "lon": 135.772778,
+  "fuente": "Wikivoyage",
+  "referencia": "Fushimi Inari Taisha",
+  "articulo": "Kyoto_South"
+ },
+ "KIO-WV-15": {
+  "lat": 34.929136,
+  "lon": 135.76161,
+  "fuente": "Wikivoyage",
+  "referencia": "Gekkeikan",
+  "articulo": "Kyoto_South"
+ },
+ "KIO-WV-16": {
+  "lat": 35.005028,
+  "lon": 135.766139,
+  "fuente": "Wikivoyage",
+  "referencia": "Nishiki Market",
+  "articulo": "Kyoto_Central"
+ },
+ "KIO-WV-17": {
+  "lat": 35.0042456,
+  "lon": 135.7712126,
+  "fuente": "OpenStreetMap",
+  "referencia": "先斗町, 先斗町通, 鍋屋町, 中京区, 京都市, 京都府, 604-8023, 日本",
+  "consulta": "Pontocho, Kyoto"
+ },
+ "KIO-WV-18": {
+  "lat": 35.036912,
+  "lon": 135.744581,
+  "fuente": "Wikivoyage",
+  "referencia": "Funaoka Onsen",
+  "articulo": "Kyoto"
+ },
+ "KIO-WV-19": {
+  "lat": 35.1192446,
+  "lon": 135.776543,
+  "fuente": "OpenStreetMap",
+  "referencia": "くらま温泉, 京都広河原美山線, 鞍馬本町, 鞍馬, 左京区, 京都市, 京都府, 601-1112, 日本",
+  "consulta": "Kurama Onsen, Kyoto"
+ },
+ "KIO-WV-21": {
+  "lat": 35.005004,
+  "lon": 135.77304,
+  "fuente": "Wikivoyage",
+  "referencia": "Gion Kappa Restaurant",
+  "articulo": "Kyoto_Higashiyama"
+ },
+ "MDE-WV-01": {
+  "lat": 6.2524079,
+  "lon": -75.5691446,
+  "fuente": "OpenStreetMap",
+  "referencia": "Museo de Antioquia, Carrera 52, La Candelaria, Comuna 10 - La Candelaria, Perímetro Urbano Medellín, Medellín, Valle de Aburrá, Antioquia, RAP del Agua y la Mon",
+  "consulta": "Museo de Antioquia, Medellín"
+ },
+ "MDE-WV-02": {
+  "lat": 6.2673517,
+  "lon": -75.5697845,
+  "fuente": "OpenStreetMap",
+  "referencia": "Bloque 15 - Museo Universitario, Circunvalar Ciudad Universitaria, Ciudad Universitaria, Comuna 4 - Aranjuez, Perímetro Urbano Medellín, Medellín, Valle de Abur",
+  "consulta": "Museo Universitario Universidad de Antioquia, Medellín"
+ },
+ "MDE-WV-03": {
+  "lat": 6.2448241,
+  "lon": -75.5766477,
+  "fuente": "OpenStreetMap",
+  "referencia": "Museo Interactivo EPM, Carrera 57, Calle Nueva, Comuna 10 - La Candelaria, Perímetro Urbano Medellín, Medellín, Valle de Aburrá, Antioquia, RAP del Agua y la Mo",
+  "consulta": "Museo Interactivo EPM, Medellín"
+ },
+ "MDE-WV-04": {
+  "lat": 6.2681798,
+  "lon": -75.5661711,
+  "fuente": "OpenStreetMap",
+  "referencia": "Parque de los Deseos, Comuna 4 - Aranjuez, Perímetro Urbano Medellín, Medellín, Valle de Aburrá, Antioquia, RAP del Agua y la Montaña, Colombia",
+  "consulta": "Parque de los Deseos, Medellín"
+ },
+ "MDE-WV-05": {
+  "lat": 6.2705481,
+  "lon": -75.5635288,
+  "fuente": "OpenStreetMap",
+  "referencia": "Jardín Botánico, Comuna 4 - Aranjuez, Perímetro Urbano Medellín, Medellín, Valle de Aburrá, Antioquia, RAP del Agua y la Montaña, Colombia",
+  "consulta": "Jardín Botánico de Medellín"
+ },
+ "MDE-WV-06": {
+  "lat": 6.2938061,
+  "lon": -75.5434809,
+  "fuente": "OpenStreetMap",
+  "referencia": "Parque de Santo Domingo Savio, Comuna 1 - Popular, Perímetro Urbano Medellín, Medellín, Valle de Aburrá, Antioquia, RAP del Agua y la Montaña, Colombia",
+  "consulta": "Santo Domingo Savio, Medellín"
+ },
+ "MDE-WV-07": {
+  "lat": 6.3396526,
+  "lon": -75.6079131,
+  "fuente": "OpenStreetMap",
+  "referencia": "San Félix, Bello, Valle de Aburrá, Antioquia, RAP del Agua y la Montaña, 051058, Colombia",
+  "consulta": "San Félix, Bello, Antioquia"
+ },
+ "MDE-WV-08": {
+  "lat": 6.2108341,
+  "lon": -75.5653693,
+  "fuente": "OpenStreetMap",
+  "referencia": "Verdeo, Carrera 36, Lalinde, Comuna 14 - El Poblado, Perímetro Urbano Medellín, Medellín, Valle de Aburrá, Antioquia, RAP del Agua y la Montaña, 050003, Colombi",
+  "consulta": "Verdeo, Medellín"
+ },
+ "MDE-WV-09": {
+  "lat": 6.2463377,
+  "lon": -75.5893585,
+  "fuente": "OpenStreetMap",
+  "referencia": "Mondongo's, Circular 3-39, Carrera 70, Rosales, Comuna 16 - Belén, Perímetro Urbano Medellín, Medellín, Valle de Aburrá, Antioquia, RAP del Agua y la Montaña, 0",
+  "consulta": "Mondongo's, Medellín"
+ },
+ "MDE-WV-11": {
+  "lat": 6.2105925,
+  "lon": -75.5675951,
+  "fuente": "OpenStreetMap",
+  "referencia": "El Cielo, 10A-22, Carrera 40, El Poblado, Comuna 14 - El Poblado, Perímetro Urbano Medellín, Medellín, Valle de Aburrá, Antioquia, RAP del Agua y la Montaña, 05",
+  "consulta": "El Cielo, Medellín"
+ },
+ "MDE-WV-12": {
+  "lat": 6.24905,
+  "lon": -75.56167,
+  "fuente": "Wikivoyage",
+  "referencia": "Eslabon Prendido",
+  "articulo": "Medell_n"
+ },
+ "MDE-WV-13": {
+  "lat": 6.2695066,
+  "lon": -75.5546162,
+  "fuente": "OpenStreetMap",
+  "referencia": "Casa Gardeliana, Carrera 44A, El Pomar, Comuna 3 - Manrique, Perímetro Urbano Medellín, Medellín, Valle de Aburrá, Antioquia, RAP del Agua y la Montaña, 050006,",
+  "consulta": "Casa Gardeliana, Medellín"
+ },
+ "MDE-WV-14": {
+  "lat": 6.2706212,
+  "lon": -75.5655752,
+  "fuente": "OpenStreetMap",
+  "referencia": "Parque Explora, Comuna 4 - Aranjuez, Perímetro Urbano Medellín, Medellín, Valle de Aburrá, Antioquia, RAP del Agua y la Montaña, Colombia",
+  "consulta": "Parque Explora, Medellín"
+ },
+ "MDE-WV-15": {
+  "lat": 6.2813969,
+  "lon": -75.5026883,
+  "fuente": "OpenStreetMap",
+  "referencia": "Parque Arví, Calle 86, Piedras Blancas - Matasano, Santa Elena, Medellín, Valle de Aburrá, Antioquia, RAP del Agua y la Montaña, 050007, Colombia",
+  "consulta": "Parque Arví, Medellín"
+ },
+ "MDE-WV-16": {
+  "lat": 6.2562742,
+  "lon": -75.6215434,
+  "fuente": "OpenStreetMap",
+  "referencia": "Comuna 13 - San Javier, Perímetro Urbano Medellín, Medellín, Valle de Aburrá, Antioquia, RAP del Agua y la Montaña, 050033, Colombia",
+  "consulta": "Comuna 13, Medellín"
+ },
+ "MDE-WV-17": {
+  "lat": 6.2361859,
+  "lon": -75.5802798,
+  "fuente": "OpenStreetMap",
+  "referencia": "Pueblito Paisa, Acceso Pueblito Paisa, Cerro Nutibara, Comuna 16 - Belén, Perímetro Urbano Medellín, Medellín, Valle de Aburrá, Antioquia, RAP del Agua y la Mon",
+  "consulta": "Pueblito Paisa, Medellín"
+ },
+ "MDE-WV-18": {
+  "lat": 6.2084961,
+  "lon": -75.5656557,
+  "fuente": "OpenStreetMap",
+  "referencia": "Lenteja express, Carrera 35, La Florida, Comuna 14 - El Poblado, Perímetro Urbano Medellín, Medellín, Valle de Aburrá, Antioquia, RAP del Agua y la Montaña, 050",
+  "consulta": "Lenteja Express, Medellín"
+ },
+ "MDE-WV-19": {
+  "lat": 6.2149002,
+  "lon": -75.5581357,
+  "fuente": "OpenStreetMap",
+  "referencia": "Restaurante Hato Viejo, Transversal Superior, La Asomadera Numero 3, Comuna 9 - Buenos Aires, Perímetro Urbano Medellín, Medellín, Valle de Aburrá, Antioquia, R",
+  "consulta": "Hato Viejo, Medellín"
+ },
+ "MDE-WV-20": {
+  "lat": 6.1793127,
+  "lon": -75.5840179,
+  "fuente": "OpenStreetMap",
+  "referencia": "Casa Museo Otraparte, Calle 27 Sur, La Magnolia, Envigado, Valle de Aburrá, Antioquia, RAP del Agua y la Montaña, 055422, Colombia",
+  "consulta": "Casa Museo Otraparte, Envigado"
+ },
+ "RIO-WV-01": {
+  "lat": -22.9557,
+  "lon": -43.167,
+  "fuente": "Wikivoyage",
+  "referencia": "Praia Vermelha station",
+  "articulo": "Rio_de_Janeiro_Zona_Sul"
+ },
+ "RIO-WV-02": {
+  "lat": -22.952272,
+  "lon": -43.210583,
+  "fuente": "Wikivoyage",
+  "referencia": "Christ the Redeemer Statue (Corcovado peak)",
+  "articulo": "Rio_de_Janeiro_Zona_Sul"
+ },
+ "RIO-WV-03": {
+  "lat": -22.990556,
+  "lon": -43.191667,
+  "fuente": "Wikivoyage",
+  "referencia": "Arpoador",
+  "articulo": "Rio_de_Janeiro_Zona_Sul"
+ },
+ "RIO-WV-04": {
+  "lat": -22.97026,
+  "lon": -43.22433,
+  "fuente": "Wikivoyage",
+  "referencia": "Botanical Garden",
+  "articulo": "Rio_de_Janeiro_Zona_Sul"
+ },
+ "RIO-WV-05": {
+  "lat": -22.95302,
+  "lon": -43.1584,
+  "fuente": "Wikivoyage",
+  "referencia": "Cláudio Coutinho Trail",
+  "articulo": "Rio_de_Janeiro_Zona_Sul"
+ },
+ "RIO-WV-06": {
+  "lat": -22.989182,
+  "lon": -43.2840913,
+  "fuente": "OpenStreetMap",
+  "referencia": "Pedra Bonita, Rio de Janeiro, Região Sudeste, 22641-195, Brasil",
+  "consulta": "Pedra Bonita, Rio de Janeiro"
+ },
+ "RIO-WV-07": {
+  "lat": -22.998982,
+  "lon": -43.2829733,
+  "fuente": "OpenStreetMap",
+  "referencia": "Pedra da Gávea, Rio de Janeiro, Região Sudeste, 22610-390, Brasil",
+  "consulta": "Pedra da Gávea, Rio de Janeiro"
+ },
+ "RIO-WV-08": {
+  "lat": -22.9871,
+  "lon": -43.2029,
+  "fuente": "Wikivoyage",
+  "referencia": "Ipanema Beach",
+  "articulo": "Rio_de_Janeiro_Zona_Sul"
+ },
+ "RIO-WV-09": {
+  "lat": -22.9568637,
+  "lon": -43.1766512,
+  "fuente": "OpenStreetMap",
+  "referencia": "Gula Gula, 445, Avenida Lauro Sodré, Botafogo, Rio de Janeiro, Região Sudeste, 22290-140, Brasil",
+  "consulta": "Gula Gula, Rio de Janeiro"
+ },
+ "RIO-WV-10": {
+  "lat": -22.9703284,
+  "lon": -43.1838807,
+  "fuente": "OpenStreetMap",
+  "referencia": "Carretão, 23, Rua Siqueira Campos, Copacabana, Rio de Janeiro, Região Sudeste, 22040-020, Brasil",
+  "consulta": "Carretão, Rio de Janeiro"
+ },
+ "RIO-WV-11": {
+  "lat": -22.8953,
+  "lon": -43.1799,
+  "fuente": "Wikivoyage",
+  "referencia": "Museum of Tomorrow",
+  "articulo": "Rio_de_Janeiro_Centro"
+ },
+ "RIO-WV-12": {
+  "lat": -22.9215,
+  "lon": -43.1852,
+  "fuente": "Wikivoyage",
+  "referencia": "Santa Teresa Historic Tramway",
+  "articulo": "Rio_de_Janeiro_Centro"
+ },
+ "RIO-WV-13": {
+  "lat": -22.9132755,
+  "lon": -43.1819106,
+  "fuente": "OpenStreetMap",
+  "referencia": "Carioca da Gema, 79, Avenida Mem de Sá, Lapa, Rio de Janeiro, Região Sudeste, 20230-140, Brasil",
+  "consulta": "Carioca da Gema, Rio de Janeiro"
+ },
+ "RIO-WV-14": {
+  "lat": -22.9732,
+  "lon": -43.2497,
+  "fuente": "Wikivoyage",
+  "referencia": "[[Tijuca National Park]]",
+  "articulo": "Rio_de_Janeiro_Zona_Norte"
+ },
+ "RIO-WV-15": {
+  "lat": -22.9722,
+  "lon": -43.1834,
+  "fuente": "Wikivoyage",
+  "referencia": "Copacabana Beach",
+  "articulo": "Rio_de_Janeiro_Zona_Sul"
+ },
+ "RIO-WV-16": {
+  "lat": -22.9852258,
+  "lon": -43.1977884,
+  "fuente": "OpenStreetMap",
+  "referencia": "Praça General Osório, Ipanema, Rio de Janeiro, Região Sudeste, 22410-000, Brasil",
+  "consulta": "Praça General Osório, Rio de Janeiro"
+ },
+ "RIO-WV-17": {
+  "lat": -22.91552,
+  "lon": -43.17952,
+  "fuente": "Wikivoyage",
+  "referencia": "Selarón Steps",
+  "articulo": "Rio_de_Janeiro_Centro"
+ },
+ "RIO-WV-18": {
+  "lat": -22.8962888,
+  "lon": -43.220269,
+  "fuente": "OpenStreetMap",
+  "referencia": "Feira de São Cristóvão, Rua Ceará, Largo da Cancela, São Cristóvão, Rio de Janeiro, Região Sudeste, 20291-440, Brasil",
+  "consulta": "Feira de São Cristóvão, Rio de Janeiro"
+ },
+ "RIO-WV-19": {
+  "lat": -22.9249078,
+  "lon": -43.1873419,
+  "fuente": "OpenStreetMap",
+  "referencia": "Rua Aprazível, Santa Teresa, Rio de Janeiro, Região Sudeste, 20241-270, Brasil",
+  "consulta": "62 Rua Aprazível, Rio de Janeiro, Brasil"
+ },
+ "RIO-WV-20": {
+  "lat": -22.9206187,
+  "lon": -43.1848685,
+  "fuente": "OpenStreetMap",
+  "referencia": "Espirito Santa, Rua Almirante Alexandrino, Santa Teresa, Rio de Janeiro, Região Sudeste, 20241-260, Brasil",
+  "consulta": "Espírito Santa, Rio de Janeiro"
+ },
+ "VLC-WV-01": {
+  "lat": 39.4558,
+  "lon": -0.3516,
+  "fuente": "Wikivoyage",
+  "referencia": "El Museu de les Ciències Príncipe Felipe",
+  "articulo": "Valencia"
+ },
+ "VLC-WV-02": {
+  "lat": 39.4531,
+  "lon": -0.3472,
+  "fuente": "Wikivoyage",
+  "referencia": "L’Oceanogràfic",
+  "articulo": "Valencia"
+ },
+ "VLC-WV-03": {
+  "lat": 39.4756,
+  "lon": -0.37506,
+  "fuente": "Wikivoyage",
+  "referencia": "Catedral de Santa María de València",
+  "articulo": "Valencia"
+ },
+ "VLC-WV-04": {
+  "lat": 39.47529,
+  "lon": -0.3756,
+  "fuente": "Wikivoyage",
+  "referencia": "Micalet",
+  "articulo": "Valencia"
+ },
+ "VLC-WV-05": {
+  "lat": 39.47441,
+  "lon": -0.37843,
+  "fuente": "Wikivoyage",
+  "referencia": "Llotja de la Seda",
+  "articulo": "Valencia"
+ },
+ "VLC-WV-06": {
+  "lat": 39.4639605,
+  "lon": -0.3605716,
+  "fuente": "OpenStreetMap",
+  "referencia": "Circuit 5K Jardí del Túria, Gran Via, l'Eixample, València, Comarca de València, València / Valencia, Comunitat Valenciana, 46005, España",
+  "consulta": "Jardí del Túria, València"
+ },
+ "VLC-WV-07": {
+  "lat": 39.46759,
+  "lon": -0.3241,
+  "fuente": "Wikivoyage",
+  "referencia": "Tourist Info El Cabanyal",
+  "articulo": "Valencia"
+ },
+ "VLC-WV-08": {
+  "lat": 39.47606,
+  "lon": -0.37509,
+  "fuente": "Wikivoyage",
+  "referencia": "Tribunal de les Aigües",
+  "articulo": "Valencia"
+ },
+ "VLC-WV-09": {
+  "lat": 39.47831,
+  "lon": -0.38533,
+  "fuente": "Wikivoyage",
+  "referencia": "Café del Duende",
+  "articulo": "Valencia"
+ },
+ "VLC-WV-10": {
+  "lat": 39.46984,
+  "lon": -0.32574,
+  "fuente": "Wikivoyage",
+  "referencia": "La Pascuala",
+  "articulo": "Valencia"
+ },
+ "VLC-WV-11": {
+  "lat": 39.45048,
+  "lon": -0.35334,
+  "fuente": "Wikivoyage",
+  "referencia": "Alquería del Pou",
+  "articulo": "Valencia"
+ },
+ "VLC-WV-12": {
+  "lat": 39.4634,
+  "lon": -0.32347,
+  "fuente": "Wikivoyage",
+  "referencia": "La Pepica",
+  "articulo": "Valencia"
+ },
+ "VLC-WV-13": {
+  "lat": 39.49542,
+  "lon": -0.35493,
+  "fuente": "Wikivoyage",
+  "referencia": "Horchatería Daniel",
+  "articulo": "Valencia"
+ },
+ "VLC-WV-14": {
+  "lat": 39.46957,
+  "lon": -0.32506,
+  "fuente": "Wikivoyage",
+  "referencia": "La Fábrica de Hielo",
+  "articulo": "Valencia"
+ },
+ "VLC-WV-15": {
+  "lat": 39.47353,
+  "lon": -0.37895,
+  "fuente": "Wikivoyage",
+  "referencia": "Mercat Central",
+  "articulo": "Valencia"
+ },
+ "VLC-WV-16": {
+  "lat": 39.46204,
+  "lon": -0.37139,
+  "fuente": "Wikivoyage",
+  "referencia": "Mercat de Russafa",
+  "articulo": "Valencia"
+ },
+ "VLC-WV-17": {
+  "lat": 39.4689,
+  "lon": -0.3684,
+  "fuente": "Wikivoyage",
+  "referencia": "Mercat de Colón",
+  "articulo": "Valencia"
+ },
+ "VLC-WV-18": {
+  "lat": 39.479,
+  "lon": -0.3235,
+  "fuente": "Wikivoyage",
+  "referencia": "Platja de Malvarrosa",
+  "articulo": "Valencia"
+ },
+ "VLC-WV-19": {
+  "lat": 39.3054851,
+  "lon": -0.3427387,
+  "fuente": "OpenStreetMap",
+  "referencia": "Parc Natural de l'Albufera, la Ribera Baixa, València / Valencia, Comunitat Valenciana, España",
+  "consulta": "Parc Natural de l'Albufera, València"
+ }
+}

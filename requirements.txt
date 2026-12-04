@@ -1,0 +1,18 @@
+# Entorno recomendado: conda con Python 3.11
+# PyTorch en su versión solo CPU: evita descargar varios GB de librerías CUDA que la app no usa
+# (necesario en Streamlit Community Cloud; en local tampoco hace falta GPU).
+--extra-index-url https://download.pytorch.org/whl/cpu
+torch>=2.2
+google-genai>=1.30
+python-dotenv>=1.0
+streamlit>=1.50
+pydantic>=2.7
+rank-bm25>=0.2.2
+sentence-transformers>=3.0
+numpy>=1.26
+pandas>=2.2
+pytest>=8.0
+# Motor local opcional (modelo ajustado con LoRA, se ejecuta en CPU)
+transformers>=4.56
+peft>=0.17
+psutil>=5.9

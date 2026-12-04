@@ -1,0 +1,374 @@
+{{pagebanner|Estádio do Maracanã banner.jpg|caption=Maracanã Stadium|pgname=Zona Norte}}
+The '''North Zone''' of [[Rio de Janeiro (city)|Rio]] has fewer tourist attractions than other parts of town, but it's worth at least one trip to Maracanã Stadium.
+
+==Get in==
+Most tourists see Zona Norte for only a moment as they past through the Galeao International Airport or the Rodoviaria Novo Rio interstate bus terminal.
+* {{go
+| name=Rio de Janeiro Galeão | alt=Galeão International Airport | url=http://www.infraero.gov.br | email=
+| address=Avenida 20 de Janeiro | lat=-22.814900 | long=-43.246500 | directions=BRT TransCarioca terminated here
+| phone=+55 21 3398-5050 | tollfree=
+| hours= | price=
+| content=To get in and away by plane, hundreds of international and domestic flight offered daily.
+}}
+* {{go
+| name=Rodoviaria Novo Rio | alt= | url=https://rodoviariadorio.com.br/ | email=
+| address=Av. Francisco Bicalho, 01- Santo Cristo | lat=-22.89929 | long=-43.20893 | directions=
+| phone=+55 21 3213-1800 | tollfree=
+| hours= | price=
+| content=Buses going all over the country leave from this busy hub. Make sure to check the prices and find out if your bus has air conditioning, especially for long trips.
+}}
+
+==Get around==
+Because the Zona Norte is known for being a bit rougher, taking taxis is highly recommended.
+
+=== By metrô ===
+{{Mapframe|-22.92|-43.26|zoom=12}}
+{{Mapshape}}
+{{Mapshapes|Q1133623}} <!-- Metro -->
+{{mapshapes|Q1125591}} <!-- SuperVia -->
+
+The Zona Norte is served by both lines of the subway system. They meet at '''Estácio''', on the border with the [[Rio de Janeiro/Centro|Centro]] district. Useful stops include:
+==== Line 1 ====
+* {{listing| type=around | image=Metro Rio 01 2013 Estacio 5401.JPG
+| name=Metro Station Estácio (L1, 2)|address= |lat=-22.9136 | long=-43.2065 | directions= |content=Corresponding station
+}}
+* {{listing| type=around | image=EstacaoAfonsoPena.JPG
+| name=Metro Station Alfonso Pena (L1)| address= |lat=-22.9184 | long=-43.2177| directions=Tijuca
+| content=
+}}
+* {{listing| type=around |image=Metrô São Francisco Xavier.jpg
+| name=Metro Station São Francisco Xavier (L1)| address= |lat=-22.9208 | long=-43.2236
+| directions= Tijuca | content=
+}}
+* {{listing| type=around |image=Praça Saens Peña 2.JPG
+| name=Metro Station Saens Peña (L1) | address= |lat=-22.9241 | long=-43.2326 | directions=Tijuca
+| content= For Tijuca forest trail (way up!)
+}}
+
+==== Line 2 ====
+* '''Estácio''' - to Line 1
+* {{listing| type=around |image=Estação São Cristóvão.JPG
+| name=Metro Station São Cristóvão (L2) | address= | lat=-22.9097 | long=-43.2210| directions=
+| content=For the Rio Zoo and Feira de São Cristóvão, typical market and fair with food, drinks and craft from Brazilian Northeastern culture
+}}
+* {{listing| type=around |image=Entrada da estação Maracanã do metrô (03-07-2014).jpg
+| name=Metro Station Maracanã (L2) | address= |lat=-22.9098 | long=-43.2338 | directions=| content=For Maracanã football stadium
+}}
+* {{listing| type=around |image=Estação Triagem.JPG
+| name=Metro Station Triagem (L2) | address= | lat=-22.8969 | long=-43.2444| directions=Mangueira
+| content=for Mangueira, the most famous favela and samba school
+}}
+* {{listing| type=around |image=
+| name=Metro Station  Maria da Graça (L2) | address= | lat=-22.88149 | long=-43.26019
+| directions=  | content=
+}}
+* {{listing| type=around |image=Estação Nova América-Del Castilho.jpg
+| name=Metro Station Del Castilho  (L2) | address= |lat=-22.8793 | long=-43.2719 | directions=  | content= - for the outlet clothes mall, Nova América
+}}
+
+=== By bus rapid transit ===
+* Bus rapid transit (BRT): This is a high-capacity urban public-transit system with its own right of way and use multiple-car vehicles. Two lines operating TransOeste and TransCarioca, Planned: TransOlimpica
+
+=== By cable car ===
+* '''Teleférico A''' is a cable car service. The line operates between Bonsucesso Station and Complexo do Alemão. Six stations. The length is 3.5 km (2.2 mi).
+
+=== SuperVia Urban Trains ===
+The main terminal is the {{listing| type=around | image=Estação Central do Brasil.jpg
+| name=Central Train Station | alt=Estação do Campo, Estação da Corte, Dom Pedro II | address=
+|lat=-22.9036 | long=-43.1915| directions= | content=Five of eight Rio's suburban train lines depart from here. SuperVia Deodoro branch toward Deodoro (23 km, 40 min, weekdays: 6-12 min. Weekends: 15-30 min, via Praça da Bandeira, São Cristóvão, Maracanã, Mangueira, São Francisco Xavier, Santa Cruz, Riachuelo, Sampaio, Engenho Novo, Méier, Olímpica de Engenho de Dentro, Piedade/Gama Filho, Quintino, Cascadura, Madureira, Oswaldo Cruz, Prefeito Bento Ribeiro, Marechal Hermes); SuperVia Santa Cruz branch (Platform 6) toward Santa Cruz (55 km, 75 min, weekdays: 10-12 min.
+Weekends: 15-30 min, via 24 stops, six stops of them till Deodoro; at Campo Grande/West Shopping, Paciência, and Santa Cruz are corresponding stations to BRT TransOeste ); SuperVia Japeri branch (Platform 8) toward Japeri (62 km, 83 min, via 20 stops, Madureira is a corresponding station to BRT TransCarioca, Deodoro is a corresponding station to BRT TransOlímpica, this line passing Nilópolis, Mesquita, Nova Iguaçu, Queimados and Japeri cities); SuperVia Belford Roxo branch (Platform #10) toward Belford Roxo (31 km, less than one hour, via 18 stations,  passing São João de Meriti and Belford Roxo cities); SuperVia Saracuruna branch (Platform #12) toward Saracuruna (62 km, 1 hour, via 18 stops, at Bonsucesso/TIM transfer to Teleférico A cable car, the last 6 stops are in Duque de Caxias city) - Long distance trains: Campo Grande (Platform #2) line - Gramacho line (Platform #13).
+}}
+
+==== Opening times ====
+Opening Monday to Friday at 04:25. Last train Japeri: 22:52. Last train to Santa Cruz: 22:35. Last train Saracuruna: 21:53. Last train to Belford: 21:28.
+
+Landing (closing the station): 23:35.
+
+Saturdays: 06:00 to 21: 00, Sundays: 06:00 to 21: 50, Holidays: 06:15 to 19:20
+
+==== Deodoro line ====
+Toward north
+* {{listing| type=around |image=
+| name=Central do Brasil Train Station | address= | lat= | long= | directions=  | content=Deodoro line
+}}
+* {{listing| type=around |image=
+| name=Praça da Bandeira Train Station | address= | lat=-22.90981 | long=-43.21280 | directions=  | content=Deodoro line
+}}
+* {{listing| type=around |image=
+| name=São Cristóvão Train Station | address= |lat=-22.90953 | long=-43.22281 | directions=  | content=
+}}
+* {{listing| type=around |image=
+| name=Maracanã Train  Station| address= |lat=-22.90923 | long=-43.23334| directions= | content=
+}}
+* {{listing| type=around |image=
+| name=Mangueira Train  Station| address= |lat=-22.90852 | long=-43.23683| directions= | content=
+}}
+* {{listing| type=around |image=
+| name=São Francisco Xavier Train  Station | address= |lat=-22.90226 | long=-43.24490| directions=  | content=Deodoro line
+}}
+* {{listing| type=around |image=
+| name=Riachuelo Train  Station | address= |lat=-22.90144 | long=-43.25546| directions=  | content=Deodoro line
+}}
+* {{listing| type=around |image=
+| name=Sampaio Train Station| address= |lat=-22.9020 | long=-43.2620 | directions=  | content=Deodoro line
+}}
+* {{listing| type=around |image=
+| name=Engenho Novo Train  Station | address= | lat=-22.9039 | long=-43.2718| directions=
+| content=Deodoro line
+}}
+* {{listing| type=around |image=
+| name=Méier Train Station | address= |lat=-22.9017 | long=-43.2780| directions= | content=Deodoro line
+}}
+* {{listing| type=around |image=
+| name=Estação Olímpica de Engenho de Dentro Train Station | address=Av. Amaro Cavalcanti, |lat=-22.8956 | long=-43.2936 | directions= | content=For João Havelange Olympic Stadium. - Deodoro line
+}}
+* {{listing| type=around |image=
+| name=Piedade/Gama FilhoTrain Station | address= |lat=-22.8907 | long=-43.3093 | directions=  | content=Deodoro line
+}}
+and further Quintino, Cascadura, Madureira, Oswaldo Cruz, Prefeito Bento Ribeiro, Marechal Hermes and Deodoro stations
+
+== See ==
+* {{see
+| name=Maracanã Stadium | alt=Estádio do Maracanã | url=http://www.suderj.rj.gov.br/maracana.asp | email=
+| address=Av. Presidente Castelo Branco at Av. Maracanã | lat=-22.912167 | long=-43.230164 | directions=
+| phone= | tollfree= | fax=
+| hours= | price=
+| wikipedia=Maracanã Stadium | image=Maracana Stadium June 2013.jpg | wikidata=Q155174
+| content=Once the world's highest capacity football venue, it was able to hold nearly 200,000 people. In modern times, the capacity has been reduced because of safety considerations, and the introduction of seating for all fans. It is undergoing renovation, to expand it to hold 80,000. The matches of Rio's football clubs like Flamengo or Fluminense are usually far from full, so go along and watch a game. There is also a Soccer Museum inside.
+}}
+* {{see
+| name=[[Tijuca National Park]] | alt=Parque Nacional da Tijuca, Sector Florestal | url= | email=
+| address=Estrada da Cascatinha, 850 - Alto da Boa Vista | lat=-22.9732 | long=-43.2497 | directions=access from São Conrado and Tijuca
+| phone= | tollfree=
+| hours= | price=
+| wikipedia=pt:Parque Nacional da Tijuca | image=Floresta da Tijuca 60.jpg | wikidata=Q1974494
+| content=A few km north of the beach, this mountainous subtropical forest is Brazil's smallest national park. It is largely hand-planted as much of the original forest was destroyed to make way for coffee plantations. Despite this it contains hundreds of species, many of which are threatened with extinction. Corcovado is to the east of the park but if you really want to appreciate what the park has to offer you have to drive along some windy, hilly roads and get out and hike. This sector of the park can be reached via Rua Boa Vista, and from São Conrado in [[Rio de Janeiro/Zona Oeste|Zona Oeste]].
+}}
+[[Image:Calçada musical.JPG|thumb|350px|Musical sidewalk in Vila Isabel]]
+* {{see
+| name=Engenhão Stadium | alt=Estádio do Engenhão | url= | email=
+| address=Rua Arquias Cordeiro - Engenho de Dentro | lat=-22.893172 | long=-43.292269 | directions=
+| phone= | tollfree=
+| hours= | price=
+| wikipedia=Estádio Olímpico Nilton Santos | wikidata=Q17489
+| content=Estádio Olímpico João Havelange, known by its nickname of Engenhão, is a new soccer stadium built for the Pan-American Games of 2007. A modern construction, not as big as Maracanã but still worth a visit for soccer fans. The Botafogo team plays its matches there.
+}}
+* {{see
+| name=Grajaú State Park | alt=Parque Estadual do Grajaú | url= | email=
+| address=Rua Comendador Martinelli 742 - Grajaú | lat= -22.9249 | long=-43.2679 | directions=
+| phone=+55 21 2576-4296 | tollfree=
+| hours= | price=
+| wikidata=Q10345073
+| content=This 55-hectare park preserves some of the original forest and serves as a refuge for a wide range of species including marmosets, bush dogs, guinea pigs, parakeets, vultures, and hawks. The park includes the Pedra do Andaraí, symbol of the area.
+}}
+* {{see
+| name=Museum of Astronomy and Related Sciences | alt=Museu de Astronomia e Ciências Afins (MAST) | url=https://www.facebook.com/museuastronomia/ | email=mast@mast.br
+| address=Rua General Bruce 586 - São Cristovão | lat=-22.895727 | long=-43.22318 | directions=just northwest of Centro
+| phone=+55 21 2580-7010 | tollfree=
+| hours=Tue Thu Fri 09:00-17:00; Thu 09:00-20:00; Sat 14:00-20:00; Sun 14:00-18:00 | price=Free
+| wikidata=Q10333804
+| content=Also has an observatory.
+}}
+* {{see
+| name=Museum of the First Reign | alt=Museu do Primeiro Reinado | url= | email=mir@cultura.rj.gov.br
+| address=Avenida Pedro II 293 - São Cristóvão | lat= | long= | directions=
+| phone=+55 21 2589-9627 | tollfree=
+| hours= | price=
+| wikidata=Q56695494
+| content=A museum about the reign of Emperor Pedro I (1822-1831), but with a modest collection.
+}}
+* {{see
+| name=Musical sidewalks of Vila Isabel | alt=calçadas musicais | url= | email=
+| address=Vila Isabel | lat= | long= | directions=
+| phone= | tollfree= | fax=
+| hours= | price=
+| content=The mosaic sidewalks along Boulevard 28 de Setembro between Praça Maracanã and Praça Barão de Drummond are musical staves. Written in the stones are 20 complete musical works, including tunes by Ary Barroso, Martinho da Vila, Almirante, Noel Rosa, and other famous Brazilian composers who frequented Vila Isabel back in its Bohemian heyday. If you know who these guys are, you might also be interested in checking out the famous sculpture of Noel Rosa on this street at the entrance to the ''bairro''.
+}}
+* {{see | name=Rio de Janeiro Zoo | alt= | url=http://www.riozoo.com.br/ | email= | address=Parque Quinta da Boa Vista - São Cristóvão | lat=-22.904444 | long=-43.229444 | directions= | phone=+55 21 3878-4200 | tollfree= | hours= | price= | wikipedia=Rio de Janeiro Zoological Garden | wikidata=Q10306230 | lastedit=2017-07-16 | content=If you won't be making it to the Amazon or the Pantanal, this is a good place to see some of Brazil's more exotic creatures.
+}} {{Dead link|date=October 2026 |bot=InternetArchiveBot }}
+* {{see | name=Train Museum | alt=Museu do Trem | url=http://www.rffsa.gov.br/principal/museu.htm | email= | address=Rua Arquias Cordeiro 1046 - Engenho de Dentro | lat=-22.895111 | long=-43.291722 | directions= | phone=+55 21 2269-5545 | tollfree= | hours=Tue-Fri 10:00-12:00 and 13:30-16.00; Sat 13:00-17:00 | price= | wikidata=Q10333946 | content=A modest collection of 19th-century engines, train cars used by emperors and presidents, and streetcars.
+}} {{Dead link|date=October 2026 |bot=InternetArchiveBot }}
+* {{see | image=Museu do Açude 02.jpg
+| name=Museu do Açude | url= | email= | address=Estrada do Açude, 764 - Alto da Boa Vista
+| lat=-22.965086 | long=-43.281512 | directions=in the center of the Floresta da Tijuca park
+| phone= | tollfree= | fax= | hours=Thu-Sun 11:00-17:00 | price=
+| content=The former residence of one of the founders of the Modern Art Museum, this museum hosts a collection of items from the history of Portuguese rule, including furniture, kitchenware, and an array of ''azulejos'', or Portuguese blue tiles. There are also separate collections of Oriental art and Brazilian pop art.
+}}
+* {{see
+| name=Quinta da Boa Vista | alt= | url= | email=
+| address= | lat=-22.9058 | long=-43.2244 | directions=
+| phone= | tollfree=
+| hours= | price=
+| wikipedia=Quinta da Boa Vista | wikidata=Q2500590
+| content=Park
+}}
+=== Churches ===
+* {{see
+| name=Church of Our Lady of Lourdes | alt=Igreja Nossa Senhora de Lurdes | url= | email=
+| address=Boulevard 28 de Setembro, Vila Isabel | lat=-22.91487 | long=-43.2427 | directions=M2: Maracanã 500 m east, at R. Gonzaga Bastos corner
+| phone= | tollfree=
+| hours= | price=
+| image=Igreja Nossa Senhora de Lurdes.JPG
+| content=
+}}
+* {{see | image=Igreja sagrada familia.jpg
+| name=Church of the Holy Family | alt=Igreja da Sagrada Família | url= | email= | address=Ribeira, Ilha do governador | lat=-22.82508 | long=-43.17010 | directions= | phone= | hours= | price= | content=
+}}
+* {{see | image=Paquetá - Capela São Roque - Exterior.jpg
+| name=Chapel of St. Roque| alt=Capela São Roque | url= | email=
+| address=Rua Padre Juvenal, s/n - Praça de São Roque - Ilha de Paquetá
+| lat=-22.75349| long=-43.110495 | directions=Take a boat to Paquetá from Praca XV Ferry Port
+| phone= | hours= | price= | content=
+}}
+* {{see | image=Paquetá - Igreja Matriz do Senhor Bom Jesus do Monte - Exterior.jpg
+| name=Church of the Good Lord Jesus of the Hill | alt=Igreja Matriz do Senhor Bom Jesus do Monte
+| url= | email= | address=Praia dos Tamoios, 45 - Ilha de Paquetá | lat=-22.76202 | long=-43.10744
+| directions=Take a boat to Paquetá from Praca XV Ferry Port | phone=+55 21 3397-0270
+| hours= | price= | content=
+}}
+* {{see | image=Convento ajuda rio.jpg
+| name=Convent of Our Lady of Help | alt=Convento de Nossa Senhora da Ajuda | url= | email= | address=Praça Barão de Drumond, Vila Isabel| lat=-22.9169| long=-43.2518 | directions=M: Maracana
+| phone= | hours= | price= | content=
+}}
+
+== Do ==
+* {{do
+| name=Rock climbing | url= | email= | address= | lat= | long= | directions=
+| phone= | tollfree= | fax= | hours= | price=
+| content=Many climbers take on the 444-meter Pedra do Andaraí, in Grajaú State Park. See the [[Rio de Janeiro/Zona Norte#See|''See'']] section for details.
+}}
+* {{do
+| name=Ramos | alt=Praia de Ramos/Piscinae Ramos | url= | email=
+| address=Ave.Brasil, Maré, Zona Norte | lat=-22.8381 | long=-43.2521 | directions=
+| phone= | tollfree=
+| hours= | price=
+| content=A popular, in-bay, beach where the government built an artificial pool on the sand (''piscinão''). This area is not recommended for foreigners to visit. Inappropriate for bathing.
+}}
+
+===Samba schools===
+* {{do
+| name=Mangueira | url=http://www.mangueira.com.br | email=epm@mangueira.com.br
+| address=Rua Visconde de Niterói, 1072 - Mangueira | lat= | long= | directions=
+| phone=+55 21 3872-6786 | tollfree= | fax=+55 21 2567-4637 | hours=Rehearsals every Sat, 22:00
+| price= | content=
+}}
+* {{do
+| name=Salgueiro | url=http://www.salgueiro.com.br | email=secretaria@salgueiro.com.br
+| address=Rua Silva Teles, 104 - Andaraí | lat= | long= | directions=
+| phone=+55 21 2238-9258 | fax= | hours=Rehearsals every Wed 20:00 | price= | content=
+}}
+* {{do | name=Unidos de Vila Isabel | alt= | url=http://www.unidosdevilaisabel.com.br/ | email= | address=Boulevard 28 de Setembro 382 - Vila Isabel | lat= | long= | directions= | phone=+55 21 3181-4869 | tollfree= | fax= | hours= | price= | content=Founded in 1948, the city's fastest-growing samba school is now the third largest.
+}} {{Dead link|date=November 2026 |bot=InternetArchiveBot }}
+* {{do | name=Unidos da Tijuca | url=http://unidosdatijuca.com.br | email= | address=Avenida Francisco Bicalho, 47, Santo Cristo | lat= | long= | directions= | phone=+55 21 2518-3957 | fax= | hours= | price= | content=Conceived in 1931.
+}} {{Dead link|date=October 2026 |bot=InternetArchiveBot }}
+
+== Buy ==
+* {{buy
+| name=Norte Shopping | alt= | url=http://www.norteshopping.com.br/ | email=comercial@brmalls.com.br
+| address=Avenida Dom Helder Câmara 5474 - Cachambi | lat=-22.887222 | long=-43.283056 | directions=
+| phone=+55 21 2178-4444, +55 21 33154300, +55 21 33154301 | tollfree=
+| hours= | price=
+| wikipedia=Norte Shopping | wikidata=Q10337451
+| content=The largest shopping mall in the Zona Norte, with two food courts, cinemas, and a range of stores and restaurants. Fitness center BodyTech (the largest fitness club in Brazil); Striker Bowling, Kinoplex UCI cinema (with 10 rooms, 3D), Magic Games playhouse, Mega bookstore. Cafes:Kopenhagen, Mc Cafe, Viena Café; Chocolate shops: Brasil Cacau, Cacau Show, Chocomundi. Pubs.
+}}
+* {{buy
+| name=Feira Nordestina | alt= | url=https://www.feiradesaocristovao.org.br/ | email=
+| address=Associacao Do Feirante da Feira de São Cristóvão | lat= | long= | directions=
+| phone=+55 21 2570-53335 | tollfree= | fax=
+| hours= | price=R$1
+| content=A great place to shop with plenty of stalls selling all sorts of food, textiles and local goods. Also a good place to get a taste of Brazilian culture from the [[Northeast (Brazil)|northeast]]. Food, dance and music tantalize all the senses.
+}}
+* {{buy | name=Madureira Market | alt=Mercadão de Madureira | url=http://www.mercadaodemadureira.com/ | email= | address= | lat= | long= | directions=just next to the Zoo | phone= | tollfree= | fax= | hours= | price= | content=A popular market where there are cheap bars and restaurants, plus little shops selling everything you can imagine, including everything you need for Afro-Brazilian rituals (statues, candles, food and animals). Not usually visited by gringos, but still an interesting place if you want to see how normal people live and have fun outside the [[Rio de Janeiro/Zona Sul|Zona Sul]].
+}} {{Dead link|date=November 2026 |bot=InternetArchiveBot }}
+* {{buy
+| name=Nova América Outlet Shopping | url=https://www.novaamerica.com.br/ | email=
+| address=Avenida Pastor Martin Luther King Júnior 126 - Inhaúma | lat= | long= | directions=Metrô Del Castilho has a direct passage to the mall
+| phone=+55 21 2583-1033 | tollfree= | fax= | hours= | price=
+| content=One of the cheaper malls in the city.
+}}
+* {{buy
+| name=Shopping Boulevard | alt= | url=http://www.shoppingboulevardrj.com.br/ | email=
+| address=Rua Barão de São Francisco 236 - Vila Isabel | lat= | long= | directions=
+| phone=+55 21 2577-8777 | tollfree=
+| hours=Mon-Sat 10:00-22:00, Sun 12:00-22:00 | price=
+| content=Large shopping mall with 210 stores, a food court and a Kinoplex cinema.
+}}
+
+== Eat ==
+*{{eat
+| name=Adega Carne-de-Sol do Peixto | url= | email=
+| address=Rua Barão de Mesquita 616 - Tijuca | lat= | long= | directions=
+| phone=+55 21 2288-6002 | tollfree= | fax=
+| hours= | price=
+| content=As the name suggests they are best at ''carne-de-sol''. They have a full menu of typical Brazilian food in good-sized helpings.
+}}
+*{{eat
+| name=Adegão Português | url= | email=
+| address=Campo Do São Cristovão 212 | lat= | long= | directions=near São Cristovão bus station
+| phone=+55 21 2580-7288 | tollfree= | fax=
+| hours= Daily 11:00-23:00 | price=
+| content=This hole-in-the-wall joint has fantastic food that has attracted fans for over four decades. Lamb with vegetables and potatoes is a must-try.
+}}
+* {{eat
+| name=Fiorino Bar e Restaurante | url= | email=
+| address=Avenida Heitor Beltrão 126 - Tijuca | lat= | long= | directions=near the west end of Rua Haddock Lobo
+| phone=+55 21 2567-3386 | tollfree= | fax=
+| hours= | price=
+| content=Good-quality Italian restaurant with reasonable prices. Note that they do not accept credit cards.
+}}
+* {{eat
+| name=Petisco da Vila | url=http://www.petiscodavila.com.br/ | email=
+| address=Av. 28 de Setembro 238 - Vila Isabel | lat= | long= | directions=
+| phone=+55 21 2576-5652 | tollfree= | fax=
+| hours=Sun-Thu 09:00-03:00, Fri Sat 09:00-04:00 | price=
+| content=This restaurant has for decades been the haunt of famous bohemian composers and poets such as Noel Rosa and Martinho da Vila. It remains the hotspot of Vila Isabel, with daily buffets, and ''feijoada'' on Saturdays. It also holds the distinction of having the highest annual draft beer sales of any restaurant in Brazil. Accepts Visa.
+}}
+*{{eat
+| name=Restaurante Quinta da Boa Vista | url=http://www.restaurantequintaboavista.com.br/ | email=
+| address=Av. Pedro II - São Cristóvão | lat= | long= | directions=in Quinta da Boa Vista Park, in front of the zoo
+| phone=+55 21 2589-4279 | tollfree= | fax=
+| hours=10:00-18:00 | price=
+| content=Fine dining in what used to be the chapel for the Imperial Palace. The food is a fantastic display of traditional Brazilian cuisine with formal service.
+}}
+* {{eat
+| name=Restaurante Salete | url= | email=
+| address=Rua Afonso Pena 189 - Tijuca | lat= | long= | directions=
+| phone=+55 21 2264-5163, +55 21 2214-0408 | tollfree= | fax=
+| hours= | price=
+| content=Famous for its shrimp risotto and ''empadinhas''. Delivery available. Accepts credit cards.
+}}
+
+== Drink ==
+* {{drink
+| name=Pa Pa G | alt= | url=https://www.facebook.com/boatepapag/ | email=
+| address=Travessa Almerinda Freitas 42 - Madureira | lat= | long= | directions=
+| phone=+55 21 2450-1253 | tollfree=
+| hours= | price=
+| content=Gay and lesbian nightclub.
+}}
+
+==Sleep==
+* {{sleep
+| name=Barraco #55 | alt= | url=http://www.hostelbookers.com/hostels/brazil/rio-de-janeiro/83578/ | email=
+| address=Rua da Assembleia #19, Nova Brasilia, Complexo do Alemão | lat=-22.86107 | long=-43.27331 | directions=Close to ''Itararé'' station of Teleférico.
+| phone= | tollfree=
+| checkin= | checkout= | price=dorm R$25
+| content=An arts and research centre and hostel at the same time in the middle of the favela ''Complexo do Alemão''. Run by the friendly and helpful Dutch Ellen and her Brazilian partner, who will include you in the local life and culture festivals. Very authentic and enjoyable place to stay, different from the usual tourist life in Rio.
+}}
+*{{sleep
+| name=Rio Aeroporto Hotel | alt= | url=https://www.facebook.com/rioaeroportohoteloficial/ | email=
+| address=inside Galeão International Airport, 3rd floor, Sector B | lat= | long= | directions=
+| phone=+55 21 3383-9800 | tollfree=
+| checkin= | checkout= | price=R$339 single
+| content=A good place to stay if you arrive late to Rio or are leaving early in the morning. Clean rooms with all the convenience of being within the airport. Rooms have ''no'' windows.
+}}
+*{{sleep | name=Linx Hotel International Airport Galeão | url=https://www.linxgaleao.com.br/ | email= | address=Located in: RIOgaleão - Tom Jobim International Airport | lat= | long= | directions= | phone=+55 21 2468-3400 | tollfree= | fax= | hours= | price=R$260 | checkin= | checkout= | content=Only has 15 rooms for those who are stuck in the airport. Rooms have TV, telephone and air conditioning but ''no'' windows.
+}} {{Dead link|date=November 2026 |bot=InternetArchiveBot }}
+
+==Connect==
+
+==Go next==
+
+{{IsPartOf|Rio de Janeiro}}
+{{geo|-22.86|-43.3|zoom=13}}
+{{usabledistrict}}

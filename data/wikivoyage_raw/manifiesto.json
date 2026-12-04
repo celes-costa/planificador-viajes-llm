@@ -1,0 +1,106 @@
+[
+  {
+    "destino": "valencia",
+    "fichero": "valencia/Valencia.wiki",
+    "title": "Valencia",
+    "revid": 5446893,
+    "timestamp": "2026-12-03T01:46:44Z",
+    "url": "https://en.wikivoyage.org/wiki/Valencia"
+  },
+  {
+    "destino": "medellin",
+    "fichero": "medellin/Medell_n.wiki",
+    "title": "Medellín",
+    "revid": 5410892,
+    "timestamp": "2026-10-30T18:58:44Z",
+    "url": "https://en.wikivoyage.org/wiki/Medell%C3%ADn"
+  },
+  {
+    "destino": "rio",
+    "fichero": "rio/Rio_de_Janeiro.wiki",
+    "title": "Rio de Janeiro",
+    "revid": 5442796,
+    "timestamp": "2026-11-27T22:31:32Z",
+    "url": "https://en.wikivoyage.org/wiki/Rio_de_Janeiro"
+  },
+  {
+    "destino": "rio",
+    "fichero": "rio/Rio_de_Janeiro_Zona_Sul.wiki",
+    "title": "Rio de Janeiro/Zona Sul",
+    "revid": 5438102,
+    "timestamp": "2026-11-23T01:33:18Z",
+    "url": "https://en.wikivoyage.org/wiki/Rio_de_Janeiro/Zona_Sul"
+  },
+  {
+    "destino": "rio",
+    "fichero": "rio/Rio_de_Janeiro_Centro.wiki",
+    "title": "Rio de Janeiro/Centro",
+    "revid": 5431810,
+    "timestamp": "2026-11-16T06:17:38Z",
+    "url": "https://en.wikivoyage.org/wiki/Rio_de_Janeiro/Centro"
+  },
+  {
+    "destino": "rio",
+    "fichero": "rio/Rio_de_Janeiro_Zona_Norte.wiki",
+    "title": "Rio de Janeiro/Zona Norte",
+    "revid": 5427753,
+    "timestamp": "2026-11-11T14:38:53Z",
+    "url": "https://en.wikivoyage.org/wiki/Rio_de_Janeiro/Zona_Norte"
+  },
+  {
+    "destino": "rio",
+    "fichero": "rio/Rio_de_Janeiro_Zona_Oeste.wiki",
+    "title": "Rio de Janeiro/Zona Oeste",
+    "revid": 5415828,
+    "timestamp": "2026-11-02T23:51:37Z",
+    "url": "https://en.wikivoyage.org/wiki/Rio_de_Janeiro/Zona_Oeste"
+  },
+  {
+    "destino": "kioto",
+    "fichero": "kioto/Kyoto.wiki",
+    "title": "Kyoto",
+    "revid": 5407786,
+    "timestamp": "2026-10-29T04:28:12Z",
+    "url": "https://en.wikivoyage.org/wiki/Kyoto"
+  },
+  {
+    "destino": "kioto",
+    "fichero": "kioto/Kyoto_Central.wiki",
+    "title": "Kyoto/Central",
+    "revid": 5437225,
+    "timestamp": "2026-11-22T06:22:41Z",
+    "url": "https://en.wikivoyage.org/wiki/Kyoto/Central"
+  },
+  {
+    "destino": "kioto",
+    "fichero": "kioto/Kyoto_Arashiyama.wiki",
+    "title": "Kyoto/Arashiyama",
+    "revid": 5430592,
+    "timestamp": "2026-11-14T20:59:25Z",
+    "url": "https://en.wikivoyage.org/wiki/Kyoto/Arashiyama"
+  },
+  {
+    "destino": "kioto",
+    "fichero": "kioto/Kyoto_Higashiyama.wiki",
+    "title": "Kyoto/Higashiyama",
+    "revid": 5430595,
+    "timestamp": "2026-11-14T21:03:36Z",
+    "url": "https://en.wikivoyage.org/wiki/Kyoto/Higashiyama"
+  },
+  {
+    "destino": "kioto",
+    "fichero": "kioto/Kyoto_North.wiki",
+    "title": "Kyoto/North",
+    "revid": 5430598,
+    "timestamp": "2026-11-14T21:06:29Z",
+    "url": "https://en.wikivoyage.org/wiki/Kyoto/North"
+  },
+  {
+    "destino": "kioto",
+    "fichero": "kioto/Kyoto_South.wiki",
+    "title": "Kyoto/South",
+    "revid": 5411808,
+    "timestamp": "2026-10-31T12:12:27Z",
+    "url": "https://en.wikivoyage.org/wiki/Kyoto/South"
+  }
+]

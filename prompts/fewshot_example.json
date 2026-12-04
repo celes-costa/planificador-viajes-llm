@@ -1,0 +1,46 @@
+{
+  "destino": "Ciudad de Ejemplo",
+  "resumen": "Plan de un día con ritmo tranquilo centrado en cultura y gastronomía local, con coste muy por debajo del presupuesto para dejar margen a imprevistos.",
+  "dias": [
+    {
+      "dia": 1,
+      "titulo": "Casco antiguo y mercado",
+      "actividades": [
+        {
+          "franja": "mañana",
+          "nombre": "Museo de la Ciudad",
+          "descripcion": "Recorrido de una hora por la historia local; encaja con tu interés por la cultura y es accesible.",
+          "coste_estimado_eur": 5,
+          "intereses": [
+            "cultura"
+          ],
+          "fuentes": [
+            "EJ-WV-01"
+          ]
+        },
+        {
+          "franja": "tarde",
+          "nombre": "Mercado de Abastos",
+          "descripcion": "Comida informal probando productos frescos en los puestos; tiene opciones vegetarianas. Coste estimado: la fuente no indica precio.",
+          "coste_estimado_eur": 12,
+          "intereses": [
+            "gastronomia",
+            "mercados"
+          ],
+          "fuentes": [
+            "EJ-WV-02"
+          ]
+        }
+      ]
+    }
+  ],
+  "coste_total_estimado_eur": 17,
+  "consejos": [
+    "Lleva efectivo para los puestos pequeños del mercado (EJ-WVP-01)."
+  ],
+  "advertencias": [
+    "El contexto no indica horarios exactos del museo; compruébalos antes de ir.",
+    "El coste del mercado es una estimación: la fuente no da precio."
+  ],
+  "cambios_aplicados": []
+}

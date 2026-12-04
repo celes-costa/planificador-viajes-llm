@@ -1,0 +1,250 @@
+{{pagebanner|Zona Oeste Wikivoyage banner.jpg|unesco_whs=yes}}
+'''Zona Oeste''' (''The West Zone'') in [[Rio de Janeiro]] is the farthest zone from city center and is home to the richest and poorest neighborhoods in Rio.
+
+==Understand==
+
+Nightlife in [[Rio_de_Janeiro|Rio]] is not all about the historic downtown. On the other side of [[Rio_de_Janeiro/Zona_Sul|South Zone]] lies the '''West Zone'''. And special attention should be paid to '''Barra da Tijuca'''. ''Barra'' as it is called, and its surroundings are now the most expanding neighborhoods of Rio, and entertainment is the big deal over there. Enormous shopping centers are good for shopping (of course) and have cinemas and bowling alleys to offer. But the clubs are the pièce de résistance of the neighborhood. Filled with young good-looking boys and girls (you have to be eighteen to go in), the clubs of Barra are a 'must' among foreigners.
+
+==Get in==
+Buses and SuperVia suburban trains are available from other parts of Rio, but it might be more convenient to drive. By subway, you can get to Barra da Tijuca (Jardim Oceânico station).
+
+==Get around==
+{{Mapframe|-22.93|-43.45|zoom=11}}
+{{Mapshape}}
+{{mapshapes|Q1125591}} <!-- SuperVia -->
+This zone is spread out and can be less safe than other parts of the city, so a car is the best way to get around. BRT buses are also a good option if you pĺan on remaining close to Avenida das Américas, although they can get very crowded during peak hours.
+
+==See==
+* {{see
+| name=Aerospace Museum | alt=Museu Aeroespacial | url=http://www.musal.aer.mil.br/ | email=musal@musal.aer.mil.br
+| address=Av. Marechal Fontenelle - Sulacap | lat=-22.884542 | long=-43.390025 | directions=some way out of town to the west of the city
+| phone=+55 21 2108-8954 | tollfree=
+| hours=Tue-Fri 09:00-15:00, Sat Sun 09:30-16:00 | price=
+| wikipedia=Museu Aeroespacial | wikidata=Q6940593
+| content=Good collection of planes, engines, etc. and a chance to see how Air Traffic Control works.
+}}
+* {{see
+| name=Barra Woods | alt=Bosque da Barra | url= | email=
+| address=Av. das Americas, km.6 - Barra da Tijuca | lat=-22.9968 | long=-43.4145 | directions=
+| phone= | tollfree= | fax=
+| hours= | price=
+| image=Caminho ao paraiso.JPG | wikidata=Q16502217
+| content=This 560,000-m² park is one of the most visited green areas in the Zona Oeste, with a lake, walking trails through the woods, large lawns, playgrounds, and sporting facilities.
+}}
+* {{see | name=Casa do Pontal Popular Art Museum | alt=Museu Casa do Pontal | url=http://www.museucasadopontal.com.br | email=faleconosco@museucasadopontal.com.br | address=Estrada do Pontal 3295 - Recreio dos Bandeirantes | lat=-23.02395 | long=-43.51019 | directions=between Prainha and Vargem Grande | phone=+55 21 2490-2429 | tollfree= | fax= | hours=Tue–Sun 09:30–17:00 | price=R$12 | image=Museu Casa do Pontal 01.jpg | wikidata=Q10333433 | lastedit=2017-07-15 | content=The area's most important collection of popular arts and crafts.
+}} {{Dead link|date=November 2026 |bot=InternetArchiveBot }}
+* {{see
+| name=Chico Mendes Ecological Park | alt=Parque Ecológico Chico Mendes | url= | email=
+| address=Avenida Jarbas de Carvalho 679 - Recreio dos Bandeirantes | lat=-23.02139 | long=-43.47009 | directions=
+| phone=+55 21 2437-6400 | tollfree= | fax=
+| hours=Tue-Sun 08:00-17:00 | price=Free
+| wikidata=Q10344944
+| content=This 43-hectare park has walking trails through a preserved section of the ''Mata Atlântica'' (Atlantic Forest). They also offer a guided tour of the habitats of several local endangered species, including the three-toed sloth, the broad-snouted caiman, and the red-footed tortoise. There is an exhibit hall with exhibits on local wildlife.
+}}
+* {{see
+| name=Pedra Branca State Park | alt=Parque Estadual da Pedra Branca | url= | email=
+| address= | lat=-22.95072 | long=-43.48579 | directions=several entrances, including the end of Rua Boca do Mato in Vargem Pequena, and the end of Rua Mucuíba in Vargem Grande
+| phone=+55 21 2446-4557 | tollfree= | fax=
+| hours= | price=
+| wikipedia=Pedra Branca State Park | image=PEPedraBranca.jpg | wikidata=Q10345031
+| content=The largest ecological park in the city, and the largest urban forest in the world, with 12,500 hectares. Vegetation is typical of the old Atlantic forest, and fauna includes ocelots, sloths, armadillos, and toucans. Beyond the nature, there are also ruins of several structures, such as old farmhouses.
+}}
+* {{see | image=Igreja n s loreto jacarepagua rio.jpg
+| name=Church of Our Lady of Loreto | alt=Igreja de Nossa Senhora do Loreto | url= | email=
+| address=Ladeira da Freguesia, 375, Freguesia, Jacarepaguá | lat=-22.9399 | long=-43.3451
+| directions=west 3 km from Parque Nacional da Tijuca| phone= | hours= | price= | content=WEeest
+}}
+* {{see
+| name=Church of Our Lady of the Conception | alt=Igreja Nossa Senhora da Conceição | url=http://pnsc.org.br/ | email=secretaria@pnsc.org.br
+| address=1125, Av. de Santa Cruz, Realengo | lat=-22.8786 | long=-43.4345 | directions=From Realengo station SW half km, near to Rua General Sezefredo corner
+| phone=+55 21 3331-0371 | tollfree= | fax=
+| hours=Masses: Mon 19:00, Tue 19:00, Wed 19:00, Thu 18:00, Fri 07:30, Sat No Mass, Sun 07:30, 10:00, 19:00, | price=
+| image=Igreja Nossa Senhora da Conceição Sta Cruz.jpg
+| content=A modern church
+}}
+* {{see
+| name=Church of Saint Cecilia | alt=Igreja de Santa Cecília | url= | email=
+| address=185, Rua da Feira, Bangu | lat=-22.8806 | long=-43.4684 | directions=SOUTH 1 km from M:Bangu, at corner of Rua Francisco Franco
+| phone= | tollfree= | fax=
+| hours= | price=
+| image=HPIM084801 (800x600).JPG
+| content=
+}}
+* {{see
+| name=Cidade das Artes | alt=City of Arts | url=http://www.cidadedasartes.org/ | email=
+| address= | lat=-22.999 | long=-43.366 | directions=next to Terminal Alvorada, the busiest bus hub in the region
+| phone= | tollfree= | fax=
+| hours= | price=
+| wikipedia=Cidade das Artes | image=Cidade da musica city of music.jpg | wikidata=Q2582536
+| lastedit=2017-10-14
+| content=Large complex with cultural events at the heart of Barra.
+}}
+[[File:Sítio Roberto Burle Marx 13.jpg|thumb|Bust of Roberto Burle Marx at the garden bearing his name]]
+* {{see
+| name=Sítio Roberto Burle Marx | alt=Roberto Burle Marx Site | url= | email=
+| address= | lat=-23.0241 | long=-43.5447 | directions=
+| phone= | tollfree=
+| hours= | price=
+| lastedit=2021-08-01
+| content=The garden of landscape architect and artist Roberto Burle Marx (1909-1994), with a collection of plants from all over Brazil. In 2021 it was listed as a [[world heritage site]].
+}}
+
+==Do==
+In the West Zone you can find some of the best oceanic '''beaches''' of Rio de Janeiro. Barra da Tijuca's beach is a 17-km sand line of clear waters. Surfers love it, and many people also. The sunset is beautiful, especially during the winter. The beach is relatively safe at night, although development of tourism by big hotels such as the Sheraton have brought with it the inevitable appearance of (discreet but ever present) prostitutes. As you go along you get to Recreio, which is even clearer, and much less crowded. Prainha is now very far away from the crowded Copacabana. Its perfect waves made it famous. It is also on a biological reserve, with restricted car parking spaces. Avoid the weekends and enjoy this between mountains-beauty of the nature on the week-days.
+* {{do
+| name=Barra da Tijuca beach | alt=Praia da Barra da Tijuca | url= | email=
+| address= | lat=-23.0111 | long=-43.3603 | directions=
+| phone= | tollfree=
+| hours= | price=
+| wikidata=Q10352555
+| content=
+}}
+* {{do
+| name=Recreio dos Bandeirantes beach | alt=Praia do Recreio dos Bandeirantes | url= | email=
+| address= | lat=-23.0265 | long=-43.46 | directions=
+| phone= | tollfree=
+| hours= | price=
+| wikipedia=Recreio dos Bandeirantes | wikidata=Q1580587
+| content=
+}}
+* {{do
+| name=Macumba beach | alt=Praia de Macumba | url= | email=
+| address= | lat=-23.0352 | long=-43.493 | directions=
+| phone= | tollfree=
+| hours= | price=
+| content=
+}}
+* {{do
+| name=Prainha beach | alt=Praia da Prainha | url= | email=
+| address= | lat=-23.0409 | long=-43.5055 | directions=
+| phone= | tollfree=
+| hours= | price=
+| content=
+}}
+* {{do
+| name=Grumari beach | alt=Praia de Grumari | url= | email=
+| address= | lat=-23.0481 | long=-43.5203 | directions=
+| phone= | tollfree=
+| hours= | price=
+| wikidata=Q1762445
+| content=
+}}
+* {{do
+| name=Abricó beach | alt=Praia de Abricó | url= | email=
+| address= | lat=-23.0481 | long=-43.51286 | directions=in Grumari, right after Prainha
+| phone= | tollfree=
+| hours= | price=
+| wikidata=Q7237782
+| content=Nudist beach. Facilities and telephone service are quite limited, so plan ahead.
+}}
+
+There are many surfing schools all along the Barra beach that hold one and half hour surfing classes. The classes are fairly inexpensive and are mostly populated with locals. Some of the surf instructors do speak English.
+
+* {{do
+| name=Pedra do Telégrafo | alt=Telegraph Stone | url= | email=
+| address= | lat=-23.06879 | long=-43.55859 | directions=
+| phone= | tollfree=
+| hours= | price=
+| image=P 20160328 110215.jpg
+| lastedit=2017-05-10
+| content=Hike up this 354-m-high mountain and enjoy a beautiful view. Famous for the "cliffhanger images", which can be taken on top.
+}}
+* {{do
+| name=Rio Water Planet | alt=Planeta Água | url=https://www.facebook.com/Rio-Water-Planet-484489744928186/ | email=
+| address=Estrada dos Bandeirantes, 24.000 | lat=-22.98012 | long=-43.48753 | directions=
+| phone= | tollfree=
+| hours= | price=
+| wikidata=Q10362744
+| lastedit=2017-11-14
+| content=A water park with over 40 attractions, located in Vargem Grande.
+}}
+
+==Buy==
+* {{buy
+| name=Barra Shopping | alt= | url=http://www.barrashopping.com.br/ | email=
+| address=Avenida das Américas 4666 - Barra da Tijuca | lat=-22.9972 | long=-43.3589 | directions=
+| phone=+55 21 3089-1100 | tollfree= | fax=
+| hours= | price=
+| wikipedia=Barra Shopping | image=BarraShopping.jpg | wikidata=Q3635147
+| content=The largest mall in South America, and one of the most popular malls in the city. Leather goods are some of the best bargains here. Shoes and belts are especially inexpensive. Kopenhagen chocolate shop has some of the best chocolates. It is quite nice to stop and have a coffee at one of the several coffee shops and people watch. Many of the guards are rather attractive ladies, but are quite serious about their job. Special buses are available to take tourists here.
+}}
+* {{buy
+| name=Downtown Barra da Tijuca | alt= | url= | email=
+| address= | lat=-23.00397 | long=-43.31755 | directions=
+| phone= | tollfree= | fax=
+| hours= | price=
+| wikidata=Q10268536
+| content=An urban development intended to match the density and mixed-use nature of a traditional downtown area. There are many shops, botiques, cafes, restaurants, offices, and a movie theater complex. A small park can be found nestled in a quiet corner of the complex. At night, the shops close and the nightlife begins. Live music can be found at any of several restaurants. When the music is particularly good, the area around Barril 8000 basically turns into a street party.
+}}
+* {{buy | name=New York City Center | alt= | url=http://www.nycc.com.br | email= | address=Avenida das Américas 5000 - Barra da Tijuca | lat=-22.9989 | long=-43.3603 | directions= | phone=+55 21 2432-4882 | tollfree= | fax= | hours= | price= | image=NYCC.jpg | wikidata=Q2944972 | content=
+}} {{Dead link|date=November 2026 |bot=InternetArchiveBot }}
+* {{buy
+| name=Rio Design Barra | alt= | url=http://www.riodesignbarra.com.br/ | email=
+| address=Avenida das Américas 7777 - Barra da Tijuca | lat=-23.00134 | long=-43.38595 | directions=
+| phone= | tollfree= | fax=
+| hours=Mon-Sat 10:00-22:00, Sun 13:00-21:00 | price=
+| content=The poshest mall in the area. Top Brazilian designers have opened stores there, making it an option for the affluent population in Barra who does not want to drive to [[Rio de Janeiro/Zona Sul#Buy|São Conrado Fashion Mall]]. The mall also has excellent restaurant options and two movie theaters. Much less crowded and a lot more charming than most shopping centers in Rio. Worth the visit.
+}}
+
+==Eat==
+===Budget===
+* {{eat
+| name=Cabana do Pepe | url= | email=
+| address= | lat= | long= | directions=at the far eastern end of Barra beach
+| phone= | tollfree= | fax=
+| hours= | price=
+| content=Pepe was a famous hang glider who passed away in a hang gliding accident in Japan a few years ago.  He started a sandwich shop on the beach that makes a variety of healthy sandwiches.  Especially good are the fruit smoothies.  Not to be missed.  Cabana do Pepe is run by Pepe's widow.  This is the most popular area of the Barra beach, and is the best area for people watching.
+}}
+
+===Mid-range===
+*{{eat
+| name=Alpendre | alt= | url=https://www.facebook.com/RestauranteAlpendreRio/ | email=
+| address=Estrada do Sacarrão 897 - Vargem Grande | lat=-22.975712 | long=-43.488084 | directions=
+| phone= | tollfree=
+| hours= | price=
+| content=Alpendre's menu is full of typical Brazilian cuisine from around the country.
+}}
+*{{eat
+| name=Beco do Alemão | alt= | url=http://becodoalemao.com.br/ | email=
+| address=Avenida das Americas 1600 - Barra da Tijuca | lat=-23.001775 | long=-43.326487 | directions=
+| phone=+55 21 2493-9326 | tollfree=
+| hours=Mon-Sat 11:30-23:30, Sun 11:30-18:00 | price=
+| content=Although unexpected it is delightful. Germany food in Rio! Fantastic breakfast and salad bar.
+}}
+* {{eat
+| name=Caminho do Mar | alt= | url=https://www.facebook.com/caminhodomarvegan | email=caminhodomarvegano@gmail.com
+| address=Estrada do Pontal, 3091 | lat=-23.02926 | long=-43.49823 | directions=
+| phone=+55 21 4104 4719 | tollfree= | fax=
+| hours= | price=
+| wikidata=Q42309635
+| lastedit=2017-10-14
+| content=Excellent vegan option with three-course meals in a more lush quarter of Recreio. Offers pizza delivery on Saturdays. Prices can be a bit steep for locals.
+}}
+
+===Splurge===
+* {{eat
+| name=Rio/Brasa | alt= | url=https://www.facebook.com/pages/Rio-Brasa-Churrascaria/201362133238691 | email=
+| address=Avenida Ayrton Senna 2541 - Barra da Tijuca | lat=-22.987450 | long=-43.366486 | directions=
+| phone=+55 21 2199-9191 | tollfree=
+| hours= | price=
+| content=This ''churrascaria'' has unusually excellent meat and shrimp along with a salad bar and all the other standards of the genre. There is a monitored play area for children.
+}}
+
+==Drink==
+* {{drink | name=Bar do Baiano | alt= | url=https://business.google.com/website/bar-do-baiano | email= | address=Rua do Imperador - Realengo | lat= | long= | directions= | phone= | tollfree= | hours= | price= | content=Bar with a varied schedule of live music from Monday to Saturday, covering all types of music, from jazz to choro.
+}} {{Dead link|date=November 2026 |bot=InternetArchiveBot }}
+
+==Sleep==
+* {{sleep
+| name=Windsor Marapendi | alt= | url=https://windsorhoteis.com/hotel/windsor-marapendi/ | email=reservas.marapendi@windsorhoteis.com.br
+| address=Avenida Lucio Costa, 5400 | lat=-23.009752 | long=-43.351692 | directions=
+| phone=+55 (21) 2195-9900 | tollfree=
+| checkin= | checkout= | price=R$347
+| content=
+}}
+
+==Go next==
+
+{{usabledistrict}}
+{{geo|-22.96|-43.51|zoom=12}}
+{{IsPartOf|Rio de Janeiro}}
