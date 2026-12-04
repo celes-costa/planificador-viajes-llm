@@ -1,0 +1,20 @@
+# Tema visual de la aplicación (claro, moderno y legible)
+[theme]
+base = "light"
+primaryColor = "#0F766E"
+backgroundColor = "#F2F4F8"
+secondaryBackgroundColor = "#FFFFFF"
+textColor = "#0B1220"
+borderColor = "#EAECF0"
+dataframeHeaderBackgroundColor = "#F2F4F7"
+baseRadius = "0.75rem"
+buttonRadius = "full"
+showSidebarBorder = true
+font = "Inter:https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap, sans-serif"
+headingFont = "Plus Jakarta Sans:https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@600;700;800&display=swap, Inter, sans-serif"
+
+[client]
+toolbarMode = "minimal"
+
+[browser]
+gatherUsageStats = false
