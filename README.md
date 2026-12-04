@@ -4,18 +4,19 @@ Prototipo de la Unidad 1 de Generative AI (IEP). Genera itinerarios para **Valen
 
 ## Evidencias del caso práctico
 
-- **Demo pública (Streamlit Community Cloud):** [ENLACE A LA APP EN STREAMLIT CLOUD]. Usa la capa gratuita de Gemini; si se ha agotado la cuota diaria, las capturas muestran ejecuciones reales completas.
+- **Demo pública (Streamlit Community Cloud):** https://itinera-planificador-viajes.streamlit.app/. Usa la capa gratuita de Gemini; si se ha agotado la cuota diaria, las capturas muestran ejecuciones reales completas.
 - **Capturas de la sesión de pruebas (4/12/2026):** carpeta [`evidencias/capturas/`](evidencias/capturas/). El prefijo indica la prueba:
 
 | Prefijo | Qué muestra |
 |---|---|
-| P0 | 26 pruebas automáticas (`pytest`) y comprobación del entorno (`check_setup.py`) |
+| P0 | 27 pruebas automáticas (`pytest`) y comprobación del entorno (`check_setup.py`) |
 | P1 | Medellín: formulario, itinerario con mapa, control de calidad, candidatos, fragmentos RAG, prompt, llamadas al LLM y documento descargable |
 | P2 | Río con movilidad reducida y dieta vegetariana: itinerario, restricciones y fragmentos recuperados |
 | P3 | Ajuste del itinerario (versión 2), valoración, aprendizaje de preferencias y su uso en el prompt de un viaje nuevo |
 | P4 | Fine-tuning: GPU, dataset, parámetros y curvas en Colab (P4_01–P4_04) y comparativa base frente a LoRA en la app |
 | P5 | Itinerario generado con el modelo ajustado en local (CPU) y su control de calidad |
 | P6 | Base de conocimiento (recuperación híbrida) y estado del sistema |
+| P7 | La demo pública funcionando en Streamlit Community Cloud |
 
 - **Registro de ejecuciones reales:** `data/logs/ejecuciones.jsonl` (de aquí salen las cifras de la memoria).
 - **Resultados del fine-tuning:** `finetuning/resultados/`.
@@ -50,7 +51,7 @@ planificador-viajes-llm/
 │   ├── colab_bundle.zip           Lo que se sube a Colab
 │   └── finetune_lora_colab.ipynb  Entrenamiento LoRA + comparativa base vs ajustado
 ├── scripts/check_setup.py         Comprobación de clave, modelos e índice
-└── tests/test_offline.py          21 pruebas sin API (incluye flujo completo con LLM simulado)
+└── tests/test_offline.py          27 pruebas sin API (incluye flujo completo con LLM simulado)
 ```
 
 ## Instalación en Windows 11 con Anaconda
