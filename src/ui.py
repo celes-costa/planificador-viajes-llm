@@ -54,6 +54,8 @@ def _icon(name: str, size: int = 18) -> str:
 
 CSS = """
 <style>
+/* La app solo tiene tema claro: se pide al navegador que no la oscurezca por su cuenta (modo oscuro forzado) */
+:root, html, body, [data-testid="stApp"] {color-scheme: only light;}
 :root {--ink:#0B1220; --ink2:#344054; --muted:#667085; --line:#EAECF0; --bg:#F2F4F8; --brand:#0F766E; --brand2:#0891B2;
        --shadow:0 1px 2px rgba(16,24,40,.05), 0 10px 28px -14px rgba(16,24,40,.18); --radius:18px;}
 .block-container {padding-top: 4.4rem; padding-left: 2.5rem; padding-right: 2.5rem; max-width: 1440px;}
@@ -255,6 +257,12 @@ a.go:hover {background: #CCFBF1;}
 .dot {display: inline-block; width: .55rem; height: .55rem; border-radius: 50%; margin-right: .45rem;}
 .dot.ok {background: #16A34A;} .dot.ko {background: #DC2626;}
 .small-muted {font-size: .8rem; color: var(--muted);}
+.login-head {text-align: center; margin: 3.5rem 0 1.2rem 0;}
+.login-logo {width: 56px; height: 56px; border-radius: 16px; margin: 0 auto .7rem auto; display: flex; align-items: center;
+             justify-content: center; background: var(--brand); color: #fff;} .login-logo .mi {font-size: 30px;}
+.login-brand {font-size: 1.8rem; font-weight: 800; color: var(--ink); letter-spacing: -.02em;}
+.login-sub {color: var(--muted); font-size: .95rem;}
+[data-testid="stForm"] {background: #fff; border-radius: var(--radius); box-shadow: var(--shadow);}
 .footer {text-align: center; color: #98A2B3; font-size: .78rem; margin: 2.8rem 0 .5rem 0;}
 .analysis-banner {display: flex; gap: .6rem; align-items: center; background: #EEF4FF; border: 1px solid #C7D7FE; color: #3538CD;
                   border-radius: 14px; padding: .7rem 1rem; font-size: .88rem; margin-bottom: 1rem;}
@@ -294,6 +302,11 @@ a.go:hover {background: #CCFBF1;}
 
 SLOT_CLASS = {"mañana": "manana", "tarde": "tarde", "noche": "noche"}
 SLOT_LABEL = {"mañana": "Mañana", "tarde": "Tarde", "noche": "Noche"}
+
+
+def login_header() -> str:
+    return (f'<div class="login-head"><div class="login-logo">{mi("explore")}</div><div class="login-brand">{BRAND}</div>'
+            f'<div class="login-sub">{escape(TAGLINE)}</div></div>')
 
 
 def landing() -> str:

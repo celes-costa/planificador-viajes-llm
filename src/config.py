@@ -67,6 +67,8 @@ class Settings:
     timeout_s: int = 300
     thinking_level: str = "low"
     demo_publica: bool = False  # DEMO_PUBLICA=1 en la demo de Streamlit Cloud (avisos de cuota y de datos no persistentes)
+    app_user: str | None = None  # APP_USER y APP_PASSWORD: acceso restringido a la demo (solo en los secretos)
+    app_password: str | None = None
 
     @property
     def api_key_ok(self) -> bool:
@@ -95,6 +97,8 @@ def get_settings() -> Settings:
         timeout_s=max(30, min(900, _env_int("GEMINI_TIMEOUT_S", 300))),
         thinking_level=_get("GEMINI_THINKING_LEVEL", "low").strip().lower(),
         demo_publica=(_get("DEMO_PUBLICA", "0") or "0").strip().lower() in ("1", "true", "si", "sí"),
+        app_user=(_get("APP_USER") or "").strip() or None,
+        app_password=_get("APP_PASSWORD") or None,
     )
 
 
