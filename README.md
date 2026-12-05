@@ -16,7 +16,7 @@ Prototipo de la Unidad 1 de Generative AI (IEP). Genera itinerarios para **Valen
 | P4 | Fine-tuning: GPU, dataset, parámetros y curvas en Colab (P4_01–P4_04) y comparativa base frente a LoRA en la app |
 | P5 | Itinerario generado con el modelo ajustado en local (CPU) y su control de calidad |
 | P6 | Base de conocimiento (recuperación híbrida) y estado del sistema |
-| P7 | La demo pública funcionando en Streamlit Community Cloud |
+| P7 | La demo pública en Streamlit Community Cloud: itinerario generado, pantalla de acceso y tema oscuro en el móvil |
 
 - **Registro de ejecuciones reales:** `data/logs/ejecuciones.jsonl` (de aquí salen las cifras de la memoria).
 - **Resultados del fine-tuning:** `finetuning/resultados/`.
