@@ -459,3 +459,14 @@ def test_tarjeta_de_actividad_en_todos_los_casos_de_precio():
         assert "class=\"card" in html
         if esperado in ("unknown", "sin_fuente"):
             assert "Precio a consultar" in html
+
+
+def test_acceso_restringido_de_la_demo():
+    from src import auth
+
+    assert not auth.access_required(None, None) and not auth.access_required("evaluador", "")
+    assert auth.access_required("evaluador", "clave-larga")
+    assert auth.check_credentials(" evaluador ", "clave-larga", "evaluador", "clave-larga")
+    assert not auth.check_credentials("evaluador", "clave-larg", "evaluador", "clave-larga")
+    assert not auth.check_credentials("otro", "clave-larga", "evaluador", "clave-larga")
+    assert not auth.check_credentials("", "", "evaluador", "clave-larga")
