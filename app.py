@@ -9,11 +9,12 @@ from __future__ import annotations
 
 import json
 import re
+import time
 
 import pandas as pd
 import streamlit as st
 
-from src import geo, ui
+from src import auth, geo, ui
 from src.config import CACHE_DIR, FEEDBACK_DIR, KB_DIR, ROOT_DIR, get_settings
 from src.feedback import FeedbackStore
 from src.llm_client import GeminiClient, LLMError
@@ -126,6 +127,30 @@ def get_planner() -> TravelPlanner:
 
 
 settings = get_settings()
+
+
+def require_login() -> None:
+    """Pantalla de acceso de la demo pública. Sin APP_USER/APP_PASSWORD (uso local) no se muestra."""
+    if not auth.access_required(settings.app_user, settings.app_password) or st.session_state.get("auth_ok"):
+        return
+    _, mid, _ = st.columns([1, 1.15, 1])
+    with mid:
+        st.markdown(ui.login_header(), unsafe_allow_html=True)
+        with st.form("login", border=True):
+            user_in = st.text_input("Usuario", autocomplete="username")
+            pass_in = st.text_input("Contraseña", type="password", autocomplete="current-password")
+            sent = st.form_submit_button("Entrar", type="primary", icon=":material/login:", width="stretch")
+        if sent:
+            if auth.check_credentials(user_in, pass_in, settings.app_user, settings.app_password):
+                st.session_state["auth_ok"] = True
+                st.rerun()
+            time.sleep(1.5)  # frena los intentos repetidos
+            st.error("Usuario o contraseña incorrectos.")
+        st.caption("Acceso restringido a la evaluación del caso práctico. Las credenciales figuran en la memoria entregada.")
+    st.stop()
+
+
+require_login()
 store = FeedbackStore(FEEDBACK_DIR)
 retriever = get_retriever(settings.embed_model, settings.hybrid_alpha)
 ui.FREE_ACCESS.update(c.id for c in retriever.chunks if c.acceso == "libre")

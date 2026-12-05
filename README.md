@@ -9,7 +9,7 @@ Prototipo de la Unidad 1 de Generative AI (IEP). Genera itinerarios para **Valen
 
 | Prefijo | Qué muestra |
 |---|---|
-| P0 | 27 pruebas automáticas (`pytest`) y comprobación del entorno (`check_setup.py`) |
+| P0 | 28 pruebas automáticas (`pytest`) y comprobación del entorno (`check_setup.py`) |
 | P1 | Medellín: formulario, itinerario con mapa, control de calidad, candidatos, fragmentos RAG, prompt, llamadas al LLM y documento descargable |
 | P2 | Río con movilidad reducida y dieta vegetariana: itinerario, restricciones y fragmentos recuperados |
 | P3 | Ajuste del itinerario (versión 2), valoración, aprendizaje de preferencias y su uso en el prompt de un viaje nuevo |
@@ -51,7 +51,7 @@ planificador-viajes-llm/
 │   ├── colab_bundle.zip           Lo que se sube a Colab
 │   └── finetune_lora_colab.ipynb  Entrenamiento LoRA + comparativa base vs ajustado
 ├── scripts/check_setup.py         Comprobación de clave, modelos e índice
-└── tests/test_offline.py          27 pruebas sin API (incluye flujo completo con LLM simulado)
+└── tests/test_offline.py          28 pruebas sin API (incluye flujo completo con LLM simulado)
 ```
 
 ## Instalación en Windows 11 con Anaconda
@@ -148,8 +148,11 @@ La demo pública se publica desde este repositorio en Streamlit Community Cloud 
    ```toml
    GEMINI_API_KEY = "tu clave de Google AI Studio"
    DEMO_PUBLICA = "1"
+   APP_USER = "usuario de ejemplo"
+   APP_PASSWORD = "contraseña de ejemplo"
    ```
 3. Con `DEMO_PUBLICA = "1"` la app avisa de que usa la capa gratuita de Gemini (pocas peticiones al día) y de que las valoraciones no se conservan si la app se reinicia.
+4. Con `APP_USER` y `APP_PASSWORD` la demo muestra una pantalla de acceso, para que solo la use quien tenga las credenciales y nadie más gaste la cuota gratuita. Las credenciales reales están solo en los secretos de la app; en local, si no se definen, no se pide acceso.
 
 En la nube el motor local (LoRA) aparece desactivado, porque los pesos del adaptador no se suben al repositorio; la app usa solo Gemini. La primera carga descarga el modelo de embeddings y tarda algo más. Si el servidor se quedara sin memoria, `EMBEDDING_MODEL = ""` en los secretos deja la recuperación solo con BM25.
 
