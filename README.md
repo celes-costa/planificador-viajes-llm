@@ -4,8 +4,8 @@ Prototipo de la Unidad 1 de Generative AI (IEP). Genera itinerarios para **Valen
 
 ## Evidencias del caso práctico
 
-- **Demo pública (Streamlit Community Cloud):** https://itinera-planificador-viajes.streamlit.app/. Usa la capa gratuita de Gemini; si se ha agotado la cuota diaria, las capturas muestran ejecuciones reales completas.
-- **Capturas de la sesión de pruebas (4/12/2026):** carpeta [`evidencias/capturas/`](evidencias/capturas/). El prefijo indica la prueba:
+- **Demo publicada (Streamlit Community Cloud):** https://itinera-planificador-viajes.streamlit.app/. Pide usuario y contraseña (las credenciales para la evaluación están en la memoria). Usa la capa gratuita de Gemini; si se ha agotado la cuota diaria, las capturas muestran ejecuciones reales completas. Si la app lleva tiempo sin uso, Streamlit la pone en reposo: basta con pulsar "Yes, get this app back up!" y esperar unos minutos.
+- **Capturas de las pruebas (4 y 5/12/2026):** carpeta [`evidencias/capturas/`](evidencias/capturas/). El prefijo indica la prueba:
 
 | Prefijo | Qué muestra |
 |---|---|
@@ -16,7 +16,8 @@ Prototipo de la Unidad 1 de Generative AI (IEP). Genera itinerarios para **Valen
 | P4 | Fine-tuning: GPU, dataset, parámetros y curvas en Colab (P4_01–P4_04) y comparativa base frente a LoRA en la app |
 | P5 | Itinerario generado con el modelo ajustado en local (CPU) y su control de calidad |
 | P6 | Base de conocimiento (recuperación híbrida) y estado del sistema |
-| P7 | La demo pública en Streamlit Community Cloud: itinerario generado, pantalla de acceso y tema oscuro en el móvil |
+| P7 | La demo en Streamlit Community Cloud: itinerario generado, pantalla de acceso y tema oscuro en el móvil |
+| P8 | Medellín, 7 días: control de calidad con dos avisos, reparación real de un candidato, selección de candidatos y los 12 fragmentos recuperados (límite de la base en viajes largos) |
 
 - **Registro de ejecuciones reales:** `data/logs/ejecuciones.jsonl` (de aquí salen las cifras de la memoria).
 - **Resultados del fine-tuning:** `finetuning/resultados/`.
@@ -113,10 +114,12 @@ Cada itinerario hace unas **4 llamadas**: 2 candidatos y 2 evaluaciones del juez
 
 ## Limitaciones declaradas
 
-- La base de conocimiento y las "opiniones" son textos redactados para el prototipo a partir de conocimiento general. Los precios son orientativos y las opiniones no son reseñas reales.
+- La base de conocimiento son 92 fragmentos reales de Wikivoyage (unos veinte lugares por destino) y el recuperador entrega 12 por petición. En viajes largos el plan repite actividades (prueba de siete días, capturas P8). 23 actividades no tienen precio fijo: se muestran como "según consumo", rango o "precio a consultar", nunca con un precio inventado.
 - Los filtros de restricciones y sesgo combinan etiquetas de la fuente, que son fiables, con palabras clave, que son heurísticas y pueden dar falsos positivos (por eso solo generan avisos).
 - R6 se implementa como bucle de feedback inspirado en RL, no como RLHF: no se modifican los pesos de Gemini.
-- El modelo ajustado (Qwen2.5-1.5B + LoRA) no sustituye a Gemini en la app. Su mejora se mide frente a su propia versión base en el notebook.
+- El modelo ajustado (Qwen2.5-1.5B + LoRA) es una alternativa experimental: en CPU es lento y menos fiable que Gemini. Su mejora se mide frente a su propia versión base en el notebook.
+- El dataset de ajuste se generó con reglas a partir de la base real, no con peticiones de viajeros reales.
+- El plan no se guarda entre sesiones y la demo depende de la cuota gratuita de Gemini.
 
 ## Motor local con el modelo ajustado (opcional)
 
@@ -141,7 +144,7 @@ Para reproducir la extracción: `python scripts\descargar_wikivoyage.py` (descar
 
 ## Despliegue en Streamlit Community Cloud
 
-La demo pública se publica desde este repositorio en Streamlit Community Cloud (gratuito):
+La demo se publica desde este repositorio en Streamlit Community Cloud (gratuito):
 
 1. En share.streamlit.io, «Create app» → repositorio `celes-costa/planificador-viajes-llm`, rama `main`, archivo `app.py`. En «Advanced settings», Python 3.11.
 2. En «Secrets» se pegan los parámetros (nunca en el repositorio; `.streamlit/secrets.toml` está en `.gitignore`):
