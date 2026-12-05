@@ -84,7 +84,7 @@ python scripts\check_setup.py
 streamlit run app.py
 ```
 
-1. `pytest` debe terminar con `21 passed`. No usa la API.
+1. `pytest` debe terminar con `28 passed`. No usa la API.
 2. `check_setup.py` confirma la clave, lista los modelos *flash* disponibles para tu cuenta y hace una llamada de prueba. La primera vez también descarga el modelo de embeddings (~470 MB) y construye el índice. Si `GEMINI_MODEL` o `GEMINI_JUDGE_MODEL` no aparecen como disponibles, cámbialos en `.env` por uno de la lista.
 3. `streamlit run` abre la app en `http://localhost:8501`.
 
