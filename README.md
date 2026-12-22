@@ -4,7 +4,7 @@ Prototipo de la Unidad 1 de Generative AI (IEP). Genera itinerarios para **Valen
 
 ## Evidencias del caso práctico
 
-- **Demo publicada (Streamlit Community Cloud):** estuvo publicada en https://itinera-planificador-viajes.streamlit.app/ durante la evaluación del caso práctico. Tras la evaluación se retiró la clave de la API, así que ya no genera itinerarios. Las capturas de evidencias/capturas/ recogen ejecuciones reales completas, y la app puede ejecutarse en local siguiendo las instrucciones de este README con una clave propia de Gemini.
+- **Demo (Streamlit Community Cloud):** estuvo publicada en https://itinera-planificador-viajes.streamlit.app/ durante la evaluación del caso práctico. Tras la evaluación se retiró la clave de la API, así que ya no genera itinerarios. Las capturas de `evidencias/capturas/` recogen ejecuciones reales completas, y la app puede ejecutarse en local siguiendo las instrucciones de este README con una clave propia de Gemini.
 - **Capturas de las pruebas (4 y 5/12/2026):** carpeta [`evidencias/capturas/`](evidencias/capturas/). El prefijo indica la prueba:
 
 | Prefijo | Qué muestra |
